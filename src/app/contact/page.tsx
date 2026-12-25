@@ -5,6 +5,7 @@ import { Mail, MapPin, Clock } from 'lucide-react'
 import ContactFormGeneral from '@/components/ui/ContactFormGeneral'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/contact' },
   title: 'Contact Us',
   description: 'Get in touch with the exevolv.io team. We\'d love to hear from you about our products, partnerships, or any questions.',
   openGraph: {

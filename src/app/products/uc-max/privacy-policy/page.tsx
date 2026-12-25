@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation'
 import { SITE_URL } from '@/lib/utils'
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Privacy Policy for UC Max',
   description: 'Privacy Policy for the UC Max application.',
   alternates: {

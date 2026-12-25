@@ -6,6 +6,7 @@ import { products } from '@/lib/products'
 import DocsSearch from '@/components/ui/DocsSearch'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/docs' },
   title: 'Documentation',
   description: 'Comprehensive documentation for all exevolv.io products. Find user guides, installation instructions, and troubleshooting help.',
   openGraph: {

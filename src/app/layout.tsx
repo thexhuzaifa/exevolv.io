@@ -1,8 +1,19 @@
-import type { Metadata } from 'next'
+import type { Metadata, Viewport } from 'next'
+import Script from 'next/script'
+import { Inter, Poppins } from 'next/font/google'
 import './globals.css'
 import Navbar from '@/components/layout/Navbar'
 import Footer from '@/components/layout/Footer'
 import CookieConsent from '@/components/layout/CookieConsent'
+
+const inter = Inter({ subsets: ['latin'], display: 'swap', variable: '--font-inter' })
+const poppins = Poppins({ subsets: ['latin'], weight: ['500', '600', '700'], display: 'swap', variable: '--font-poppins' })
+
+export const viewport: Viewport = {
+  themeColor: '#00C853',
+  width: 'device-width',
+  initialScale: 1,
+}
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://exevolv.io'),
@@ -10,10 +21,11 @@ export const metadata: Metadata = {
     default: 'exevolv.io - Innovative Browser Extensions & Apps',
     template: '%s | exevolv.io'
   },
-  description: 'Building innovative browser extensions and applications that enhance your digital experience. Discover our Chrome extensions, Firefox add-ons, and Android apps.',
-  keywords: ['browser extensions', 'chrome extensions', 'firefox addons', 'android apps', 'productivity tools', 'privacy tools', 'quiz solver', 'proxy extension', 'study app'],
-  authors: [{ name: 'Huzaifa', url: 'https://exevolv.io/about' }],
-  creator: 'Huzaifa',
+  description: 'exevolv.io builds privacy-focused Chrome extensions and Android apps, and publishes practical guides on browser privacy, extension safety, PDF workflows and studying smarter.',
+  keywords: ['browser extensions', 'chrome extensions', 'android apps', 'browser privacy', 'extension security', 'pdf tools', 'study tips', 'productivity tools'],
+  authors: [{ name: 'Muhammad Huzaifa', url: 'https://exevolv.io/about' }],
+  creator: 'Muhammad Huzaifa',
+
   publisher: 'exevolv.io',
   formatDetection: {
     email: false,
@@ -26,7 +38,7 @@ export const metadata: Metadata = {
     url: 'https://exevolv.io',
     siteName: 'exevolv.io',
     title: 'exevolv.io - Innovative Browser Extensions & Apps',
-    description: 'Building innovative browser extensions and applications that enhance your digital experience.',
+    description: 'Privacy-focused Chrome extensions, Android apps and practical guides from exevolv.io.',
     images: [
       {
         url: '/og-image.png',
@@ -39,9 +51,8 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'exevolv.io - Innovative Browser Extensions & Apps',
-    description: 'Building innovative browser extensions and applications that enhance your digital experience.',
+    description: 'Privacy-focused Chrome extensions, Android apps and practical guides from exevolv.io.',
     images: ['/og-image.png'],
-    creator: '@exevolv_io',
   },
   robots: {
     index: true,
@@ -65,16 +76,33 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" className={`${inter.variable} ${poppins.variable}`} suppressHydrationWarning>
       <head>
         <meta name="google-adsense-account" content="ca-pub-8994420696207686" />
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <link rel="manifest" href="/manifest.json" />
-        <meta name="theme-color" content="#00C853" />
-        {/* Preconnect to external resources */}
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        {/* Google Consent Mode v2: everything off until the visitor chooses in the cookie banner */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              var c = null;
+              try { c = localStorage.getItem('cookie-consent'); } catch (e) {}
+              var g = c === 'all' ? 'granted' : 'denied';
+              gtag('consent', 'default', {
+                ad_storage: g,
+                ad_user_data: g,
+                ad_personalization: g,
+                analytics_storage: g,
+                functionality_storage: 'granted',
+                security_storage: 'granted',
+                wait_for_update: 500
+              });
+            `
+          }}
+        />
         {/* Schema.org Organization markup */}
         <script
           type="application/ld+json"
@@ -85,14 +113,18 @@ export default function RootLayout({
               name: 'exevolv.io',
               url: 'https://exevolv.io',
               logo: 'https://exevolv.io/logo.png',
+              founder: {
+                '@type': 'Person',
+                name: 'Muhammad Huzaifa',
+                url: 'https://exevolv.io/about'
+              },
               sameAs: [
-                'https://twitter.com/exevolv_io',
-                'https://github.com/exevolv-io',
-                'https://linkedin.com/company/exevolv-io'
+                'https://github.com/huzaifa78613',
+                'https://www.linkedin.com/in/mhuxaifa/'
               ],
               contactPoint: {
                 '@type': 'ContactPoint',
-                email: 'hello@exevolv.io',
+                email: 'huzaifa@exevolv.io',
                 contactType: 'customer support'
               }
             })
@@ -106,18 +138,16 @@ export default function RootLayout({
         </main>
         <Footer />
         <CookieConsent />
-        {/* Google Analytics */}
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-3LH93Q9P11" />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-              gtag('config', 'G-3LH93Q9P11');
-            `
-          }}
-        />
+        {/* Google Analytics (respects the consent defaults set in <head>) */}
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-3LH93Q9P11" strategy="afterInteractive" />
+        <Script id="ga-init" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-3LH93Q9P11', { anonymize_ip: true });
+          `}
+        </Script>
       </body>
     </html>
   )

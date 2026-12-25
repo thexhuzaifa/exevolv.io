@@ -4,6 +4,7 @@ import { products } from '@/lib/products'
 import ProductsGrid from '@/components/ui/ProductsGrid'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/products' },
   title: 'Products - Browser Extensions & Apps',
   description: 'Explore our collection of browser extensions and applications. ProxyConnector Pro, QuizMaster AI, and more.',
   openGraph: {
@@ -55,17 +56,13 @@ export default function ProductsPage() {
                 '@type': 'SoftwareApplication',
                 name: product.name,
                 description: product.description,
-                applicationCategory: product.category === 'android-app' ? 'EducationalApplication' : 'BrowserApplication',
-                operatingSystem: product.category === 'android-app' ? 'Android' : 'Chrome, Firefox, Edge',
+                applicationCategory: product.category === 'android-app' ? 'MobileApplication' : 'BrowserApplication',
+                operatingSystem: product.category === 'android-app' ? 'Android' : 'Chrome',
+                url: `https://exevolv.io/products/${product.slug}`,
                 offers: {
                   '@type': 'Offer',
                   price: '0',
                   priceCurrency: 'USD'
-                },
-                aggregateRating: {
-                  '@type': 'AggregateRating',
-                  ratingValue: product.rating,
-                  ratingCount: 10
                 }
               }
             }))

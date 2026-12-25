@@ -23,6 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   return {
+    robots: { index: false, follow: true },
     title: `Documentation - ${product.name}`,
     description: `Complete documentation and user guide for ${product.name}. Learn how to install, configure, and use all features.`,
   }

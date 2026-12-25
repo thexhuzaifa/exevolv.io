@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { Github, Linkedin, Mail } from 'lucide-react'
+import CookieSettingsButton from '@/components/layout/CookieSettingsButton'
 
 const footerLinks = {
   products: [
@@ -8,6 +9,7 @@ const footerLinks = {
     { name: 'Pulser Pro', href: '/products/pulser-pro' },
     { name: 'ZeroAds', href: '/products/zeroadsblocker' },
     { name: '1Click PDF Maker', href: '/products/oneclickpdfmaker' },
+    { name: 'All Products', href: '/products' },
   ],
   company: [
     { name: 'About Us', href: '/about' },
@@ -15,6 +17,7 @@ const footerLinks = {
     { name: 'Contact', href: '/contact' },
   ],
   resources: [
+    { name: 'Blog & Guides', href: '/blog' },
     { name: 'Documentation', href: '/docs' },
     { name: 'FAQs', href: '/faqs' },
     { name: 'Support', href: '/contact' },
@@ -38,29 +41,6 @@ const socialLinks = [
 export default function Footer() {
   return (
     <footer className="bg-dark-900 text-white">
-      {/* Newsletter Section */}
-      <div className="border-b border-dark-700">
-        <div className="container-custom py-12 md:py-16">
-          <div className="max-w-2xl mx-auto text-center">
-            <h3 className="text-2xl md:text-3xl font-bold mb-4">
-              Stay Updated
-            </h3>
-            <p className="text-dark-400 mb-6">
-              Get product updates, tips, and exclusive content delivered to your inbox.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto items-center justify-center">
-              <a 
-                href="mailto:huzaifa@exevolv.io?subject=Newsletter Subscription&body=I would like to subscribe to the exevolv.io newsletter."
-                className="btn-primary whitespace-nowrap"
-              >
-                <Mail className="w-4 h-4 mr-2" />
-                Subscribe via Email
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-
       {/* Main Footer */}
       <div className="container-custom py-12 md:py-16">
         <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8">
@@ -69,12 +49,16 @@ export default function Footer() {
             <Link href="/" className="flex items-center gap-2 mb-4 group">
               <img 
                 src="/Assets/logo.png" 
-                alt="Exevolv Logo" 
+                alt="exevolv.io logo" 
+                width={160}
+                height={40}
+                loading="lazy"
                 className="h-10 w-auto object-contain transition-transform group-hover:scale-105" 
               />
             </Link>
             <p className="text-dark-400 text-sm mb-6 max-w-xs">
-              Building innovative browser extensions and applications that enhance your digital experience.
+              Privacy-focused Chrome extensions and Android apps, plus practical guides on browser
+              safety, PDFs and studying smarter. Built in Faisalabad, Pakistan.
             </p>
             <div className="flex items-center gap-4">
               {socialLinks.map((social) => (
@@ -168,6 +152,7 @@ export default function Footer() {
               <Link href="/cookie-policy" className="hover:text-primary transition-colors">
                 Cookies
               </Link>
+              <CookieSettingsButton />
             </div>
           </div>
         </div>

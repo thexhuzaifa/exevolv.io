@@ -1,6 +1,8 @@
 import { Metadata } from 'next'
 import Link from 'next/link'
 import Breadcrumbs from '@/components/ui/Breadcrumbs'
+import { products } from '@/lib/products'
+import { blogPosts } from '@/lib/blog'
 import { 
   Target, 
   Eye, 
@@ -15,7 +17,8 @@ import {
 
 export const metadata: Metadata = {
   title: 'About Us',
-  description: 'Learn about exevolv.io - our mission, vision, and the team behind our innovative browser extensions and applications.',
+  description: 'exevolv.io is run by Muhammad Huzaifa, an Android and Chrome extension developer in Faisalabad, Pakistan. Learn how the products and guides are made.',
+  alternates: { canonical: '/about' },
   openGraph: {
     title: 'About Us - exevolv.io',
     description: 'Learn about exevolv.io and our mission to create innovative digital tools.',
@@ -50,7 +53,7 @@ const milestones = [
   { year: '2025', event: 'Launched ProxyConnector Pro', description: 'Our first Chrome extension for secure proxy management.' },
   { year: '2025', event: 'Released QuizMaster AI', description: 'AI-powered quiz solving extension for students.' },
   { year: '2026', event: 'Launched Pulser Pro & ZeroAds', description: 'Sound booster and ad blocker extensions to enhance browsing.' },
-  { year: '2026', event: 'Growing Strong', description: 'Serving thousands of users across 50+ countries worldwide.' },
+  { year: '2026', event: 'Guides and 1Click PDF Maker', description: 'Released 1Click PDF Maker for Android and started publishing practical guides on browser privacy, PDFs and studying.' },
 ]
 
 export default function AboutPage() {
@@ -71,8 +74,8 @@ export default function AboutPage() {
               About exevolv.io
             </h1>
             <p className="text-lg text-dark-600 dark:text-dark-400 leading-relaxed">
-              We&apos;re a passionate team dedicated to building innovative browser extensions 
-              and applications that make the digital world a better place.
+              exevolv.io is an independent studio run by one developer. It builds privacy-focused
+              Chrome extensions and Android apps, and publishes practical guides based on that work.
             </p>
           </div>
         </div>
@@ -123,7 +126,7 @@ export default function AboutPage() {
               Our Story
             </h2>
             <p className="text-dark-600 dark:text-dark-400 leading-relaxed">
-              exevolv.io was founded by <strong className="text-dark-900 dark:text-white">Huzaifa</strong> in <strong className="text-dark-900 dark:text-white">Faisalabad, Pakistan</strong>. 
+              exevolv.io was founded by <strong className="text-dark-900 dark:text-white">Muhammad Huzaifa</strong> in <strong className="text-dark-900 dark:text-white">Faisalabad, Pakistan</strong>. 
               It started with a simple idea: create tools that we ourselves wanted to use. 
               As developers and power users, we noticed gaps in the market for privacy-focused, 
               user-friendly browser extensions. So we decided to build them.
@@ -192,20 +195,20 @@ export default function AboutPage() {
         <div className="container-custom">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             <div>
-              <div className="text-4xl md:text-5xl font-bold text-white mb-2">5+</div>
+              <div className="text-4xl md:text-5xl font-bold text-white mb-2">{products.length}</div>
               <div className="text-white/80">Products</div>
             </div>
             <div>
-              <div className="text-4xl md:text-5xl font-bold text-white mb-2">10K+</div>
-              <div className="text-white/80">Users</div>
+              <div className="text-4xl md:text-5xl font-bold text-white mb-2">{products.filter((p) => p.category !== 'android-app').length}</div>
+              <div className="text-white/80">Chrome extensions</div>
             </div>
             <div>
-              <div className="text-4xl md:text-5xl font-bold text-white mb-2">50+</div>
-              <div className="text-white/80">Countries</div>
+              <div className="text-4xl md:text-5xl font-bold text-white mb-2">{products.filter((p) => p.category === 'android-app').length}</div>
+              <div className="text-white/80">Android apps</div>
             </div>
             <div>
-              <div className="text-4xl md:text-5xl font-bold text-white mb-2">4.8</div>
-              <div className="text-white/80">Avg Rating</div>
+              <div className="text-4xl md:text-5xl font-bold text-white mb-2">{blogPosts.length}</div>
+              <div className="text-white/80">Guides published</div>
             </div>
           </div>
         </div>
@@ -217,18 +220,33 @@ export default function AboutPage() {
           <div className="max-w-3xl mx-auto">
             <div className="card p-8 md:p-10 border-t-4 border-t-primary">
               <div className="flex flex-col md:flex-row items-start gap-6">
-                <div className="w-20 h-20 bg-gradient-to-br from-primary to-primary-600 rounded-2xl flex items-center justify-center flex-shrink-0 shadow-lg shadow-primary/25">
-                  <span className="text-white font-bold text-3xl">H</span>
-                </div>
+                <img
+                  src="/Assets/MdHuzaifa.png"
+                  alt="Muhammad Huzaifa"
+                  width={80}
+                  height={80}
+                  className="w-20 h-20 rounded-2xl object-cover flex-shrink-0 shadow-lg shadow-primary/25"
+                />
                 <div>
-                  <h2 className="text-2xl font-bold text-dark-900 dark:text-white mb-1">Huzaifa</h2>
+                  <h2 className="text-2xl font-bold text-dark-900 dark:text-white mb-1">Muhammad Huzaifa</h2>
                   <p className="text-primary font-medium mb-3">Founder &amp; Developer</p>
                   <p className="text-dark-600 dark:text-dark-400 leading-relaxed mb-4">
-                    Hi, I&apos;m Huzaifa — the founder and sole developer behind exevolv.io. Based in 
+                    Hi, I&apos;m Muhammad Huzaifa, the founder and sole developer behind exevolv.io. Based in 
                     Faisalabad, Pakistan, I&apos;m passionate about building tools that make the internet 
                     safer, smarter, and more productive for everyone. I started exevolv.io in 2024 
                     to solve real problems I faced as a developer and student. Every product we ship 
                     is something I personally use and believe in.
+                  </p>
+                  <p className="text-dark-600 dark:text-dark-400 leading-relaxed mb-4">
+                    Alongside my own products, I work with clients on Android apps in Kotlin and Flutter,
+                    Chrome extensions on Manifest V3, Google Play policy fixes and app monetization. The
+                    articles on the <Link href="/blog" className="text-primary-700 underline">exevolv.io blog</Link> come
+                    from that day-to-day work: what reviewers ask for, what users get stuck on and what
+                    actually keeps people safe online.
+                  </p>
+                  <p className="text-dark-600 dark:text-dark-400 leading-relaxed mb-4">
+                    You can reach me directly at <a href="mailto:huzaifa@exevolv.io" className="text-primary-700 underline">huzaifa@exevolv.io</a> or
+                    through the <Link href="/contact" className="text-primary-700 underline">contact page</Link>.
                   </p>
                   <div className="flex items-center gap-4 text-sm text-dark-500">
                     <span className="flex items-center gap-1.5">📍 Faisalabad, Pakistan</span>

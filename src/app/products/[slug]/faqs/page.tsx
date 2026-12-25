@@ -24,6 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   return {
+    robots: { index: false, follow: true },
     title: `FAQs - ${product.name}`,
     description: `Frequently asked questions about ${product.name}. Find answers to common questions.`,
   }
@@ -43,7 +44,7 @@ export default function ProductFAQsPage({ params }: Props) {
     },
     {
       question: `Is ${product.name} free to use?`,
-      answer: `Yes! ${product.name} is completely free to download and use. There are no hidden fees or premium paywalls.`,
+      answer: `Yes, ${product.name} is free to download. If paid features are ever added, they will be clearly marked in the store listing.`,
     },
     {
       question: `How do I install ${product.name}?`,
@@ -53,7 +54,7 @@ export default function ProductFAQsPage({ params }: Props) {
     },
     {
       question: `Does ${product.name} collect my data?`,
-      answer: 'We take privacy seriously. We do not collect, store, or share any personal data. All operations happen locally on your device.',
+      answer: `Data handling differs by product, and we never sell personal data. The ${product.name} privacy policy lists exactly what it collects, why and how to request deletion.`,
     },
     {
       question: `How do I get support for ${product.name}?`,

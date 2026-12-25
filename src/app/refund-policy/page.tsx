@@ -4,6 +4,7 @@ import Breadcrumbs from '@/components/ui/Breadcrumbs'
 import { CreditCard } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/refund-policy' },
   title: 'Refund Policy',
   description: 'Refund policy for exevolv.io. Learn about our refund and cancellation policies for paid products and services.',
 }
@@ -33,7 +34,7 @@ export default function RefundPolicyPage() {
 
       <section className="section-padding bg-white dark:bg-dark-950">
         <div className="container-custom">
-          <div className="max-w-3xl mx-auto prose dark:prose-invert prose-headings:font-bold prose-a:text-primary">
+          <div className="max-w-3xl mx-auto prose">
             <h2>Free Products</h2>
             <p>
               Currently, all exevolv.io products are free to use. This includes:

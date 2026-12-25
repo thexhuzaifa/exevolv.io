@@ -13,7 +13,7 @@ const faqCategories = [
     faqs: [
       {
         question: 'What is exevolv.io?',
-        answer: 'exevolv.io is a company that creates innovative browser extensions and applications designed to enhance your digital experience. We focus on privacy-focused, user-friendly tools that solve real problems.'
+        answer: 'exevolv.io is an independent software studio run by developer Muhammad Huzaifa in Faisalabad, Pakistan. It builds privacy-focused Chrome extensions and Android apps and publishes practical guides on browser privacy, PDFs and studying.'
       },
       {
         question: 'Are your products free to use?',
@@ -21,11 +21,11 @@ const faqCategories = [
       },
       {
         question: 'How do I get support?',
-        answer: 'You can reach our support team via email at support@exevolv.io or through our contact page. We typically respond within 24-48 hours.'
+        answer: 'You can reach our support team via email at huzaifa@exevolv.io or through our contact page. We typically respond within 24-48 hours.'
       },
       {
         question: 'Do you collect user data?',
-        answer: 'We take privacy seriously. Our products are designed with privacy-first principles. We don\'t collect or sell personal data. Check individual product privacy policies for specifics.'
+        answer: 'Each product collects only what its features need, and we never sell personal data. Some features, such as signing in to sync history, require an account. Each product has its own privacy policy that lists exactly what it handles.'
       },
     ]
   },
@@ -57,15 +57,15 @@ const faqCategories = [
     faqs: [
       {
         question: 'What is QuizMaster AI?',
-        answer: 'QuizMaster AI is a Chrome extension that helps students solve quizzes and multiple-choice questions. It uses AI-powered OCR to scan questions from your screen and provides accurate answers with explanations.'
+        answer: 'QuizMaster AI is a Chrome extension for self-study. It reads a practice question from your screen with OCR and gives a suggested answer with a step-by-step explanation, so you can understand the method. It is meant for practice and revision, not for graded tests where outside help is not allowed.'
       },
       {
         question: 'How does the scan feature work?',
-        answer: 'Click the extension icon and press "Scan and Solve". The extension captures your screen, extracts questions using OCR technology, and sends them to our AI for analysis. You\'ll receive answers within seconds.'
+        answer: 'Click the extension icon and press "Scan and Solve". The extension captures your screen, extracts questions using OCR technology, and sends them to our AI for analysis. You\'ll receive an explanation within seconds. For the best learning results, try the question yourself first.'
       },
       {
         question: 'Is it accurate?',
-        answer: 'QuizMaster AI uses advanced language models to provide accurate answers. However, AI isn\'t perfect - we recommend verifying answers for important exams and using it as a learning tool.'
+        answer: 'QuizMaster AI uses advanced language models to provide accurate answers. However, AI isn\'t perfect - so check important answers against your textbook or teacher and use it as a learning tool. Do not use it during exams unless your instructor allows it.'
       },
       {
         question: 'Is my data secure?',

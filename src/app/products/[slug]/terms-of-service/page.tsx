@@ -23,6 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   return {
+    robots: { index: false, follow: true },
     title: `Terms of Service - ${product.name}`,
     description: `Terms of service for ${product.name}. Read our terms and conditions.`,
   }

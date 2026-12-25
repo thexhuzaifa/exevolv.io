@@ -6,7 +6,6 @@ import { Menu, X, ChevronDown, Moon, Sun } from 'lucide-react'
 import { cn } from '@/lib/utils'
 
 const navigation = [
-  { name: 'Home', href: '/' },
   { 
     name: 'Products', 
     href: '/products',
@@ -16,8 +15,11 @@ const navigation = [
       { name: 'Pulser Pro', href: '/products/pulser-pro' },
       { name: 'ZeroAds', href: '/products/zeroadsblocker' },
       { name: '1Click PDF Maker', href: '/products/oneclickpdfmaker' },
+      { name: 'QuizMaster AI App', href: '/products/quizmaster-ai-android' },
+      { name: 'All products', href: '/products' },
     ]
   },
+  { name: 'Blog', href: '/blog' },
   { name: 'About', href: '/about' },
   { name: 'Docs', href: '/docs' },
   { name: 'FAQs', href: '/faqs' },
@@ -61,7 +63,9 @@ export default function Navbar() {
           <Link href="/" className="flex items-center gap-2 group">
             <img 
               src="/Assets/logo.png" 
-              alt="Exevolv Logo" 
+              alt="exevolv.io logo" 
+              width={160}
+              height={40}
               className="h-10 w-auto object-contain transition-transform group-hover:scale-105" 
             />
           </Link>

@@ -4,6 +4,7 @@ import Breadcrumbs from '@/components/ui/Breadcrumbs'
 import { FileText } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/terms-of-service' },
   title: 'Terms of Service',
   description: 'Terms of service for exevolv.io. Read our terms and conditions for using our website and products.',
 }
@@ -33,7 +34,7 @@ export default function TermsOfServicePage() {
 
       <section className="section-padding bg-white dark:bg-dark-950">
         <div className="container-custom">
-          <div className="max-w-3xl mx-auto prose dark:prose-invert prose-headings:font-bold prose-a:text-primary">
+          <div className="max-w-3xl mx-auto prose">
             <h2>Acceptance of Terms</h2>
             <p>
               By accessing or using exevolv.io website and any of our products or services, you agree 
@@ -165,7 +166,7 @@ export default function TermsOfServicePage() {
               If you have questions about these Terms of Service, please contact us:
             </p>
             <ul>
-              <li>Email: <a href="mailto:legal@exevolv.io">legal@exevolv.io</a></li>
+              <li>Email: <a href="mailto:huzaifa@exevolv.io">huzaifa@exevolv.io</a></li>
               <li>Website: <Link href="/contact">exevolv.io/contact</Link></li>
             </ul>
           </div>

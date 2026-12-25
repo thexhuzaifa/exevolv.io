@@ -4,6 +4,7 @@ import Breadcrumbs from '@/components/ui/Breadcrumbs'
 import { ShieldAlert } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/dmca' },
   title: 'DMCA Policy',
   description: 'DMCA policy for exevolv.io. Learn how to report copyright infringement and how we handle DMCA takedown requests.',
 }
@@ -33,7 +34,7 @@ export default function DMCAPage() {
 
       <section className="section-padding bg-white dark:bg-dark-950">
         <div className="container-custom">
-          <div className="max-w-3xl mx-auto prose dark:prose-invert prose-headings:font-bold prose-a:text-primary">
+          <div className="max-w-3xl mx-auto prose">
             <h2>Introduction</h2>
             <p>
               exevolv.io ("we", "our", or "us") respects the intellectual property rights of others and 
@@ -83,7 +84,7 @@ export default function DMCAPage() {
               Please send your DMCA takedown notice to our designated copyright agent at:
             </p>
             <ul>
-              <li><strong>Email:</strong> <a href="mailto:hello@exevolv.io">hello@exevolv.io</a></li>
+              <li><strong>Email:</strong> <a href="mailto:huzaifa@exevolv.io">huzaifa@exevolv.io</a></li>
               <li><strong>Subject Line:</strong> DMCA Takedown Notice</li>
             </ul>
 
@@ -141,7 +142,7 @@ export default function DMCAPage() {
             <h2>Contact Us</h2>
             <p>
               If you have any questions about this DMCA Policy, please contact us at{' '}
-              <a href="mailto:hello@exevolv.io">hello@exevolv.io</a>.
+              <a href="mailto:huzaifa@exevolv.io">huzaifa@exevolv.io</a>.
             </p>
           </div>
         </div>

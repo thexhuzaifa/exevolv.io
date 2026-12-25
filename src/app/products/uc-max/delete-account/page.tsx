@@ -2,6 +2,7 @@ import { Metadata } from 'next'
 import { SITE_URL } from '@/lib/utils'
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Delete Account for UC Max',
   description: 'Request account deletion for the UC Max application.',
   alternates: {

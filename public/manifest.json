@@ -1,7 +1,7 @@
 {
   "name": "exevolv.io",
   "short_name": "exevolv",
-  "description": "Innovative Browser Extensions & Apps",
+  "description": "Privacy-focused Chrome extensions, Android apps and practical guides",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",

@@ -4,7 +4,6 @@ import {
   Shield, 
   Zap, 
   Users, 
-  Download, 
   Star, 
   Globe,
   Lock,
@@ -15,32 +14,28 @@ import {
 } from 'lucide-react'
 import ProductCard from '@/components/ui/ProductCard'
 import FeatureCard from '@/components/ui/FeatureCard'
-import TestimonialCard from '@/components/ui/TestimonialCard'
 import StatCard from '@/components/ui/StatCard'
 import { products } from '@/lib/products'
+import { getAllPosts } from '@/lib/blog'
 
-const stats = [
-  { value: '10K+', label: 'Active Users', icon: <Users className="w-6 h-6" /> },
-  { value: '5+', label: 'Products', icon: <Rocket className="w-6 h-6" /> },
-  { value: '4.8', label: 'Avg Rating', icon: <Star className="w-6 h-6" /> },
-  { value: '50+', label: 'Countries', icon: <Globe className="w-6 h-6" /> },
-]
+const extensionCount = products.filter((p) => p.category !== 'android-app').length
+const appCount = products.filter((p) => p.category === 'android-app').length
 
 const features = [
   {
     icon: <Shield className="w-6 h-6" />,
     title: 'Privacy Focused',
-    description: 'Your data stays yours. We never collect or sell your personal information.',
+    description: 'Each product collects only what its features need, and we never sell personal information.',
   },
   {
     icon: <Zap className="w-6 h-6" />,
     title: 'Lightning Fast',
-    description: 'Optimized for performance. Our products are lightweight and blazing fast.',
+    description: 'Lightweight builds that stay out of your way and do not slow down your browser or phone.',
   },
   {
     icon: <Lock className="w-6 h-6" />,
     title: 'Secure by Design',
-    description: 'Built with security best practices. Your safety is our top priority.',
+    description: 'Minimal permissions, no remotely loaded code in our extensions, and HTTPS everywhere.',
   },
   {
     icon: <Sparkles className="w-6 h-6" />,
@@ -49,28 +44,16 @@ const features = [
   },
 ]
 
-const testimonials = [
-  {
-    quote: "ProxyConnector Pro is exactly what I needed for managing proxies. Clean interface and works flawlessly!",
-    author: "Alex Chen",
-    role: "Security Researcher",
-    rating: 5,
-  },
-  {
-    quote: "QuizMaster AI helped me ace my certification exams. The explanations are incredibly helpful.",
-    author: "Sarah Johnson",
-    role: "IT Professional",
-    rating: 5,
-  },
-  {
-    quote: "1Click PDF Maker is a lifesaver for office documents. The formatting remains 100% accurate, and it works completely offline!",
-    author: "Michael Brown",
-    role: "Project Manager",
-    rating: 5,
-  },
-]
-
 export default function HomePage() {
+  const posts = getAllPosts()
+  const latestPosts = posts.slice(0, 6)
+  const stats = [
+    { value: String(extensionCount), label: 'Chrome extensions', icon: <Globe className="w-6 h-6" /> },
+    { value: String(appCount), label: 'Android apps', icon: <Rocket className="w-6 h-6" /> },
+    { value: String(posts.length), label: 'In-depth guides', icon: <Users className="w-6 h-6" /> },
+    { value: 'Free', label: 'To download', icon: <Star className="w-6 h-6" /> },
+  ]
+
   return (
     <>
       {/* Hero Section */}
@@ -89,7 +72,7 @@ export default function HomePage() {
               <div className="inline-flex items-center gap-2 px-5 py-2.5 bg-white/80 dark:bg-dark-900/80 backdrop-blur-sm rounded-full shadow-lg shadow-dark-900/5 mb-8 animate-fade-up border border-dark-100 dark:border-dark-800">
                 <span className="w-2 h-2 bg-primary rounded-full animate-pulse" />
                 <span className="text-sm font-medium text-dark-600 dark:text-dark-400">
-                  Building the future of browser extensions
+                  Chrome extensions, Android apps &amp; practical guides
                 </span>
               </div>
 
@@ -101,8 +84,8 @@ export default function HomePage() {
 
               {/* Subheadline */}
               <p className="text-lg md:text-xl text-dark-600 dark:text-dark-400 mb-10 max-w-2xl mx-auto animate-fade-up animate-delay-200">
-                We create powerful browser extensions and applications that enhance your productivity, 
-                protect your privacy, and simplify your digital life.
+                exevolv.io builds privacy-focused browser extensions and Android apps, and publishes
+                clear guides on browser safety, PDF workflows and studying smarter.
               </p>
 
               {/* CTAs */}
@@ -111,8 +94,8 @@ export default function HomePage() {
                   Explore Products
                   <ArrowRight className="w-5 h-5 ml-2" />
                 </Link>
-                <Link href="/about" className="btn-secondary text-lg px-8 py-4">
-                  Learn More
+                <Link href="/blog" className="btn-secondary text-lg px-8 py-4">
+                  Read the Guides
                 </Link>
               </div>
 
@@ -190,8 +173,8 @@ export default function HomePage() {
                 Quality Products You Can Trust
               </h2>
               <p className="text-dark-600 dark:text-dark-400 mb-8">
-                We're committed to building products that respect your privacy, 
-                work reliably, and make your life easier. Here's what sets us apart.
+                Every product is built and maintained by the same developer, with the smallest set of
+                permissions it needs and a clear privacy policy you can read before installing.
               </p>
               
               <div className="grid sm:grid-cols-2 gap-6">
@@ -211,41 +194,42 @@ export default function HomePage() {
                 />
               </div>
               
-              {/* Floating cards */}
-              <div className="absolute -top-4 -right-4 bg-white dark:bg-dark-800 rounded-xl shadow-xl p-4 animate-bounce-slow">
-                <div className="flex items-center gap-2">
-                  <Star className="w-5 h-5 text-yellow-500 fill-yellow-500" />
-                  <span className="font-bold text-dark-900 dark:text-white">4.8</span>
-                </div>
-              </div>
-              
-              <div className="absolute -bottom-4 -left-4 bg-white dark:bg-dark-800 rounded-xl shadow-xl p-4 animate-pulse-slow">
-                <div className="flex items-center gap-2">
-                  <Download className="w-5 h-5 text-primary" />
-                  <span className="font-bold text-dark-900 dark:text-white">10K+</span>
-                </div>
-              </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Testimonials Section */}
+      {/* Latest Guides */}
       <section className="section-padding bg-dark-50 dark:bg-dark-900">
         <div className="container-custom">
-          <div className="text-center mb-12 md:mb-16">
-            <span className="badge-primary mb-4">Testimonials</span>
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-dark-900 dark:text-white mb-4">
-              Loved by Users
-            </h2>
-            <p className="text-dark-600 dark:text-dark-400 max-w-2xl mx-auto">
-              Don't just take our word for it. Here's what our users have to say.
-            </p>
+          <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-10">
+            <div>
+              <span className="badge-primary mb-4">From the blog</span>
+              <h2 className="text-3xl md:text-4xl font-bold text-dark-900 dark:text-white mb-3">
+                Practical Guides
+              </h2>
+              <p className="text-dark-600 dark:text-dark-400 max-w-2xl">
+                Step-by-step help with browser privacy, extensions, PDFs on Android and studying effectively.
+              </p>
+            </div>
+            <Link href="/blog" className="btn-outline inline-flex items-center gap-2 self-start md:self-auto">
+              All articles
+              <ChevronRight className="w-4 h-4" />
+            </Link>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {testimonials.map((testimonial, index) => (
-              <TestimonialCard key={index} {...testimonial} />
+            {latestPosts.map((post) => (
+              <article key={post.slug} className="card card-hover p-6 flex flex-col">
+                <span className="badge-primary text-xs mb-3 self-start">{post.category}</span>
+                <h3 className="text-lg font-bold text-dark-900 dark:text-white mb-2 leading-snug">
+                  <Link href={`/blog/${post.slug}`} className="hover:text-primary transition-colors">
+                    {post.title}
+                  </Link>
+                </h3>
+                <p className="text-sm text-dark-600 dark:text-dark-400 leading-relaxed flex-1">{post.excerpt}</p>
+                <span className="text-xs text-dark-500 mt-4">{post.readTime}</span>
+              </article>
             ))}
           </div>
         </div>
@@ -267,8 +251,8 @@ export default function HomePage() {
               Ready to Get Started?
             </h2>
             <p className="text-xl text-white/80 mb-10">
-              Join thousands of users who are already enhancing their digital experience 
-              with our products. It's free to get started!
+              Browse the extensions and apps, or get in touch if you need help with your own
+              Android app, Chrome extension or Play Console listing.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <Link 

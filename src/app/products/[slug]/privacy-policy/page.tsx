@@ -23,6 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   return {
+    robots: { index: false, follow: true },
     title: `Privacy Policy - ${product.name}`,
     description: `Privacy policy for ${product.name}. Learn how we handle your data and protect your privacy.`,
   }

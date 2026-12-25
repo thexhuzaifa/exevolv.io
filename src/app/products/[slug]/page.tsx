@@ -3,10 +3,12 @@ import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import Breadcrumbs from '@/components/ui/Breadcrumbs'
 import ImageSlider from '@/components/ui/ImageSlider'
-import { ChromeInstallButton, PlayStoreButton, EdgeInstallButton, FirefoxInstallButton } from '@/components/ui/StoreButtons'
+import { ChromeInstallButton, PlayStoreButton } from '@/components/ui/StoreButtons'
 import { products, getProductBySlug } from '@/lib/products'
+import { productDetails } from '@/lib/productDetails'
+import { blogPosts } from '@/lib/blog'
 import * as Icons from 'lucide-react'
-import { Star, Users, Calendar, ArrowRight, Check, ChevronRight, Shield, Zap, BookOpen, ExternalLink } from 'lucide-react'
+import { Calendar, ArrowRight, Check, ChevronRight, Shield, BookOpen, ExternalLink, Info, Tag } from 'lucide-react'
 
 interface Props {
   params: { slug: string }
@@ -28,11 +30,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${product.name} - ${product.tagline}`,
     description: product.description,
-    keywords: [product.name, product.category, 'exevolv.io', ...product.tagline.split(' ')],
+    alternates: { canonical: `/products/${product.slug}` },
     openGraph: {
       title: `${product.name} - exevolv.io`,
       description: product.description,
       type: 'website',
+      url: `https://exevolv.io/products/${product.slug}`,
+      images: product.screenshots[0] ? [{ url: product.screenshots[0] }] : undefined,
     },
   }
 }
@@ -43,6 +47,12 @@ export default function ProductPage({ params }: Props) {
   if (!product) {
     notFound()
   }
+
+  const details = productDetails[product.slug]
+  const guides = (details?.relatedPosts ?? [])
+    .map((slug) => blogPosts.find((p) => p.slug === slug))
+    .filter((p): p is (typeof blogPosts)[number] => Boolean(p))
+  const hasStore = Boolean(product.storeUrl && product.storeId)
 
   const getIcon = (iconName: string) => {
     const IconComponent = (Icons as any)[iconName]
@@ -84,34 +94,30 @@ export default function ProductPage({ params }: Props) {
                 {product.description}
               </p>
 
-              {/* Stats */}
-              <div className="flex flex-wrap items-center gap-6 mb-8">
-                <div className="flex items-center gap-2">
-                  <Star className="w-5 h-5 text-yellow-500 fill-yellow-500" />
-                  <span className="font-semibold text-dark-900 dark:text-white">{product.rating}</span>
-                  <span className="text-dark-500">rating</span>
+              {/* Version info */}
+              <div className="flex flex-wrap items-center gap-6 mb-8 text-sm">
+                <div className="flex items-center gap-2 text-dark-500">
+                  <Tag className="w-4 h-4" />
+                  <span>Version {product.version}</span>
                 </div>
-                <div className="flex items-center gap-2">
-                  <Users className="w-5 h-5 text-primary" />
-                  <span className="font-semibold text-dark-900 dark:text-white">{product.users}</span>
-                  <span className="text-dark-500">users</span>
-                </div>
-                <div className="flex items-center gap-2">
-                  <Calendar className="w-5 h-5 text-dark-400" />
-                  <span className="text-dark-500">v{product.version}</span>
+                <div className="flex items-center gap-2 text-dark-500">
+                  <Calendar className="w-4 h-4" />
+                  <span>Updated {product.lastUpdated}</span>
                 </div>
               </div>
 
               {/* Install Buttons */}
               <div className="flex flex-wrap gap-4">
-                {product.category === 'chrome-extension' && (
-                  <>
-                    <ChromeInstallButton extensionId={product.storeId} />
-                    <EdgeInstallButton extensionId={product.storeId} />
-                  </>
+                {hasStore && product.category === 'chrome-extension' && (
+                  <ChromeInstallButton extensionId={product.storeId} />
                 )}
-                {product.category === 'android-app' && (
+                {hasStore && product.category === 'android-app' && (
                   <PlayStoreButton appId={product.storeId} />
+                )}
+                {!hasStore && (
+                  <Link href="/contact" className="btn-outline">
+                    Ask about availability
+                  </Link>
                 )}
                 {product.fiverrUrl && (
                   <a
@@ -149,6 +155,33 @@ export default function ProductPage({ params }: Props) {
         </div>
       </section>
 
+      {/* Overview */}
+      {details && (
+        <section className="section-padding bg-white dark:bg-dark-950 pb-0 md:pb-0 lg:pb-0">
+          <div className="container-custom">
+            <div className="grid lg:grid-cols-3 gap-10">
+              <div className="lg:col-span-2 prose max-w-none">
+                <h2>About {product.name}</h2>
+                {details.overview.map((para, i) => (
+                  <p key={i}>{para}</p>
+                ))}
+              </div>
+              <div className="card p-6 h-fit">
+                <h3 className="font-bold text-dark-900 dark:text-white mb-4">Good for</h3>
+                <ul className="space-y-3">
+                  {details.goodFor.map((item) => (
+                    <li key={item} className="flex gap-3 text-sm text-dark-600 dark:text-dark-400">
+                      <Check className="w-5 h-5 text-primary flex-shrink-0" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* Features Section */}
       <section className="section-padding bg-white dark:bg-dark-950">
         <div className="container-custom">
@@ -157,7 +190,7 @@ export default function ProductPage({ params }: Props) {
               Key Features
             </h2>
             <p className="text-dark-600 dark:text-dark-400 max-w-2xl mx-auto">
-              Discover what makes {product.name} stand out from the crowd.
+              What {product.name} can do.
             </p>
           </div>
 
@@ -187,31 +220,18 @@ export default function ProductPage({ params }: Props) {
               How It Works
             </h2>
             <p className="text-dark-600 dark:text-dark-400 max-w-2xl mx-auto">
-              Getting started with {product.name} is easy. Follow these simple steps.
+              Getting started with {product.name}.
             </p>
           </div>
 
           <div className="max-w-3xl mx-auto">
             <div className="space-y-6">
-              {[
-                {
-                  step: 1,
-                  title: 'Install the Extension/App',
-                  description: product.category === 'android-app' 
-                    ? 'Download from Google Play Store and install on your device.'
-                    : 'Click the install button above to add to your browser from the store.'
-                },
-                {
-                  step: 2,
-                  title: 'Open and Configure',
-                  description: 'Launch the app/extension and follow the initial setup wizard to configure your preferences.'
-                },
-                {
-                  step: 3,
-                  title: 'Start Using',
-                  description: 'You\'re all set! Start using the features and enjoy the enhanced experience.'
-                },
-              ].map((item) => (
+              {(details?.steps ?? [
+                { title: 'Install', description: 'Install from the official store listing.' },
+                { title: 'Open and set up', description: 'Open it and follow the first-run setup.' },
+                { title: 'Start using it', description: 'Use the features described above.' },
+              ]).map((item, index) => ({ ...item, step: index + 1 }))
+              .map((item) => (
                 <div key={item.step} className="flex gap-6">
                   <div className="flex-shrink-0">
                     <div className="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white font-bold text-lg">
@@ -233,60 +253,36 @@ export default function ProductPage({ params }: Props) {
         </div>
       </section>
 
-      {/* Reviews Section */}
-      <section className="section-padding bg-white dark:bg-dark-950">
-        <div className="container-custom">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-dark-900 dark:text-white mb-4">
-              User Reviews
-            </h2>
-            <div className="flex items-center justify-center gap-2 mb-4">
-              {Array.from({ length: 5 }).map((_, i) => (
-                <Star 
-                  key={i}
-                  className={`w-6 h-6 ${i < Math.floor(product.rating) ? 'text-yellow-500 fill-yellow-500' : 'text-dark-300'}`}
-                />
-              ))}
-              <span className="text-xl font-bold text-dark-900 dark:text-white ml-2">
-                {product.rating} out of 5
-              </span>
-            </div>
-            <p className="text-dark-600 dark:text-dark-400">
-              Based on reviews from {product.users} users
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {[
-              { name: 'Happy User', review: 'Excellent extension! Works exactly as described. Highly recommended.', rating: 5 },
-              { name: 'Power User', review: 'Great features and easy to use. The support team is very responsive.', rating: 5 },
-              { name: 'Satisfied Customer', review: 'Does what it promises. Clean interface and reliable performance.', rating: 4 },
-            ].map((review, index) => (
-              <div key={index} className="card p-6">
-                <div className="flex items-center gap-1 mb-3">
-                  {Array.from({ length: 5 }).map((_, i) => (
-                    <Star 
-                      key={i}
-                      className={`w-4 h-4 ${i < review.rating ? 'text-yellow-500 fill-yellow-500' : 'text-dark-300'}`}
-                    />
-                  ))}
-                </div>
-                <p className="text-dark-600 dark:text-dark-400 mb-4">
-                  "{review.review}"
-                </p>
-                <div className="flex items-center gap-3">
-                  <div className="w-8 h-8 bg-primary-100 dark:bg-primary-900/30 rounded-full flex items-center justify-center">
-                    <span className="text-sm font-semibold text-primary">{review.name.charAt(0)}</span>
-                  </div>
-                  <span className="font-medium text-dark-900 dark:text-white text-sm">
-                    {review.name}
-                  </span>
+      {/* Notice and related guides */}
+      {(details?.notice || guides.length > 0) && (
+        <section className="section-padding bg-white dark:bg-dark-950">
+          <div className="container-custom max-w-5xl">
+            {details?.notice && (
+              <div className="flex gap-4 p-6 rounded-2xl border border-primary-200 dark:border-primary-800 bg-primary-50/50 dark:bg-primary-900/10 mb-10">
+                <Info className="w-6 h-6 text-primary-700 dark:text-primary-300 flex-shrink-0" />
+                <div>
+                  <h2 className="font-bold text-lg text-dark-900 dark:text-white mb-1">{details.notice.title}</h2>
+                  <p className="text-dark-600 dark:text-dark-400 text-sm leading-relaxed">{details.notice.text}</p>
                 </div>
               </div>
-            ))}
+            )}
+            {guides.length > 0 && (
+              <>
+                <h2 className="text-2xl font-bold text-dark-900 dark:text-white mb-6">Related guides</h2>
+                <div className="grid md:grid-cols-3 gap-6">
+                  {guides.map((guide) => (
+                    <Link key={guide.slug} href={`/blog/${guide.slug}`} className="card card-hover p-6 group block">
+                      <span className="badge-primary text-xs mb-3 inline-block">{guide.category}</span>
+                      <h3 className="font-bold text-dark-900 dark:text-white group-hover:text-primary transition-colors leading-snug mb-2">{guide.title}</h3>
+                      <span className="text-sm text-primary-700 dark:text-primary-300 inline-flex items-center gap-1">Read <ArrowRight className="w-3.5 h-3.5" /></span>
+                    </Link>
+                  ))}
+                </div>
+              </>
+            )}
           </div>
-        </div>
-      </section>
+        </section>
+      )}
 
       {/* Quick Links */}
       <section className="py-12 bg-dark-50 dark:bg-dark-900">
@@ -379,14 +375,19 @@ export default function ProductPage({ params }: Props) {
             Ready to Get Started?
           </h2>
           <p className="text-xl text-white/80 mb-8 max-w-xl mx-auto">
-            Join {product.users} users already using {product.name}. It's free!
+            {hasStore ? `Install ${product.name} from the official store listing.` : 'Contact us and we will let you know where it is available.'}
           </p>
           <div className="flex flex-wrap justify-center gap-4">
-            {product.category === 'chrome-extension' && (
+            {hasStore && product.category === 'chrome-extension' && (
               <ChromeInstallButton extensionId={product.storeId} className="bg-white" />
             )}
-            {product.category === 'android-app' && (
+            {hasStore && product.category === 'android-app' && (
               <PlayStoreButton appId={product.storeId} />
+            )}
+            {!hasStore && (
+              <Link href="/contact" className="inline-flex items-center justify-center px-6 py-3 font-semibold text-primary-800 bg-white rounded-xl">
+                Contact us
+              </Link>
             )}
           </div>
         </div>
@@ -401,23 +402,19 @@ export default function ProductPage({ params }: Props) {
             '@type': 'SoftwareApplication',
             name: product.name,
             description: product.description,
-            applicationCategory: product.category === 'android-app' ? 'EducationalApplication' : 'BrowserApplication',
-            operatingSystem: product.category === 'android-app' ? 'Android' : 'Chrome, Firefox, Edge',
+            applicationCategory: product.category === 'android-app' ? 'MobileApplication' : 'BrowserApplication',
+            operatingSystem: product.category === 'android-app' ? 'Android' : 'Chrome',
+            url: `https://exevolv.io/products/${product.slug}`,
+            softwareVersion: product.version,
             offers: {
               '@type': 'Offer',
               price: '0',
               priceCurrency: 'USD'
             },
-            aggregateRating: {
-              '@type': 'AggregateRating',
-              ratingValue: product.rating,
-              ratingCount: 10,
-              bestRating: 5,
-              worstRating: 1
-            },
             author: {
               '@type': 'Organization',
-              name: 'exevolv.io'
+              name: 'exevolv.io',
+              url: 'https://exevolv.io'
             }
           })
         }}

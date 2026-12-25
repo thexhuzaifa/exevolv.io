@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { Product } from '@/lib/products'
 import { cn } from '@/lib/utils'
-import { Star, Users, Chrome, Smartphone, ExternalLink } from 'lucide-react'
+import { Calendar, Chrome, Smartphone, ExternalLink } from 'lucide-react'
 
 interface ProductCardProps {
   product: Product
@@ -49,7 +49,7 @@ export default function ProductCard({ product, featured = false }: ProductCardPr
         {/* Icon and Title */}
         <div className="flex items-start gap-4 mb-4">
           <div className="w-16 h-16 flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
-            <img src={product.icon} alt={`${product.name} Icon`} className="w-full h-full object-contain rounded-2xl" />
+            <img src={product.icon} alt={`${product.name} Icon`} width={64} height={64} loading="lazy" className="w-full h-full object-contain rounded-2xl" />
           </div>
           <div className="flex-1 min-w-0">
             <h3 className="font-bold text-xl text-dark-900 dark:text-white mb-1 group-hover:text-primary transition-colors">
@@ -68,15 +68,11 @@ export default function ProductCard({ product, featured = false }: ProductCardPr
 
         {/* Stats */}
         <div className="flex items-center gap-4 mb-6 text-sm">
-          <div className="flex items-center gap-1">
-            <Star className="w-4 h-4 text-yellow-500 fill-yellow-500" />
-            <span className="font-medium text-dark-900 dark:text-white">{product.rating}</span>
-          </div>
-          <div className="flex items-center gap-1 text-dark-500">
-            <Users className="w-4 h-4" />
-            <span>{product.users} users</span>
-          </div>
-          <span className="text-dark-400">v{product.version}</span>
+          <span className="text-dark-500">Version {product.version}</span>
+          <span className="flex items-center gap-1 text-dark-500">
+            <Calendar className="w-4 h-4" />
+            {product.lastUpdated}
+          </span>
         </div>
 
         {/* Actions */}
@@ -87,14 +83,17 @@ export default function ProductCard({ product, featured = false }: ProductCardPr
           >
             Learn More
           </Link>
-          <a 
-            href={product.storeUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-outline text-sm py-2 px-4"
-          >
-            <ExternalLink className="w-4 h-4" />
-          </a>
+          {product.storeUrl && (
+            <a 
+              href={product.storeUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-outline text-sm py-2 px-4"
+              aria-label={`Open ${product.name} in its store`}
+            >
+              <ExternalLink className="w-4 h-4" />
+            </a>
+          )}
         </div>
       </div>
     </div>

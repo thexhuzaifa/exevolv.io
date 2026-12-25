@@ -84,8 +84,8 @@ export const products: Product[] = [
     id: 'uc-max',
     name: 'UC Max',
     slug: 'uc-max',
-    tagline: 'Earn Real UC by completing tasks, surveys and solving PUBG quizes.',
-    description: 'UC Max is a mobile app that allows users to earn UC by completing various tasks, participating in surveys, and solving quizzes related to PUBG. It\'s a fun and engaging way to get in-game currency.',
+    tagline: 'Reward points for PUBG fans: quizzes, tasks and daily activities.',
+    description: 'UC Max is an Android rewards app for PUBG Mobile fans. You collect points by answering PUBG trivia quizzes, completing simple tasks and taking part in surveys, and you can redeem points for the UC rewards offered in the app once you reach the required balance. Rewards depend on availability and the app\'s terms. UC Max is an independent app and is not affiliated with, endorsed by or sponsored by KRAFTON, Tencent or PUBG Mobile.',
     category: 'android-app',
     icon: '/Assets/UCMAX/UCMAXlogo.png',
     screenshots: [
@@ -95,8 +95,8 @@ export const products: Product[] = [
     ],
     features: [
       {
-        title: 'Earn UC',
-        description: 'Complete tasks and surveys to earn real UC for PUBG.',
+        title: 'Collect Points',
+        description: 'Complete quizzes, tasks and surveys to collect reward points.',
         icon: 'DollarSign'
       },
       {
@@ -110,8 +110,8 @@ export const products: Product[] = [
         icon: 'Shield'
       },
       {
-        title: 'Easy Withdrawals',
-        description: 'Easily withdraw your earned UC to your PUBG account.',
+        title: 'Redeem Rewards',
+        description: 'Redeem collected points for the UC rewards offered in the app, subject to the app terms.',
         icon: 'Gift'
       },
       {
@@ -120,7 +120,7 @@ export const products: Product[] = [
         icon: 'Lock'
       }
     ],
-    storeUrl: '#',
+    storeUrl: '',
     storeId: '',
     rating: 4.5,
     users: '1K+',
@@ -135,8 +135,8 @@ export const products: Product[] = [
     id: 'quizmaster-ai',
     name: 'QuizMaster AI',
     slug: 'quizmaster-ai',
-    tagline: 'Instant Quiz Solver – Your Intelligent Study Companion',
-    description: 'Transform the way you approach online quizzes and multiple-choice questions with QuizMaster AI. Our advanced artificial intelligence technology scans your screen, extracts questions, and provides accurate answers with comprehensive explanations in seconds.',
+    tagline: 'AI Study Helper – Understand Questions, Learn Faster',
+    description: 'QuizMaster AI is a study companion for practice questions and multiple-choice revision. It reads a question from your screen, suggests an answer and, more importantly, explains the reasoning step by step so you understand the topic. It is built for self-study and practice, not for use in graded exams where outside help is not allowed.',
     category: 'chrome-extension',
     icon: '/Assets/QuizMasterAI-Extension/QuizMasterAI-Extension-logo.png',
     screenshots: [
@@ -147,12 +147,12 @@ export const products: Product[] = [
     features: [
       {
         title: 'Scan and Solve',
-        description: 'Capture any quiz or test on your screen with a single click. AI-powered OCR extracts all visible questions instantly.',
+        description: 'Capture a practice question on your screen with one click. OCR extracts the text so you do not have to retype it.',
         icon: 'Scan'
       },
       {
-        title: 'Instant Answers',
-        description: 'Receive correct answers within seconds powered by state-of-the-art language models.',
+        title: 'Suggested Answers',
+        description: 'Get a suggested answer from a large language model in seconds. AI can be wrong, so always check it against your notes.',
         icon: 'Zap'
       },
       {
@@ -231,8 +231,8 @@ export const products: Product[] = [
         icon: 'Shield'
       }
     ],
-    storeUrl: 'https://chromewebstore.google.com/detail/pulser-pro',
-    storeId: '',
+    storeUrl: 'https://chromewebstore.google.com/detail/pulser-pro-sound-booster/cljbmfpenjgogemhkgpjmngfighhpeob',
+    storeId: 'cljbmfpenjgogemhkgpjmngfighhpeob',
     rating: 5.0,
     users: '10+',
     version: '1.1.0',
@@ -300,8 +300,8 @@ export const products: Product[] = [
     id: 'quizmaster-ai-android',
     name: 'QuizMaster AI App',
     slug: 'quizmaster-ai-android',
-    tagline: 'Instant Quiz Solver – Android App',
-    description: 'QuizMaster AI is a powerful mobile application designed to help you solve quizzes instantly. Simply scan any question on your screen or from your camera, and our advanced AI will provide detailed solutions with comprehensive explanations.',
+    tagline: 'AI Study Helper for Android',
+    description: 'QuizMaster AI for Android helps you revise. Scan a practice question with your camera or from your screen and get a step-by-step explanation of how to reach the answer, so you learn the method and not only the result. It is meant for homework practice and self-study, not for graded exams where outside help is not allowed.',
     category: 'android-app',
     icon: '/Assets/QuizMasterApp/QuizMasterAI-App-logo.png',
     screenshots: [
@@ -312,7 +312,7 @@ export const products: Product[] = [
     features: [
       {
         title: 'Scan and Solve',
-        description: 'Capture any quiz using your camera or floating screen capture widget for instant AI solutions.',
+        description: 'Capture a practice question with your camera or the floating screen-capture button and get a worked explanation.',
         icon: 'Scan'
       },
       {
@@ -388,7 +388,7 @@ export const products: Product[] = [
         icon: 'Shield'
       }
     ],
-    storeUrl: 'https://play.google.com/store',
+    storeUrl: '',
     storeId: '',
     rating: 5.0,
     users: '100+',

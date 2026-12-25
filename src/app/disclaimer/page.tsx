@@ -3,6 +3,7 @@ import Breadcrumbs from '@/components/ui/Breadcrumbs'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/disclaimer' },
   title: 'Disclaimer',
   description: 'Read the disclaimer for exevolv.io. This page covers general content disclaimer, advertising disclosure, affiliate disclosure, and limitation of liability.',
   openGraph: {
@@ -169,7 +170,7 @@ export default function DisclaimerPage() {
               If you have any questions about this Disclaimer, please contact us:
             </p>
             <ul>
-              <li>Email: <a href="mailto:hello@exevolv.io">hello@exevolv.io</a></li>
+              <li>Email: <a href="mailto:huzaifa@exevolv.io">huzaifa@exevolv.io</a></li>
               <li>Website: <Link href="/contact">Contact Page</Link></li>
               <li>Location: Faisalabad, Pakistan</li>
             </ul>

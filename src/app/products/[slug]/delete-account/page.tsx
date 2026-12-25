@@ -23,6 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   return {
+    robots: { index: false, follow: true },
     title: `Delete Account - ${product.name}`,
     description: `Request account deletion for ${product.name}.`,
   }
