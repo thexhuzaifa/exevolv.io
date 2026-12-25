@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Contact Us - exevolv.io',
     description: 'Get in touch with the exevolv.io team.',
+    images: [{ url: '/og-image.png', width: 1200, height: 630 }],
   },
 }
 

@@ -1,4 +1,4 @@
-You set up a proxy, open an "what is my IP" site, and it shows the proxy's address. Job done? Not always. A feature called WebRTC can still expose your real IP address to any website that asks for it, even while ordinary page traffic goes through the proxy. This is known as a **WebRTC leak**.
+You set up a proxy, open a "what is my IP" site, and it shows the proxy's address. Job done? Not always. A feature called WebRTC can still expose your real IP address to any website that asks for it, even while ordinary page traffic goes through the proxy. This is known as a **WebRTC leak**.
 
 This article explains what WebRTC is, why the leak happens, how to test your own browser in about two minutes, and which fixes work without breaking video calls.
 

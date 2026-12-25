@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: product.description,
       type: 'website',
       url: `https://exevolv.io/products/${product.slug}`,
-      images: product.screenshots[0] ? [{ url: product.screenshots[0] }] : undefined,
+      images: [{ url: product.screenshots[0] ?? '/og-image.png' }],
     },
   }
 }

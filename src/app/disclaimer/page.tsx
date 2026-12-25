@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Disclaimer - exevolv.io',
     description: 'Disclaimer and advertising disclosure for exevolv.io.',
+    images: [{ url: '/og-image.png', width: 1200, height: 630 }],
   },
 }
 

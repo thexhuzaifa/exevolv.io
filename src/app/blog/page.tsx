@@ -12,6 +12,7 @@ export const metadata: Metadata = {
     title: 'Blog - exevolv.io',
     description: 'Practical guides on browser privacy, extension safety, PDF workflows, studying smarter and app publishing.',
     url: 'https://exevolv.io/blog',
+    images: [{ url: '/og-image.png', width: 1200, height: 630 }],
   },
 }
 
