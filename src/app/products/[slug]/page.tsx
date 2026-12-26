@@ -1,4 +1,5 @@
 import { Metadata } from 'next'
+import { pageTitle, productTitle, shortDescription } from '@/lib/seo'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import Breadcrumbs from '@/components/ui/Breadcrumbs'
@@ -28,12 +29,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   return {
-    title: `${product.name} - ${product.tagline}`,
-    description: product.description,
+    title: pageTitle(productTitle(product.name, product.tagline)),
+    description: shortDescription(product.description),
     alternates: { canonical: `/products/${product.slug}` },
     openGraph: {
       title: `${product.name} - exevolv.io`,
-      description: product.description,
+      description: shortDescription(product.description),
       type: 'website',
       url: `https://exevolv.io/products/${product.slug}`,
       images: [{ url: product.screenshots[0] ?? '/og-image.png' }],

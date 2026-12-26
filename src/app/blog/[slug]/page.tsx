@@ -1,4 +1,5 @@
 import { Metadata } from 'next'
+import { pageTitle, shortDescription } from '@/lib/seo'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import Breadcrumbs from '@/components/ui/Breadcrumbs'
@@ -25,8 +26,8 @@ export function generateMetadata({ params }: BlogPostPageProps): Metadata {
 
   const url = `https://exevolv.io/blog/${post.slug}`
   return {
-    title: post.metaTitle,
-    description: post.metaDescription,
+    title: pageTitle(post.metaTitle),
+    description: shortDescription(post.metaDescription),
     alternates: { canonical: `/blog/${post.slug}` },
     authors: [{ name: post.author, url: 'https://exevolv.io/about' }],
     keywords: post.tags,

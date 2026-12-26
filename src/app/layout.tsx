@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     default: 'exevolv.io - Innovative Browser Extensions & Apps',
     template: '%s | exevolv.io'
   },
-  description: 'exevolv.io builds privacy-focused Chrome extensions and Android apps, and publishes practical guides on browser privacy, extension safety, PDF workflows and studying smarter.',
+  description: 'Privacy-focused Chrome extensions and Android apps from exevolv.io, plus practical guides on browser privacy, extension safety, PDFs and studying.',
   keywords: ['browser extensions', 'chrome extensions', 'android apps', 'browser privacy', 'extension security', 'pdf tools', 'study tips', 'productivity tools'],
   authors: [{ name: 'Muhammad Huzaifa', url: 'https://exevolv.io/about' }],
   creator: 'Muhammad Huzaifa',

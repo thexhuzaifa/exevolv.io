@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import type { Metadata } from 'next'
 import { 
   ArrowRight, 
   Shield, 
@@ -57,6 +58,10 @@ const promises = [
   'A guide, FAQ and privacy policy for every product',
   'Free to download, and easy to remove whenever you like',
 ]
+
+export const metadata: Metadata = {
+  alternates: { canonical: '/' },
+}
 
 export default function HomePage() {
   const posts = getAllPosts()
