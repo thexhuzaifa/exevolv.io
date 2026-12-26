@@ -82,6 +82,12 @@ export default function RootLayout({
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <link rel="manifest" href="/manifest.json" />
+        {/* Apply the saved theme before paint to avoid a flash */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try { if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark') } catch (e) {}`,
+          }}
+        />
         {/* Google Consent Mode v2: everything off until the visitor chooses in the cookie banner */}
         <script
           dangerouslySetInnerHTML={{

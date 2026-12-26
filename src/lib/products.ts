@@ -70,7 +70,7 @@ export const products: Product[] = [
         icon: 'ShieldCheck'
       }
     ],
-    storeUrl: 'https://chromewebstore.google.com/detail/ip-filter-exchange/abnppbcbieejncolbmahjmbfallhinie',
+    storeUrl: 'https://chromewebstore.google.com/detail/abnppbcbieejncolbmahjmbfallhinie',
     storeId: 'abnppbcbieejncolbmahjmbfallhinie',
     rating: 5.0,
     users: '100+',
@@ -120,8 +120,8 @@ export const products: Product[] = [
         icon: 'Lock'
       }
     ],
-    storeUrl: '',
-    storeId: '',
+    storeUrl: 'https://play.google.com/store/apps/details?id=com.uc.max',
+    storeId: 'com.uc.max',
     rating: 4.5,
     users: '1K+',
     version: '1.0.0',
@@ -331,8 +331,8 @@ export const products: Product[] = [
         icon: 'Layers'
       }
     ],
-    storeUrl: 'https://play.google.com/store/apps/details?id=com.exevolv.quizmasterai',
-    storeId: 'com.exevolv.quizmasterai',
+    storeUrl: 'https://play.google.com/store/apps/details?id=com.quizmaster.ai',
+    storeId: 'com.quizmaster.ai',
     rating: 5.0,
     users: '50+',
     version: '1.0.0',

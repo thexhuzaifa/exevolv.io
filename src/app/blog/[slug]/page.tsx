@@ -6,6 +6,8 @@ import { Clock, ArrowLeft, ArrowRight, Calendar } from 'lucide-react'
 import { AUTHOR, blogPosts, getAllPosts, getBlogPostBySlug } from '@/lib/blog'
 import { getProductBySlug } from '@/lib/products'
 import { markdownToHtml, extractHeadings } from '@/lib/markdown'
+import CategoryBadge from '@/components/ui/CategoryBadge'
+import ReadingProgress from '@/components/ui/ReadingProgress'
 
 interface BlogPostPageProps {
   params: { slug: string }
@@ -66,12 +68,13 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
 
   return (
     <>
-      <section className="relative gradient-bg py-12 md:py-20 overflow-hidden">
+      <ReadingProgress />
+      <section className="relative gradient-bg py-10 md:py-14 overflow-hidden">
         <div className="container-custom relative">
           <Breadcrumbs items={[{ label: 'Blog', href: '/blog' }, { label: post.title }]} />
           <div className="max-w-3xl">
             <div className="flex flex-wrap items-center gap-3 mb-5 text-sm text-dark-500 dark:text-dark-400">
-              <span className="badge-primary px-3 py-1">{post.category}</span>
+              <CategoryBadge category={post.category} />
               <span className="flex items-center gap-1.5"><Clock className="w-4 h-4" />{post.readTime}</span>
             </div>
             <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-dark-900 dark:text-white mb-5 leading-[1.15]">
@@ -198,7 +201,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
             <div className="grid md:grid-cols-3 gap-6">
               {related.map((p) => (
                 <Link key={p.slug} href={`/blog/${p.slug}`} className="card card-hover p-6 group block">
-                  <span className="badge-primary text-xs mb-3 inline-block">{p.category}</span>
+                  <CategoryBadge category={p.category} className="mb-3" />
                   <h3 className="font-bold text-dark-900 dark:text-white group-hover:text-primary transition-colors mb-2 leading-snug">{p.title}</h3>
                   <p className="text-sm text-dark-600 dark:text-dark-400 line-clamp-2">{p.excerpt}</p>
                 </Link>

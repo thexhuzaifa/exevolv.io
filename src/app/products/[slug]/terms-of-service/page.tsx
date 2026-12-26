@@ -38,7 +38,7 @@ export default function TermsPage({ params }: Props) {
 
   return (
     <>
-      <section className="gradient-bg py-16 md:py-24">
+      <section className="gradient-bg py-10 md:py-14">
         <div className="container-custom">
           <Breadcrumbs 
             items={[
@@ -141,7 +141,7 @@ export default function TermsPage({ params }: Props) {
               If you have questions about these Terms, please contact us at:
             </p>
             <ul>
-              <li>Email: <a href="mailto:legal@exevolv.io">legal@exevolv.io</a></li>
+              <li>Email: <a href="mailto:huzaifa@exevolv.io">huzaifa@exevolv.io</a></li>
               <li>Website: <a href="https://exevolv.io/contact">exevolv.io/contact</a></li>
             </ul>
           </div>

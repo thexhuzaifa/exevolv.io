@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export default function RefundPolicyPage() {
   return (
     <>
-      <section className="gradient-bg py-16 md:py-24">
+      <section className="gradient-bg py-10 md:py-14">
         <div className="container-custom">
           <Breadcrumbs items={[{ label: 'Refund Policy' }]} />
           
@@ -84,7 +84,7 @@ export default function RefundPolicyPage() {
               <li>Reason for refund (optional but helpful)</li>
             </ul>
             <p>
-              Send your refund request to: <a href="mailto:billing@exevolv.io">billing@exevolv.io</a>
+              Send your refund request to: <a href="mailto:huzaifa@exevolv.io">huzaifa@exevolv.io</a>
             </p>
 
             <h2>Non-Refundable Items</h2>
@@ -120,7 +120,7 @@ export default function RefundPolicyPage() {
               If you have questions about our refund policy, please contact us:
             </p>
             <ul>
-              <li>Email: <a href="mailto:billing@exevolv.io">billing@exevolv.io</a></li>
+              <li>Email: <a href="mailto:huzaifa@exevolv.io">huzaifa@exevolv.io</a></li>
               <li>Website: <Link href="/contact">exevolv.io/contact</Link></li>
             </ul>
           </div>

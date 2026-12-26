@@ -61,7 +61,7 @@ export default function AboutPage() {
   return (
     <>
       {/* Hero Section */}
-      <section className="relative gradient-bg py-16 md:py-24 overflow-hidden">
+      <section className="relative gradient-bg py-10 md:py-14 overflow-hidden">
         <div className="absolute inset-0 overflow-hidden">
           <div className="absolute -top-40 -right-40 w-96 h-96 bg-primary/5 rounded-full blur-3xl" />
           <div className="absolute -bottom-20 -left-20 w-72 h-72 bg-primary/5 rounded-full blur-3xl" />
@@ -139,7 +139,7 @@ export default function AboutPage() {
             {milestones.map((milestone, index) => (
               <div key={milestone.year + milestone.event} className="flex gap-6 mb-8 last:mb-0">
                 <div className="flex flex-col items-center">
-                  <div className="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white font-bold text-sm">
+                  <div className="w-12 h-12 bg-primary-700 rounded-full flex items-center justify-center text-white font-bold text-sm">
                     {milestone.year.slice(2)}
                   </div>
                   {index < milestones.length - 1 && (
@@ -192,7 +192,7 @@ export default function AboutPage() {
       </section>
 
       {/* Stats */}
-      <section className="py-12 bg-primary">
+      <section className="py-12 bg-gradient-to-br from-primary-700 to-primary-900">
         <div className="container-custom">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             <div>

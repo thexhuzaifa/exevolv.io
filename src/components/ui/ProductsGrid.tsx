@@ -34,7 +34,7 @@ export default function ProductsGrid({ initialProducts }: ProductsGridProps) {
               onClick={() => setActiveCategory(category.id)}
               className={`inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-medium transition-colors ${
                 isActive 
-                  ? 'bg-primary text-white' 
+                  ? 'bg-primary-700 text-white' 
                   : 'bg-dark-100 text-dark-700 dark:bg-dark-800 dark:text-dark-300 hover:bg-dark-200 dark:hover:bg-dark-700'
               }`}
             >

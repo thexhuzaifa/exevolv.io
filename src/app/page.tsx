@@ -17,6 +17,7 @@ import FeatureCard from '@/components/ui/FeatureCard'
 import StatCard from '@/components/ui/StatCard'
 import { products } from '@/lib/products'
 import { getAllPosts } from '@/lib/blog'
+import CategoryBadge from '@/components/ui/CategoryBadge'
 
 const extensionCount = products.filter((p) => p.category !== 'android-app').length
 const appCount = products.filter((p) => p.category === 'android-app').length
@@ -57,61 +58,74 @@ export default function HomePage() {
   return (
     <>
       {/* Hero Section */}
-      <section className="relative overflow-hidden gradient-bg min-h-[90vh] flex items-center">
-        {/* Background decoration */}
-        <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute -top-40 -right-40 w-96 h-96 bg-primary/10 rounded-full blur-3xl animate-pulse-slow" />
-          <div className="absolute -bottom-40 -left-40 w-96 h-96 bg-primary/10 rounded-full blur-3xl animate-pulse-slow" />
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/5 rounded-full blur-3xl" />
+      <section className="relative overflow-hidden gradient-bg">
+        <div className="absolute inset-0 overflow-hidden pointer-events-none">
+          <div className="absolute -top-40 -right-40 w-96 h-96 bg-primary/10 rounded-full blur-3xl" />
+          <div className="absolute -bottom-40 -left-40 w-96 h-96 bg-primary/10 rounded-full blur-3xl" />
         </div>
 
-        <div className="container-custom relative w-full">
-          <div className="py-20 md:py-32 lg:py-40">
-            <div className="max-w-4xl mx-auto text-center">
-              {/* Badge */}
-              <div className="inline-flex items-center gap-2 px-5 py-2.5 bg-white/80 dark:bg-dark-900/80 backdrop-blur-sm rounded-full shadow-lg shadow-dark-900/5 mb-8 animate-fade-up border border-dark-100 dark:border-dark-800">
-                <span className="w-2 h-2 bg-primary rounded-full animate-pulse" />
+        <div className="container-custom relative">
+          <div className="grid lg:grid-cols-12 gap-12 items-center py-14 md:py-20 lg:py-24">
+            <div className="lg:col-span-7 text-center lg:text-left">
+              <div className="inline-flex items-center gap-2 px-4 py-2 bg-white/80 dark:bg-dark-900/80 backdrop-blur-sm rounded-full shadow-sm mb-6 border border-dark-100 dark:border-dark-800">
+                <span className="w-2 h-2 bg-primary rounded-full" />
                 <span className="text-sm font-medium text-dark-600 dark:text-dark-400">
                   Chrome extensions, Android apps &amp; practical guides
                 </span>
               </div>
 
-              {/* Headline */}
-              <h1 className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-dark-900 dark:text-white mb-6 animate-fade-up animate-delay-100 leading-[1.1]">
-                Innovative Tools for a
-                <span className="gradient-text block mt-2">Better Digital Experience</span>
+              <h1 className="text-4xl md:text-5xl xl:text-6xl font-bold text-dark-900 dark:text-white mb-6 leading-[1.1]">
+                Useful tools that
+                <span className="gradient-text block mt-1">respect your privacy</span>
               </h1>
 
-              {/* Subheadline */}
-              <p className="text-lg md:text-xl text-dark-600 dark:text-dark-400 mb-10 max-w-2xl mx-auto animate-fade-up animate-delay-200">
-                exevolv.io builds privacy-focused browser extensions and Android apps, and publishes
+              <p className="text-lg md:text-xl text-dark-600 dark:text-dark-400 mb-8 max-w-2xl mx-auto lg:mx-0">
+                exevolv.io builds lightweight browser extensions and Android apps, and publishes
                 clear guides on browser safety, PDF workflows and studying smarter.
               </p>
 
-              {/* CTAs */}
-              <div className="flex flex-col sm:flex-row items-center justify-center gap-4 animate-fade-up animate-delay-300">
-                <Link href="/products" className="btn-primary text-lg px-8 py-4">
+              <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                <Link href="/products" className="btn-primary text-lg px-8 py-4 w-full sm:w-auto">
                   Explore Products
                   <ArrowRight className="w-5 h-5 ml-2" />
                 </Link>
-                <Link href="/blog" className="btn-secondary text-lg px-8 py-4">
+                <Link href="/blog" className="btn-secondary text-lg px-8 py-4 w-full sm:w-auto">
                   Read the Guides
                 </Link>
               </div>
 
-              {/* Trust badges */}
-              <div className="mt-12 flex flex-wrap items-center justify-center gap-6 text-sm text-dark-500 animate-fade-up animate-delay-400">
-                <div className="flex items-center gap-2">
-                  <CheckCircle className="w-5 h-5 text-primary" />
-                  <span>Privacy First</span>
-                </div>
-                <div className="flex items-center gap-2">
-                  <CheckCircle className="w-5 h-5 text-primary" />
-                  <span>Free to Use</span>
-                </div>
-                <div className="flex items-center gap-2">
-                  <CheckCircle className="w-5 h-5 text-primary" />
-                  <span>Regular Updates</span>
+              <ul className="mt-8 flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-sm text-dark-600 dark:text-dark-400">
+                <li className="flex items-center gap-2"><CheckCircle className="w-5 h-5 text-primary-600" />Free to download</li>
+                <li className="flex items-center gap-2"><CheckCircle className="w-5 h-5 text-primary-600" />Minimal permissions</li>
+                <li className="flex items-center gap-2"><CheckCircle className="w-5 h-5 text-primary-600" />Clear privacy policies</li>
+              </ul>
+            </div>
+
+            {/* Product icon grid */}
+            <div className="lg:col-span-5">
+              <div className="relative mx-auto max-w-md">
+                <div className="absolute inset-0 bg-gradient-to-tr from-primary-200/60 to-transparent dark:from-primary-900/30 rounded-[2rem] rotate-3" />
+                <div className="relative bg-white/90 dark:bg-dark-900/90 backdrop-blur rounded-[2rem] shadow-2xl shadow-dark-900/10 border border-dark-100 dark:border-dark-800 p-6">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-dark-500 mb-4">Our products</p>
+                  <ul className="grid grid-cols-2 gap-3">
+                    {products.slice(0, 6).map((product) => (
+                      <li key={product.id}>
+                        <Link
+                          href={`/products/${product.slug}`}
+                          className="flex items-center gap-3 p-3 rounded-xl border border-dark-100 dark:border-dark-800 hover:border-primary-300 hover:bg-primary-50/60 dark:hover:bg-primary-900/20 transition-colors"
+                        >
+                          <img src={product.icon} alt="" width={36} height={36} className="w-9 h-9 rounded-lg object-contain flex-shrink-0" />
+                          <span className="min-w-0">
+                            <span className="block text-sm font-semibold text-dark-900 dark:text-white truncate">{product.name}</span>
+                            <span className="block text-xs text-dark-500">{product.category === 'android-app' ? 'Android' : 'Chrome'}</span>
+                          </span>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                  <Link href="/products" className="mt-4 flex items-center justify-center gap-1 text-sm font-medium text-primary-700 dark:text-primary-300 hover:gap-2 transition-all">
+                    See all {products.length} products <ChevronRight className="w-4 h-4" />
+                  </Link>
                 </div>
               </div>
             </div>
@@ -140,8 +154,8 @@ export default function HomePage() {
               Built for You
             </h2>
             <p className="text-dark-600 dark:text-dark-400 max-w-2xl mx-auto">
-              Discover our collection of carefully crafted browser extensions and applications 
-              designed to enhance your digital experience.
+              Chrome extensions for privacy, audio, ad blocking and study, plus Android apps for PDFs,
+              revision and PUBG trivia. Each one has its own guide, FAQ and privacy policy.
             </p>
           </div>
 
@@ -221,7 +235,7 @@ export default function HomePage() {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {latestPosts.map((post) => (
               <article key={post.slug} className="card card-hover p-6 flex flex-col">
-                <span className="badge-primary text-xs mb-3 self-start">{post.category}</span>
+                <CategoryBadge category={post.category} className="mb-3 self-start" />
                 <h3 className="text-lg font-bold text-dark-900 dark:text-white mb-2 leading-snug">
                   <Link href={`/blog/${post.slug}`} className="hover:text-primary transition-colors">
                     {post.title}
@@ -236,7 +250,7 @@ export default function HomePage() {
       </section>
 
       {/* CTA Section */}
-      <section className="section-padding bg-gradient-to-br from-primary via-primary-600 to-primary-800 relative overflow-hidden">
+      <section className="section-padding bg-gradient-to-br from-primary-700 via-primary-800 to-primary-900 relative overflow-hidden">
         {/* Background decoration */}
         <div className="absolute inset-0 overflow-hidden">
           <div className="absolute top-0 right-0 w-96 h-96 bg-white/10 rounded-full blur-3xl" />

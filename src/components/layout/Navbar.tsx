@@ -1,6 +1,7 @@
 'use client'
 
 import Link from 'next/link'
+import { usePathname } from 'next/navigation'
 import { useState, useEffect } from 'react'
 import { Menu, X, ChevronDown, Moon, Sun } from 'lucide-react'
 import { cn } from '@/lib/utils'
@@ -31,22 +32,44 @@ export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false)
   const [isDark, setIsDark] = useState(false)
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null)
+  const pathname = usePathname()
+
+  const isActive = (href: string) => (href === '/' ? pathname === '/' : pathname === href || pathname.startsWith(`${href}/`))
 
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 10)
     }
-    window.addEventListener('scroll', handleScroll)
+    handleScroll()
+    window.addEventListener('scroll', handleScroll, { passive: true })
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
 
+  // Remember the theme the visitor picked
   useEffect(() => {
-    if (isDark) {
-      document.documentElement.classList.add('dark')
-    } else {
-      document.documentElement.classList.remove('dark')
+    try {
+      setIsDark(localStorage.getItem('theme') === 'dark')
+    } catch {
+      // storage unavailable
     }
-  }, [isDark])
+  }, [])
+
+  const toggleTheme = () => {
+    const next = !isDark
+    setIsDark(next)
+    document.documentElement.classList.toggle('dark', next)
+    try {
+      localStorage.setItem('theme', next ? 'dark' : 'light')
+    } catch {
+      // storage unavailable
+    }
+  }
+
+  // Close menus after navigating
+  useEffect(() => {
+    setIsOpen(false)
+    setActiveDropdown(null)
+  }, [pathname])
 
   return (
     <nav 
@@ -54,7 +77,7 @@ export default function Navbar() {
         'fixed top-0 left-0 right-0 z-50 transition-all duration-300',
         isScrolled 
           ? 'bg-white/95 dark:bg-dark-950/95 backdrop-blur-md shadow-lg shadow-dark-900/5' 
-          : 'bg-transparent'
+          : 'bg-white/80 dark:bg-dark-950/80 backdrop-blur-sm'
       )}
     >
       <div className="container-custom">
@@ -81,9 +104,12 @@ export default function Navbar() {
               >
                 <Link
                   href={item.href}
+                  aria-current={isActive(item.href) ? 'page' : undefined}
                   className={cn(
                     'flex items-center gap-1 px-4 py-2 text-sm font-medium rounded-lg transition-colors',
-                    'text-dark-700 dark:text-dark-300 hover:text-primary hover:bg-primary-50 dark:hover:bg-primary-900/20'
+                    isActive(item.href)
+                      ? 'text-primary-700 bg-primary-50 dark:text-primary-300 dark:bg-primary-900/20'
+                      : 'text-dark-700 dark:text-dark-300 hover:text-primary hover:bg-primary-50 dark:hover:bg-primary-900/20'
                   )}
                 >
                   {item.name}
@@ -114,7 +140,7 @@ export default function Navbar() {
           <div className="flex items-center gap-3">
             {/* Dark Mode Toggle */}
             <button
-              onClick={() => setIsDark(!isDark)}
+              onClick={toggleTheme}
               className="p-2 rounded-lg text-dark-600 dark:text-dark-400 hover:bg-dark-100 dark:hover:bg-dark-800 transition-colors"
               aria-label="Toggle dark mode"
             >
@@ -131,6 +157,7 @@ export default function Navbar() {
               onClick={() => setIsOpen(!isOpen)}
               className="lg:hidden p-2 rounded-lg text-dark-600 dark:text-dark-400 hover:bg-dark-100 dark:hover:bg-dark-800 transition-colors"
               aria-label="Toggle menu"
+              aria-expanded={isOpen}
             >
               {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
             </button>
@@ -147,7 +174,11 @@ export default function Navbar() {
                 <Link
                   href={item.href}
                   onClick={() => setIsOpen(false)}
-                  className="block px-4 py-3 text-base font-medium text-dark-700 dark:text-dark-300 hover:text-primary hover:bg-primary-50 dark:hover:bg-primary-900/20 rounded-lg"
+                  aria-current={isActive(item.href) ? 'page' : undefined}
+                  className={cn(
+                    'block px-4 py-3 text-base font-medium rounded-lg hover:text-primary hover:bg-primary-50 dark:hover:bg-primary-900/20',
+                    isActive(item.href) ? 'text-primary-700 dark:text-primary-300' : 'text-dark-700 dark:text-dark-300'
+                  )}
                 >
                   {item.name}
                 </Link>

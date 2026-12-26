@@ -163,7 +163,7 @@ export default function FAQsPage() {
   return (
     <>
       {/* Hero Section */}
-      <section className="relative gradient-bg py-16 md:py-24 overflow-hidden">
+      <section className="relative gradient-bg py-10 md:py-14 overflow-hidden">
         <div className="absolute inset-0 overflow-hidden">
           <div className="absolute -top-40 -right-40 w-96 h-96 bg-primary/5 rounded-full blur-3xl" />
         </div>
@@ -211,7 +211,7 @@ export default function FAQsPage() {
                       onClick={() => setActiveCategory(category.id)}
                       className={`w-full text-left px-4 py-2 rounded-lg text-sm font-medium transition-colors ${
                         activeCategory === category.id
-                          ? 'bg-primary text-white'
+                          ? 'bg-primary-700 text-white'
                           : 'text-dark-600 dark:text-dark-400 hover:bg-dark-100 dark:hover:bg-dark-800'
                       }`}
                     >

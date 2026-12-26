@@ -9,6 +9,7 @@ const footerLinks = {
     { name: 'Pulser Pro', href: '/products/pulser-pro' },
     { name: 'ZeroAds', href: '/products/zeroadsblocker' },
     { name: '1Click PDF Maker', href: '/products/oneclickpdfmaker' },
+    { name: 'UC Max', href: '/products/uc-max' },
     { name: 'All Products', href: '/products' },
   ],
   company: [
@@ -46,14 +47,14 @@ export default function Footer() {
         <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8">
           {/* Brand */}
           <div className="col-span-2">
-            <Link href="/" className="flex items-center gap-2 mb-4 group">
+            <Link href="/" className="inline-flex items-center mb-4 group bg-white rounded-xl px-3 py-2" aria-label="exevolv.io home">
               <img 
                 src="/Assets/logo.png" 
                 alt="exevolv.io logo" 
                 width={160}
                 height={40}
                 loading="lazy"
-                className="h-10 w-auto object-contain transition-transform group-hover:scale-105" 
+                className="h-8 w-auto object-contain transition-transform group-hover:scale-105" 
               />
             </Link>
             <p className="text-dark-400 text-sm mb-6 max-w-xs">

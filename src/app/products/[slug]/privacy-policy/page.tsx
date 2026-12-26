@@ -38,7 +38,7 @@ export default function PrivacyPolicyPage({ params }: Props) {
 
   return (
     <>
-      <section className="gradient-bg py-16 md:py-24">
+      <section className="gradient-bg py-10 md:py-14">
         <div className="container-custom">
           <Breadcrumbs 
             items={[
@@ -102,7 +102,7 @@ export default function PrivacyPolicyPage({ params }: Props) {
                   <li>We retain your quiz history and account data as long as your account is active.</li>
                   <li><strong>User Control:</strong> You can delete your history within the App.</li>
                   <li><strong>Logout:</strong> When you log out, local caches and sensitive session data are purged from the device.</li>
-                  <li><strong>Account Deletion:</strong> Users can request account and data deletion by contacting us at privacy@exevolv.io.</li>
+                  <li><strong>Account Deletion:</strong> Users can request account and data deletion by contacting us at huzaifa@exevolv.io.</li>
                 </ul>
 
                 <h2>4. Security</h2>
@@ -117,7 +117,7 @@ export default function PrivacyPolicyPage({ params }: Props) {
                 <h2>7. Contact Us</h2>
                 <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at:</p>
                 <ul>
-                  <li>Email: <a href="mailto:privacy@exevolv.io">privacy@exevolv.io</a></li>
+                  <li>Email: <a href="mailto:huzaifa@exevolv.io">huzaifa@exevolv.io</a></li>
                 </ul>
               </>
             ) : (
@@ -262,7 +262,7 @@ export default function PrivacyPolicyPage({ params }: Props) {
               If you have any questions about this Privacy Policy, please contact us at:
             </p>
             <ul>
-              <li>Email: <a href="mailto:privacy@exevolv.io">privacy@exevolv.io</a></li>
+              <li>Email: <a href="mailto:huzaifa@exevolv.io">huzaifa@exevolv.io</a></li>
               <li>Website: <a href="https://exevolv.io/contact">exevolv.io/contact</a></li>
             </ul>
               </>

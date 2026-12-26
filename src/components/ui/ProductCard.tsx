@@ -29,7 +29,7 @@ export default function ProductCard({ product, featured = false }: ProductCardPr
 
   return (
     <div className={cn(
-      'card card-hover overflow-hidden group',
+      'card card-hover overflow-hidden group h-full flex flex-col',
       featured && 'md:col-span-2 md:row-span-2'
     )}>
       {/* Category Badge */}
@@ -45,7 +45,7 @@ export default function ProductCard({ product, featured = false }: ProductCardPr
       </div>
 
       {/* Content */}
-      <div className="p-6">
+      <div className="p-6 flex-1 flex flex-col">
         {/* Icon and Title */}
         <div className="flex items-start gap-4 mb-4">
           <div className="w-16 h-16 flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
@@ -76,7 +76,7 @@ export default function ProductCard({ product, featured = false }: ProductCardPr
         </div>
 
         {/* Actions */}
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-3 mt-auto">
           <Link 
             href={`/products/${product.slug}`}
             className="btn-primary text-sm py-2 px-4 flex-1 text-center"

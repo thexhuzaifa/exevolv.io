@@ -62,7 +62,7 @@ export default function ProductPage({ params }: Props) {
   return (
     <>
       {/* Hero Section */}
-      <section className="gradient-bg py-16 md:py-24">
+      <section className="gradient-bg py-10 md:py-14">
         <div className="container-custom">
           <Breadcrumbs 
             items={[
@@ -234,7 +234,7 @@ export default function ProductPage({ params }: Props) {
               .map((item) => (
                 <div key={item.step} className="flex gap-6">
                   <div className="flex-shrink-0">
-                    <div className="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white font-bold text-lg">
+                    <div className="w-12 h-12 bg-primary-700 rounded-full flex items-center justify-center text-white font-bold text-lg">
                       {item.step}
                     </div>
                   </div>
@@ -369,7 +369,7 @@ export default function ProductPage({ params }: Props) {
       </section>
 
       {/* CTA Section */}
-      <section className="section-padding bg-primary">
+      <section className="section-padding bg-gradient-to-br from-primary-700 to-primary-900">
         <div className="container-custom text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
             Ready to Get Started?

@@ -62,7 +62,7 @@ export default function DocsPage() {
   return (
     <>
       {/* Hero Section */}
-      <section className="relative gradient-bg py-16 md:py-24 overflow-hidden">
+      <section className="relative gradient-bg py-10 md:py-14 overflow-hidden">
         <div className="absolute inset-0 overflow-hidden">
           <div className="absolute -top-40 -right-40 w-96 h-96 bg-primary/5 rounded-full blur-3xl" />
         </div>

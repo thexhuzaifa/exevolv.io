@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export default function CookiePolicyPage() {
   return (
     <>
-      <section className="gradient-bg py-16 md:py-24">
+      <section className="gradient-bg py-10 md:py-14">
         <div className="container-custom">
           <Breadcrumbs items={[{ label: 'Cookie Policy' }]} />
           

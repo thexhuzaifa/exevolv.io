@@ -3,6 +3,7 @@ import Link from 'next/link'
 import Breadcrumbs from '@/components/ui/Breadcrumbs'
 import { Calendar, ArrowRight, Clock } from 'lucide-react'
 import { getAllPosts, getCategories } from '@/lib/blog'
+import CategoryBadge, { CategoryIcon } from '@/components/ui/CategoryBadge'
 
 export const metadata: Metadata = {
   title: 'Blog: Browser Privacy, PDF and Study Guides',
@@ -29,7 +30,7 @@ export default function BlogPage() {
 
   return (
     <>
-      <section className="relative gradient-bg py-16 md:py-20 overflow-hidden">
+      <section className="relative gradient-bg py-10 md:py-14 overflow-hidden">
         <div className="container-custom relative">
           <Breadcrumbs items={[{ label: 'Blog' }]} />
           <div className="max-w-3xl">
@@ -65,7 +66,7 @@ export default function BlogPage() {
             {featured.map((post) => (
               <article key={post.slug} className="card card-hover p-6 md:p-8 flex flex-col">
                 <div className="flex items-center gap-3 mb-4 text-sm text-dark-500">
-                  <span className="badge-primary">{post.category}</span>
+                  <CategoryBadge category={post.category} />
                   <span className="flex items-center gap-1.5"><Clock className="w-4 h-4" />{post.readTime}</span>
                 </div>
                 <h3 className="text-xl font-bold text-dark-900 dark:text-white mb-3 leading-snug">
@@ -90,12 +91,15 @@ export default function BlogPage() {
           className="py-10 md:py-12 bg-white dark:bg-dark-950 border-t border-dark-100 dark:border-dark-800 scroll-mt-24"
         >
           <div className="container-custom">
-            <h2 className="text-2xl font-bold text-dark-900 dark:text-white mb-6">{category}</h2>
+            <h2 className="flex items-center gap-3 text-2xl font-bold text-dark-900 dark:text-white mb-6">
+              <CategoryIcon category={category} />
+              {category}
+            </h2>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {posts
                 .filter((p) => p.category === category)
                 .map((post) => (
-                  <article key={post.slug} className="card p-6 flex flex-col">
+                  <article key={post.slug} className="card card-hover p-6 flex flex-col">
                     <h3 className="text-lg font-bold text-dark-900 dark:text-white mb-2 leading-snug">
                       <Link href={`/blog/${post.slug}`} className="hover:text-primary transition-colors">
                         {post.title}
