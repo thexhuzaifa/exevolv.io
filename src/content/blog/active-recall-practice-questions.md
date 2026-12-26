@@ -41,7 +41,11 @@ A simple schedule for a new topic:
 | 5th | 2 to 3 weeks later |
 | Before the exam | Final review |
 
-If you get something wrong, bring it back to an earlier step. Flashcard apps that use spaced repetition algorithms handle this scheduling for you, but a paper planner works too.
+If you get something wrong, bring it back to an earlier step.
+
+![A timeline of reviews on the same day, day 1, day 3, day 7, days 14 to 21 and a final review before the exam, with a note to move anything you get wrong back to an earlier step](/blog/active-recall-practice-questions/spaced-review-timeline.svg "A simple spacing schedule: gaps grow as recall gets easier")
+
+This schedule is a practical starting point rather than a rule from the research; adjust the gaps to how well you remember. Flashcard apps that use spaced repetition algorithms handle this scheduling for you, but a paper planner works too.
 
 ## Using practice questions well
 
@@ -82,3 +86,8 @@ Mixing topics in one session (called *interleaving*) feels harder than studying 
 - Mix topics once you have learned them.
 
 Start small: tomorrow, replace twenty minutes of rereading with blank-page recall. The difference shows up quickly.
+
+## Sources
+
+- [Test-enhanced learning: taking memory tests improves long-term retention](https://pubmed.ncbi.nlm.nih.gov/16507066/) (Psychological Science, via PubMed)
+- [Which study strategies make the grade?](https://www.psychologicalscience.org/news/releases/which-study-strategies-make-the-grade.html) (Association for Psychological Science)

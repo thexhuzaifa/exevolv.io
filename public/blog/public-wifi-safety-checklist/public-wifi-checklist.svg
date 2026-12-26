@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+<title id="t">Public Wi-Fi safety checklist</title>
+<desc id="d">Three stages. Before: update devices, turn on two-step sign-in, confirm the network name. While connected: check HTTPS, never type passwords on the sign-in page, ignore update pop-ups. After: sign out and forget the network.</desc>
+<rect width="1200" height="675" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6b7280"/></marker></defs>
+<text x="600" y="92" font-family="system-ui, Arial, sans-serif" font-size="34" font-weight="bold" fill="#1f2937" text-anchor="middle">A simple public Wi-Fi routine</text>
+<rect x="60" y="170" width="336" height="420" rx="16" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="228.0" y="228" font-family="system-ui, Arial, sans-serif" font-size="28" font-weight="bold" fill="#1B7433" text-anchor="middle">Before</text>
+<circle cx="94" cy="300" r="10" fill="#1B7433" stroke="none" stroke-width="2"/>
+<text x="116" y="308" font-family="system-ui, Arial, sans-serif" font-size="24" font-weight="normal" fill="#1f2937" text-anchor="start">Update devices</text>
+<circle cx="94" cy="390" r="10" fill="#1B7433" stroke="none" stroke-width="2"/>
+<text x="116" y="398" font-family="system-ui, Arial, sans-serif" font-size="24" font-weight="normal" fill="#1f2937" text-anchor="start">Turn on 2-step login</text>
+<circle cx="94" cy="480" r="10" fill="#1B7433" stroke="none" stroke-width="2"/>
+<text x="116" y="488" font-family="system-ui, Arial, sans-serif" font-size="24" font-weight="normal" fill="#1f2937" text-anchor="start">Confirm network name</text>
+<rect x="444" y="170" width="336" height="420" rx="16" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="612.0" y="228" font-family="system-ui, Arial, sans-serif" font-size="28" font-weight="bold" fill="#1B7433" text-anchor="middle">While connected</text>
+<circle cx="478" cy="300" r="10" fill="#1B7433" stroke="none" stroke-width="2"/>
+<text x="500" y="308" font-family="system-ui, Arial, sans-serif" font-size="24" font-weight="normal" fill="#1f2937" text-anchor="start">Check for HTTPS</text>
+<circle cx="478" cy="390" r="10" fill="#1B7433" stroke="none" stroke-width="2"/>
+<text x="500" y="398" font-family="system-ui, Arial, sans-serif" font-size="24" font-weight="normal" fill="#1f2937" text-anchor="start">Portal: no passwords</text>
+<circle cx="478" cy="480" r="10" fill="#1B7433" stroke="none" stroke-width="2"/>
+<text x="500" y="488" font-family="system-ui, Arial, sans-serif" font-size="24" font-weight="normal" fill="#1f2937" text-anchor="start">Ignore update pop-ups</text>
+<rect x="828" y="170" width="336" height="420" rx="16" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="996.0" y="228" font-family="system-ui, Arial, sans-serif" font-size="28" font-weight="bold" fill="#1B7433" text-anchor="middle">After</text>
+<circle cx="862" cy="300" r="10" fill="#1B7433" stroke="none" stroke-width="2"/>
+<text x="884" y="308" font-family="system-ui, Arial, sans-serif" font-size="24" font-weight="normal" fill="#1f2937" text-anchor="start">Sign out of accounts</text>
+<circle cx="862" cy="390" r="10" fill="#1B7433" stroke="none" stroke-width="2"/>
+<text x="884" y="398" font-family="system-ui, Arial, sans-serif" font-size="24" font-weight="normal" fill="#1f2937" text-anchor="start">Forget the network</text>
+<circle cx="862" cy="480" r="10" fill="#1B7433" stroke="none" stroke-width="2"/>
+<text x="884" y="488" font-family="system-ui, Arial, sans-serif" font-size="24" font-weight="normal" fill="#1f2937" text-anchor="start">Stop auto-join</text>
+</svg>

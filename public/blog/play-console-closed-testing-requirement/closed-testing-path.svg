@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d" font-family="system-ui, Arial, sans-serif">
+<title id="t">Path to production for a new personal Play Console account</title>
+<desc id="d">Four steps in a row: internal testing (optional), closed test with at least 12 testers opted in for 14 days in a row, apply for production from the Dashboard, and Google review of usually seven days or less, leading to production access.</desc>
+<rect width="1200" height="675" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text x="600" y="90" font-size="34" fill="#1f2937" text-anchor="middle" font-weight="bold">New personal accounts: path to production</text>
+<text x="600" y="135" font-size="24" fill="#6b7280" text-anchor="middle" font-weight="normal">Applies to personal accounts created after 13 Nov 2023</text>
+<rect x="48" y="230" width="241" height="200" rx="14" fill="#EEF7EF" stroke="#d1d5db" stroke-width="2"/>
+<text x="168.5" y="305" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="bold">Internal test</text>
+<text x="168.5" y="339" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="normal">optional</text>
+<text x="168.5" y="373" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="normal">no setup rules</text>
+<line x1="291" y1="330" x2="325" y2="330" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+<rect x="329" y="230" width="241" height="200" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="449.5" y="305" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="bold">Closed test</text>
+<text x="449.5" y="339" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="normal">12+ testers</text>
+<text x="449.5" y="373" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="normal">for 14 days</text>
+<line x1="572" y1="330" x2="606" y2="330" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+<rect x="610" y="230" width="241" height="200" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="730.5" y="305" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="bold">Apply for</text>
+<text x="730.5" y="339" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="normal">production</text>
+<text x="730.5" y="373" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="normal">3-part form</text>
+<line x1="853" y1="330" x2="887" y2="330" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+<rect x="891" y="230" width="241" height="200" rx="14" fill="#EEF7EF" stroke="#d1d5db" stroke-width="2"/>
+<text x="1011.5" y="305" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="bold">Google review</text>
+<text x="1011.5" y="339" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="normal">usually</text>
+<text x="1011.5" y="373" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="normal">7 days or less</text>
+<rect x="330" y="500" width="540" height="90" rx="14" fill="#ffffff" stroke="#1B7433" stroke-width="2"/>
+<text x="600.0" y="554" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="bold">Production and open testing unlock</text>
+<line x1="1011" y1="432" x2="870" y2="520" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+<text x="600" y="635" font-size="22" fill="#6b7280" text-anchor="middle" font-weight="normal">Testers count only while opted in; drop-outs reset their count</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+  <title id="t">Decision tree: is data collected, shared or neither?</title>
+  <desc id="d">A decision tree for the Data safety form. If data does not leave the device, it is not collected. If it does leave the device, it is collected. If collected data is not sent to a third party, it is collected only. If it is sent to a third party, it counts as shared unless an exception applies. A band lists the exceptions: service provider, legal duty, user-initiated transfer and anonymised data.</desc>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+  <g font-family="system-ui, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="82" font-size="34" font-weight="700" fill="#1f2937">Collected, shared or neither?</text>
+
+    <rect x="48" y="270" width="300" height="120" rx="16" fill="#ffffff" stroke="#1B7433" stroke-width="3"/>
+    <text x="198" y="320" font-size="24" font-weight="700" fill="#1f2937">Does the data</text>
+    <text x="198" y="356" font-size="24" font-weight="700" fill="#1f2937">leave the device?</text>
+
+    <rect x="440" y="120" width="300" height="110" rx="16" fill="#EEF7EF"/>
+    <text x="590" y="168" font-size="24" font-weight="700" fill="#1B7433">Not collected</text>
+    <text x="590" y="204" font-size="22" fill="#6b7280">On-device only</text>
+
+    <rect x="440" y="290" width="300" height="120" rx="16" fill="#ffffff" stroke="#1B7433" stroke-width="3"/>
+    <text x="590" y="336" font-size="24" font-weight="700" fill="#1f2937">Collected.</text>
+    <text x="590" y="372" font-size="22" fill="#1f2937">Sent to a third party?</text>
+
+    <rect x="840" y="200" width="312" height="110" rx="16" fill="#EEF7EF"/>
+    <text x="996" y="248" font-size="24" font-weight="700" fill="#1B7433">Collected only</text>
+    <text x="996" y="284" font-size="22" fill="#6b7280">Not shared</text>
+
+    <rect x="840" y="390" width="312" height="110" rx="16" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+    <text x="996" y="438" font-size="24" font-weight="700" fill="#1f2937">Shared</text>
+    <text x="996" y="474" font-size="22" fill="#6b7280">Unless an exception</text>
+
+    <g fill="none" stroke="#6b7280" stroke-width="3">
+      <path d="M198,270 V175 H436" marker-end="url(#arr)"/>
+      <path d="M348,350 H436" marker-end="url(#arr)"/>
+      <path d="M740,330 H780 V255 H836" marker-end="url(#arr)"/>
+      <path d="M740,370 H780 V445 H836" marker-end="url(#arr)"/>
+    </g>
+    <g font-size="22" font-weight="700" fill="#1f2937" text-anchor="start">
+      <text x="210" y="232">No</text>
+      <text x="368" y="336">Yes</text>
+      <text x="790" y="300">No</text>
+      <text x="790" y="420">Yes</text>
+    </g>
+
+    <rect x="48" y="540" width="1104" height="82" rx="16" fill="#EEF7EF"/>
+    <text x="600" y="590" font-size="22" fill="#1f2937"><tspan font-weight="700" fill="#1B7433">Exceptions: </tspan>service provider, legal duty, user-initiated transfer, anonymised data</text>
+  </g>
+</svg>

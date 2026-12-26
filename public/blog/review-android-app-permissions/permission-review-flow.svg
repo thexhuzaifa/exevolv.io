@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+<title id="t">How to review an Android app permission</title>
+<desc id="d">Flow diagram. Open Settings, Apps, pick an app and open Permissions. For each permission, ask whether the app needs it to do its job. If it always needs it, keep it. If it needs it only sometimes, choose allow only while using the app or ask every time. If not, choose do not allow.</desc>
+<rect width="1200" height="675" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="600" y="92" font-size="34" fill="#1f2937" text-anchor="middle" font-weight="700">Reviewing a permission</text>
+<rect x="48" y="130" width="320" height="70" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="208.0" y="172.2" font-size="24" fill="#1f2937" text-anchor="middle">Settings &gt; Apps</text>
+<rect x="440" y="130" width="320" height="70" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="600.0" y="172.2" font-size="24" fill="#1f2937" text-anchor="middle">Pick an app</text>
+<rect x="832" y="130" width="320" height="70" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="992.0" y="172.2" font-size="24" fill="#1f2937" text-anchor="middle">Permissions</text>
+<line x1="370" y1="165" x2="436" y2="165" stroke="#6b7280" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="762" y1="165" x2="828" y2="165" stroke="#6b7280" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="992" y1="202" x2="800" y2="250" stroke="#6b7280" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="250" y="252" width="700" height="90" rx="14" fill="#ffffff" stroke="#1B7433" stroke-width="2"/>
+<text x="600.0" y="288.6" font-size="24" fill="#1f2937" text-anchor="middle">Does the app need this</text>
+<text x="600.0" y="319.8" font-size="24" fill="#1f2937" text-anchor="middle">to do the job you use it for?</text>
+<line x1="400" y1="344" x2="200" y2="404" stroke="#6b7280" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="600" y1="344" x2="600" y2="404" stroke="#6b7280" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="800" y1="344" x2="1000" y2="404" stroke="#6b7280" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="48" y="406" width="330" height="150" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="213.0" y="472.6" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="700">Yes, always</text>
+<text x="213.0" y="503.8" font-size="24" fill="#1f2937" text-anchor="middle">Keep it</text>
+<rect x="435" y="406" width="330" height="150" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="600.0" y="457.0" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="700">Sometimes</text>
+<text x="600.0" y="488.2" font-size="24" fill="#1f2937" text-anchor="middle">While using,</text>
+<text x="600.0" y="519.4" font-size="24" fill="#1f2937" text-anchor="middle">or ask every time</text>
+<rect x="822" y="406" width="330" height="150" rx="14" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+<text x="987.0" y="472.6" font-size="24" fill="#b91c1c" text-anchor="middle" font-weight="700">No</text>
+<text x="987.0" y="503.8" font-size="24" fill="#b91c1c" text-anchor="middle">Don't allow</text>
+<text x="600" y="604" font-size="24" fill="#6b7280" text-anchor="middle">Unsure? Remove it; good apps ask again when needed</text>
+</g>
+</svg>

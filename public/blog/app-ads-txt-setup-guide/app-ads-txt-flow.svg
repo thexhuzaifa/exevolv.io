@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d" font-family="system-ui, Arial, sans-serif">
+<title id="t">How AdMob finds and verifies app-ads.txt</title>
+<desc id="d">Flow of four boxes: the app&#x27;s store listing names a developer website, the website hosts app-ads.txt at its root domain, AdMob crawls the file within about 24 hours, and AdMob checks the publisher ID line matches your account.</desc>
+<rect width="1200" height="675" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text x="600" y="90" font-size="34" fill="#1f2937" text-anchor="middle" font-weight="bold">How AdMob verifies your app-ads.txt</text>
+<rect x="48" y="200" width="241" height="200" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="168.5" y="275" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="bold">Store listing</text>
+<text x="168.5" y="309" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="normal">names your</text>
+<text x="168.5" y="343" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="normal">developer site</text>
+<line x1="291" y1="300" x2="325" y2="300" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+<rect x="329" y="200" width="241" height="200" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="449.5" y="275" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="bold">Root domain</text>
+<text x="449.5" y="309" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="normal">example.com/</text>
+<text x="449.5" y="343" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="normal">app-ads.txt</text>
+<line x1="572" y1="300" x2="606" y2="300" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+<rect x="610" y="200" width="241" height="200" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="730.5" y="275" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="bold">AdMob crawler</text>
+<text x="730.5" y="309" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="normal">checks HTTPS</text>
+<text x="730.5" y="343" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="normal">then HTTP</text>
+<line x1="853" y1="300" x2="887" y2="300" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+<rect x="891" y="200" width="241" height="200" rx="14" fill="#ffffff" stroke="#1B7433" stroke-width="2"/>
+<text x="1011.5" y="275" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="bold">Verified</text>
+<text x="1011.5" y="309" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="normal">publisher ID</text>
+<text x="1011.5" y="343" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="normal">matches</text>
+<rect x="150" y="460" width="900" height="80" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="600.0" y="508" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="normal">google.com, pub-…, DIRECT, f08c47fec0942fa0</text>
+<text x="600" y="620" font-size="24" fill="#6b7280" text-anchor="middle" font-weight="normal">Allow up to 24 hours for crawling after any change</text>
+</svg>

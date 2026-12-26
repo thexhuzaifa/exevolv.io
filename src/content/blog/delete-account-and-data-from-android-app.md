@@ -9,6 +9,8 @@ An Android app can keep data in two places:
 
 If an app never asked you to sign up or sign in, it may keep nothing on a server at all. Its privacy policy will say so.
 
+![Three steps to request deletion, each used if the one before is missing: look in the app, use the web link in the Data safety section, email the developer; plus a clean-up list and a warning that uninstalling alone does not delete server data](/blog/delete-account-and-data-from-android-app/delete-account-steps.svg "Try the app first, then the web link, then email")
+
 ## Step 1: Look inside the app first
 
 Google Play requires apps that let you create an account to also let you request deletion of that account from inside the app. The option is usually in one of these places:
@@ -48,8 +50,8 @@ Once a developer processes your request, they normally delete your profile, the 
 
 After the account is gone, tidy up what remains on your side:
 
-- **Revoke sign-in access.** If you signed in with Google, open your Google Account, go to **Security, then Your connections to third-party apps and services**, and remove the app.
-- **Cancel subscriptions.** Deleting an account does not always cancel a Google Play subscription. Open Google Play, tap your profile picture, then **Payments and subscriptions, then Subscriptions**, and cancel it there.
+- **Revoke sign-in access.** If you signed in with Google, open your Google Account and find the list of third-party apps and services connected to it (in the Security section; the name can change). Choose the app, tap **See details**, then **Stop using Sign in with Google**.
+- **Cancel subscriptions.** Deleting an account does not always cancel a Google Play subscription, and Google says uninstalling the app does not cancel it either. Open Google Play, tap your profile picture, then **Payments and subscriptions, then Subscriptions**, and cancel it there.
 - **Clear local data.** If the app is still installed, go to **Settings, then Apps**, choose the app, then **Storage, then Clear storage**, and uninstall it.
 
 ## A quick checklist
@@ -61,3 +63,9 @@ After the account is gone, tidy up what remains on your side:
 5. Remove the app's access from your Google Account.
 
 If you build Android apps yourself, our guide to the [Google Play Data safety form](/blog/google-play-data-safety-form-guide) explains what developers need to declare about deletion.
+
+## Sources
+
+- [Understanding Google Play's app account deletion requirements](https://support.google.com/googleplay/android-developer/answer/13327111?hl=en-GB) (Play Console Help)
+- [Cancel, pause or change a subscription on Google Play](https://support.google.com/googleplay/answer/7018481?hl=en&co=GENIE.Platform%3DAndroid) (Google Play Help)
+- [Manage links between your Google Account and apps from other developers](https://support.google.com/accounts/answer/13533235?hl=en) (Google Account Help)

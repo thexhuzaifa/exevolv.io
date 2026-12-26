@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+  <title id="t">Phone during study: before and after Focus mode</title>
+  <desc id="d">Two phone outlines side by side. On the left, without Focus mode, the screen is full of notification bars. On the right, with Focus mode and Do Not Disturb on, distracting apps are shown as paused and only alarms and key contacts are allowed.</desc>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <g font-family="system-ui, Arial, sans-serif">
+    <text x="600" y="80" text-anchor="middle" font-size="38" font-weight="700" fill="#1f2937">Let the phone enforce your choice</text>
+    <text x="300" y="140" text-anchor="middle" font-size="26" font-weight="700" fill="#b91c1c">No setup</text>
+    <rect x="190" y="165" width="220" height="400" rx="32" fill="#ffffff" stroke="#1f2937" stroke-width="4"/>
+    <rect x="212" y="205" width="176" height="46" rx="10" fill="#ffffff" stroke="#b91c1c" stroke-width="3"/>
+    <rect x="212" y="263" width="176" height="46" rx="10" fill="#ffffff" stroke="#b91c1c" stroke-width="3"/>
+    <rect x="212" y="321" width="176" height="46" rx="10" fill="#ffffff" stroke="#b91c1c" stroke-width="3"/>
+    <rect x="212" y="379" width="176" height="46" rx="10" fill="#ffffff" stroke="#b91c1c" stroke-width="3"/>
+    <rect x="212" y="437" width="176" height="46" rx="10" fill="#ffffff" stroke="#b91c1c" stroke-width="3"/>
+    <rect x="212" y="495" width="176" height="46" rx="10" fill="#ffffff" stroke="#b91c1c" stroke-width="3"/>
+    <text x="300" y="610" text-anchor="middle" font-size="24" fill="#6b7280">Every buzz is a decision</text>
+    <line x1="520" y1="365" x2="660" y2="365" stroke="#1B7433" stroke-width="6"/>
+    <polygon points="684,365 660,349 660,381" fill="#1B7433"/>
+    <text x="900" y="140" text-anchor="middle" font-size="26" font-weight="700" fill="#1B7433">Focus mode + Do Not Disturb</text>
+    <rect x="790" y="165" width="220" height="400" rx="32" fill="#EEF7EF" stroke="#1B7433" stroke-width="4"/>
+    <circle cx="850" cy="240" r="26" fill="#d1d5db"/>
+    <circle cx="950" cy="240" r="26" fill="#d1d5db"/>
+    <circle cx="850" cy="320" r="26" fill="#d1d5db"/>
+    <circle cx="950" cy="320" r="26" fill="#d1d5db"/>
+    <text x="900" y="395" text-anchor="middle" font-size="22" fill="#6b7280">Apps paused</text>
+    <rect x="812" y="430" width="176" height="46" rx="10" fill="#ffffff" stroke="#1B7433" stroke-width="3"/>
+    <text x="900" y="461" text-anchor="middle" font-size="22" fill="#1f2937">Alarms</text>
+    <rect x="812" y="488" width="176" height="46" rx="10" fill="#ffffff" stroke="#1B7433" stroke-width="3"/>
+    <text x="900" y="519" text-anchor="middle" font-size="22" fill="#1f2937">Key contacts</text>
+    <text x="900" y="610" text-anchor="middle" font-size="24" fill="#6b7280">Decided once, before you start</text>
+  </g>
+</svg>

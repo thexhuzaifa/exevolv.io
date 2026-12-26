@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+  <title id="t">Three ways to turn an Office file into a PDF on Android</title>
+  <desc id="d">Three cards compare the Microsoft Office apps, which give the most faithful layout through File, Print, Save as PDF; Google's Docs, Sheets and Slides apps, which suit simple text-heavy files; and an offline PDF app, which converts on the phone and suits private files. A band underneath says to always open the PDF and check pages, fonts, tables and links.</desc>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <g font-family="system-ui, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="82" font-size="34" font-weight="700" fill="#1f2937">Three ways to turn an Office file into a PDF</text>
+
+    <rect x="48" y="130" width="352" height="330" rx="16" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+    <rect x="49" y="131" width="350" height="72" rx="15" fill="#EEF7EF"/>
+    <text x="224" y="176" font-size="24" font-weight="700" fill="#1B7433">Microsoft Office apps</text>
+    <text x="224" y="252" font-size="24" fill="#1f2937">File › Print ›</text>
+    <text x="224" y="288" font-size="24" fill="#1f2937">Save as PDF</text>
+    <line x1="88" y1="330" x2="360" y2="330" stroke="#d1d5db" stroke-width="2"/>
+    <text x="224" y="382" font-size="22" fill="#6b7280">Most faithful to</text>
+    <text x="224" y="416" font-size="22" fill="#6b7280">the original layout</text>
+
+    <rect x="424" y="130" width="352" height="330" rx="16" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+    <rect x="425" y="131" width="350" height="72" rx="15" fill="#EEF7EF"/>
+    <text x="600" y="176" font-size="24" font-weight="700" fill="#1B7433">Google Docs apps</text>
+    <text x="600" y="252" font-size="24" fill="#1f2937">Export or print</text>
+    <text x="600" y="288" font-size="24" fill="#1f2937">as PDF</text>
+    <line x1="464" y1="330" x2="736" y2="330" stroke="#d1d5db" stroke-width="2"/>
+    <text x="600" y="382" font-size="22" fill="#6b7280">Good for simple,</text>
+    <text x="600" y="416" font-size="22" fill="#6b7280">text-heavy files</text>
+
+    <rect x="800" y="130" width="352" height="330" rx="16" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+    <rect x="801" y="131" width="350" height="72" rx="15" fill="#EEF7EF"/>
+    <text x="976" y="176" font-size="24" font-weight="700" fill="#1B7433">Offline PDF app</text>
+    <text x="976" y="252" font-size="24" fill="#1f2937">Converts on your</text>
+    <text x="976" y="288" font-size="24" fill="#1f2937">phone, no upload</text>
+    <line x1="840" y1="330" x2="1112" y2="330" stroke="#d1d5db" stroke-width="2"/>
+    <text x="976" y="382" font-size="22" fill="#6b7280">Best for contracts,</text>
+    <text x="976" y="416" font-size="22" fill="#6b7280">IDs and payslips</text>
+
+    <rect x="48" y="500" width="1104" height="96" rx="16" fill="#EEF7EF"/>
+    <text x="600" y="557" font-size="24" fill="#1f2937"><tspan font-weight="700" fill="#1B7433">Then always: </tspan>open the PDF and check pages, fonts, tables and links</text>
+  </g>
+</svg>

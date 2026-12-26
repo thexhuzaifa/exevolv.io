@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+<title id="t">Choosing how to merge PDFs on Android</title>
+<desc id="d">Decision diagram. If the pages are on paper, scan them into one PDF with the Google Drive or Files by Google scanner. If they are existing PDFs, use an offline app for private files or an online tool for non-sensitive files. Then check page count, order, rotation and size.</desc>
+<rect width="1200" height="675" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="600" y="92" font-size="34" fill="#1f2937" text-anchor="middle" font-weight="700">Merging PDFs on Android: pick a route</text>
+<rect x="400" y="128" width="400" height="64" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="600.0" y="167.2" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="700">What do you have?</text>
+<line x1="500" y1="192" x2="260" y2="256" stroke="#6b7280" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="700" y1="192" x2="890" y2="256" stroke="#6b7280" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="80" y="258" width="360" height="64" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="260.0" y="297.2" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="700">Paper pages or photos</text>
+<rect x="700" y="258" width="380" height="64" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="890.0" y="297.2" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="700">Existing PDF files</text>
+<line x1="260" y1="322" x2="260" y2="368" stroke="#6b7280" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="80" y="370" width="360" height="128" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="260.0" y="410.0" font-size="24" fill="#1f2937" text-anchor="middle">Scan all pages</text>
+<text x="260.0" y="441.2" font-size="24" fill="#1f2937" text-anchor="middle">into one PDF</text>
+<text x="260.0" y="472.4" font-size="24" fill="#1f2937" text-anchor="middle">(Drive or Files scanner)</text>
+<line x1="800" y1="322" x2="740" y2="368" stroke="#6b7280" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="980" y1="322" x2="1020" y2="368" stroke="#6b7280" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="600" y="370" width="270" height="128" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="735.0" y="425.6" font-size="24" fill="#1f2937" text-anchor="middle">Private files:</text>
+<text x="735.0" y="456.8" font-size="24" fill="#1f2937" text-anchor="middle">offline PDF app</text>
+<rect x="890" y="370" width="262" height="128" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="1021.0" y="425.6" font-size="24" fill="#1f2937" text-anchor="middle">Not sensitive:</text>
+<text x="1021.0" y="456.8" font-size="24" fill="#1f2937" text-anchor="middle">online tool</text>
+<rect x="48" y="540" width="1104" height="80" rx="14" fill="#ffffff" stroke="#1B7433" stroke-width="2"/>
+<text x="600.0" y="587.1999999999999" font-size="24" fill="#1f2937" text-anchor="middle">Then check: page count, order, rotation, file size</text>
+</g>
+</svg>

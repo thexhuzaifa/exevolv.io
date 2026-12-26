@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+  <title id="t">A five-step loop for studying with AI as a tutor</title>
+  <desc id="d">Five boxes in a row show the routine: attempt the question first and write your reasoning, ask the AI for feedback on your attempt, verify against notes and textbook, solve it again alone and then a new similar question, and write a one-line takeaway in your own words. An arrow loops back from the end to the start with the note: stuck on the new question? Go back one step.</desc>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+  <g font-family="system-ui, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="82" font-size="34" font-weight="700" fill="#1f2937">Use AI as a tutor, not a shortcut</text>
+
+    <rect x="48" y="150" width="204" height="220" rx="16" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+    <circle cx="150" cy="200" r="26" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/>
+    <text x="150" y="209" font-size="26" font-weight="700" fill="#1B7433">1</text>
+    <text x="150" y="268" font-size="24" font-weight="700" fill="#1f2937">Attempt</text>
+    <text x="150" y="306" font-size="22" fill="#6b7280">Try it first,</text>
+    <text x="150" y="338" font-size="22" fill="#6b7280">note reasoning</text>
+
+    <rect x="273" y="150" width="204" height="220" rx="16" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+    <circle cx="375" cy="200" r="26" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/>
+    <text x="375" y="209" font-size="26" font-weight="700" fill="#1B7433">2</text>
+    <text x="375" y="268" font-size="24" font-weight="700" fill="#1f2937">Ask why</text>
+    <text x="375" y="306" font-size="22" fill="#6b7280">Feedback on</text>
+    <text x="375" y="338" font-size="22" fill="#6b7280">your attempt</text>
+
+    <rect x="498" y="150" width="204" height="220" rx="16" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+    <circle cx="600" cy="200" r="26" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/>
+    <text x="600" y="209" font-size="26" font-weight="700" fill="#1B7433">3</text>
+    <text x="600" y="268" font-size="24" font-weight="700" fill="#1f2937">Verify</text>
+    <text x="600" y="306" font-size="22" fill="#6b7280">Check notes</text>
+    <text x="600" y="338" font-size="22" fill="#6b7280">and textbook</text>
+
+    <rect x="723" y="150" width="204" height="220" rx="16" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+    <circle cx="825" cy="200" r="26" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/>
+    <text x="825" y="209" font-size="26" font-weight="700" fill="#1B7433">4</text>
+    <text x="825" y="268" font-size="24" font-weight="700" fill="#1f2937">Redo alone</text>
+    <text x="825" y="306" font-size="22" fill="#6b7280">Then a new,</text>
+    <text x="825" y="338" font-size="22" fill="#6b7280">similar one</text>
+
+    <rect x="948" y="150" width="204" height="220" rx="16" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+    <circle cx="1050" cy="200" r="26" fill="#ffffff" stroke="#1B7433" stroke-width="3"/>
+    <text x="1050" y="209" font-size="26" font-weight="700" fill="#1B7433">5</text>
+    <text x="1050" y="268" font-size="24" font-weight="700" fill="#1f2937">Takeaway</text>
+    <text x="1050" y="306" font-size="22" fill="#6b7280">One line in</text>
+    <text x="1050" y="338" font-size="22" fill="#6b7280">your words</text>
+
+    <g fill="#1B7433"><path d="M255,252 L270,260 L255,268 z"/><path d="M480,252 L495,260 L480,268 z"/><path d="M705,252 L720,260 L705,268 z"/><path d="M930,252 L945,260 L930,268 z"/></g>
+
+    <path d="M825,370 V440 H150 V382" fill="none" stroke="#6b7280" stroke-width="3" marker-end="url(#arr)"/>
+    <text x="490" y="490" font-size="24" fill="#1f2937">Stuck on the new question? Go back one step</text>
+
+    <rect x="48" y="540" width="1104" height="82" rx="16" fill="#EEF7EF"/>
+    <text x="600" y="590" font-size="24" fill="#1f2937">You do the thinking; the AI only checks and explains</text>
+  </g>
+</svg>

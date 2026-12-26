@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+  <title id="t">A spaced review timeline for a new topic</title>
+  <desc id="d">A timeline shows reviews of a new topic: the first on the same day, then after 1 day, 3 days, 1 week and 2 to 3 weeks, with a final review before the exam. Each review starts with a self-test. A note says that anything you get wrong moves back to an earlier step.</desc>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <g font-family="system-ui, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="82" font-size="34" font-weight="700" fill="#1f2937">Review just as you start to forget</text>
+    <text x="600" y="128" font-size="24" fill="#6b7280">The gaps grow as the memory gets stronger</text>
+
+    <line x1="120" y1="330" x2="1080" y2="330" stroke="#d1d5db" stroke-width="6" stroke-linecap="round"/>
+
+    <circle cx="120" cy="330" r="20" fill="#1B7433"/>
+    <circle cx="312" cy="330" r="20" fill="#1B7433"/>
+    <circle cx="504" cy="330" r="20" fill="#1B7433"/>
+    <circle cx="696" cy="330" r="20" fill="#1B7433"/>
+    <circle cx="888" cy="330" r="20" fill="#1B7433"/>
+    <circle cx="1080" cy="330" r="22" fill="#ffffff" stroke="#1B7433" stroke-width="6"/>
+
+    <text x="120" y="270" font-size="24" font-weight="700" fill="#1f2937">Same day</text>
+    <text x="312" y="270" font-size="24" font-weight="700" fill="#1f2937">Day 1</text>
+    <text x="504" y="270" font-size="24" font-weight="700" fill="#1f2937">Day 3</text>
+    <text x="696" y="270" font-size="24" font-weight="700" fill="#1f2937">Day 7</text>
+    <text x="888" y="270" font-size="24" font-weight="700" fill="#1f2937">Day 14–21</text>
+    <text x="1080" y="270" font-size="24" font-weight="700" fill="#1B7433">Exam</text>
+
+    <text x="120" y="398" font-size="22" fill="#6b7280">Review 1</text>
+    <text x="312" y="398" font-size="22" fill="#6b7280">Review 2</text>
+    <text x="504" y="398" font-size="22" fill="#6b7280">Review 3</text>
+    <text x="696" y="398" font-size="22" fill="#6b7280">Review 4</text>
+    <text x="888" y="398" font-size="22" fill="#6b7280">Review 5</text>
+    <text x="1080" y="398" font-size="22" fill="#6b7280">Final</text>
+
+    <rect x="48" y="470" width="528" height="130" rx="16" fill="#EEF7EF"/>
+    <text x="312" y="526" font-size="24" font-weight="700" fill="#1B7433">Every review</text>
+    <text x="312" y="564" font-size="22" fill="#1f2937">Test yourself first, then check</text>
+    <rect x="624" y="470" width="528" height="130" rx="16" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+    <text x="888" y="526" font-size="24" font-weight="700" fill="#1f2937">Got it wrong?</text>
+    <text x="888" y="564" font-size="22" fill="#1f2937">Move it back to an earlier step</text>
+  </g>
+</svg>

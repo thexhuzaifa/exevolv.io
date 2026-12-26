@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+<title id="t">Consistent versus mismatched browser signals behind a UK proxy</title>
+<desc id="d">Two columns compare signals a website can read while you use a proxy in the United Kingdom. In the mismatched setup, the IP location is the UK but the browser time zone is Asia/Karachi at UTC+5, which stands out. In the consistent setup, the IP location is the UK, the time zone is Europe/London and the language list includes en-GB, so the signals agree.</desc>
+<rect width="1200" height="675" fill="#ffffff"/>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1B7433"/></marker><marker id="am" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker></defs>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="600" y="92" font-size="32" font-weight="700" text-anchor="middle" fill="#1f2937">Proxy in the UK: do your signals agree?</text>
+<rect x="60" y="130" width="520" height="470" rx="14" fill="#ffffff" stroke="#b91c1c" stroke-width="3"/>
+<text x="320" y="180" font-size="28" font-weight="700" text-anchor="middle" fill="#b91c1c">Mismatched</text>
+<text x="90" y="240" font-size="24" text-anchor="start" fill="#6b7280">IP location</text>
+<text x="550" y="240" font-size="24" font-weight="700" text-anchor="end" fill="#1f2937">United Kingdom</text>
+<line x1="90" y1="262" x2="550" y2="262" stroke="#d1d5db" stroke-width="2"/>
+<text x="90" y="310" font-size="24" text-anchor="start" fill="#6b7280">Time zone</text>
+<text x="550" y="310" font-size="24" font-weight="700" text-anchor="end" fill="#b91c1c">Asia/Karachi</text>
+<line x1="90" y1="332" x2="550" y2="332" stroke="#d1d5db" stroke-width="2"/>
+<text x="90" y="380" font-size="24" text-anchor="start" fill="#6b7280">UTC offset</text>
+<text x="550" y="380" font-size="24" font-weight="700" text-anchor="end" fill="#b91c1c">UTC+5</text>
+<line x1="90" y1="402" x2="550" y2="402" stroke="#d1d5db" stroke-width="2"/>
+<text x="90" y="450" font-size="24" text-anchor="start" fill="#6b7280">Language</text>
+<text x="550" y="450" font-size="24" font-weight="700" text-anchor="end" fill="#6b7280">en-US, ur</text>
+<line x1="90" y1="472" x2="550" y2="472" stroke="#d1d5db" stroke-width="2"/>
+<text x="320" y="560" font-size="24" font-weight="700" text-anchor="middle" fill="#b91c1c">Several mismatches: higher risk</text>
+<rect x="620" y="130" width="520" height="470" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/>
+<text x="880" y="180" font-size="28" font-weight="700" text-anchor="middle" fill="#1B7433">Consistent</text>
+<text x="650" y="240" font-size="24" text-anchor="start" fill="#6b7280">IP location</text>
+<text x="1110" y="240" font-size="24" font-weight="700" text-anchor="end" fill="#1f2937">United Kingdom</text>
+<line x1="650" y1="262" x2="1110" y2="262" stroke="#d1d5db" stroke-width="2"/>
+<text x="650" y="310" font-size="24" text-anchor="start" fill="#6b7280">Time zone</text>
+<text x="1110" y="310" font-size="24" font-weight="700" text-anchor="end" fill="#1f2937">Europe/London</text>
+<line x1="650" y1="332" x2="1110" y2="332" stroke="#d1d5db" stroke-width="2"/>
+<text x="650" y="380" font-size="24" text-anchor="start" fill="#6b7280">UTC offset</text>
+<text x="1110" y="380" font-size="24" font-weight="700" text-anchor="end" fill="#1f2937">UTC+0 (winter)</text>
+<line x1="650" y1="402" x2="1110" y2="402" stroke="#d1d5db" stroke-width="2"/>
+<text x="650" y="450" font-size="24" text-anchor="start" fill="#6b7280">Language</text>
+<text x="1110" y="450" font-size="24" font-weight="700" text-anchor="end" fill="#1f2937">en-GB</text>
+<line x1="650" y1="472" x2="1110" y2="472" stroke="#d1d5db" stroke-width="2"/>
+<text x="880" y="560" font-size="24" font-weight="700" text-anchor="middle" fill="#1B7433">Signals agree: looks normal</text>
+</g>
+</svg>

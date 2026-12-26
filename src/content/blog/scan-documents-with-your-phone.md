@@ -1,5 +1,7 @@
 Most phones can scan documents well enough to replace a flatbed scanner for everyday paperwork: receipts, forms, ID copies for an application, signed contracts, handwritten notes. The difference between a scan that looks professional and one that looks like a blurry photo usually comes down to a few habits, not the app.
 
+![Four cards showing the setup for a clean phone scan: even side light, a dark plain background, the phone held parallel above the page, and the right filter for the document](/blog/scan-documents-with-your-phone/phone-scan-setup-habits.svg "Light, background, angle and filter matter more than the app")
+
 ## Get the setup right first
 
 ### Light
@@ -31,7 +33,7 @@ Scan all pages in one session so they end up in a single PDF in the right order.
 
 ## Keeping file size small
 
-Upload portals often limit files to 1 to 5 MB, and email services usually cap attachments at around 20 to 25 MB. Phone photos are large by default.
+Upload portals often limit files to 1 to 5 MB, and email services usually cap attachments at around 20 to 25 MB (Gmail's limit for personal accounts is 25 MB). Phone photos are large by default.
 
 | Document type | Suggested filter | Typical goal |
 |---|---|---|
@@ -66,3 +68,8 @@ For many everyday purposes, such as a tenancy form or a consent letter, you can 
 7. Handle ID documents offline and delete extras afterwards.
 
 With these habits, a phone scan is often indistinguishable from an office scanner, and it takes less than a minute per page.
+
+## Sources
+
+- [Scan documents with Google Drive (Android)](https://support.google.com/drive/answer/3145835?hl=en&co=GENIE.Platform%3DAndroid) (Google Drive Help)
+- [Send attachments with your Gmail message](https://support.google.com/mail/answer/6584?hl=en&co=GENIE.Platform%3DDesktop) (Gmail Help)

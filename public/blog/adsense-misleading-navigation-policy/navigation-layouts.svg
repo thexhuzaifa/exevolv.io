@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d" font-family="system-ui, Arial, sans-serif">
+<title id="t">Risky versus compliant page layouts for AdSense</title>
+<desc id="d">Two page wireframes. The risky page has an ad inside the menu bar, an ad block under a Helpful links heading and an ad next to a download button. The compliant page has a clean menu, content first, labelled ads set apart with space, and a real download button away from ads.</desc>
+<rect width="1200" height="675" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text x="600" y="75" font-size="32" fill="#1f2937" text-anchor="middle" font-weight="bold">Navigation and ads: risky vs compliant</text>
+<text x="308" y="125" font-size="28" fill="#b91c1c" text-anchor="middle" font-weight="bold">Risky</text>
+<rect x="48" y="145" width="520" height="480" rx="16" fill="#ffffff" stroke="#d1d5db" stroke-width="3"/>
+<text x="892" y="125" font-size="28" fill="#1B7433" text-anchor="middle" font-weight="bold">Compliant</text>
+<rect x="632" y="145" width="520" height="480" rx="16" fill="#ffffff" stroke="#d1d5db" stroke-width="3"/>
+<rect x="68" y="165" width="230" height="60" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="183.0" y="203" font-size="22" fill="#1f2937" text-anchor="middle" font-weight="normal">Menu</text>
+<rect x="308" y="165" width="240" height="60" rx="14" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+<text x="428.0" y="203" font-size="22" fill="#1f2937" text-anchor="middle" font-weight="normal">Ad in menu</text>
+<rect x="68" y="245" width="480" height="70" rx="14" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+<text x="308.0" y="288" font-size="22" fill="#1f2937" text-anchor="middle" font-weight="normal">Helpful links: ad block</text>
+<rect x="68" y="335" width="480" height="110" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="308.0" y="398" font-size="22" fill="#1f2937" text-anchor="middle" font-weight="normal">Article text</text>
+<rect x="68" y="465" width="230" height="70" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="183.0" y="508" font-size="22" fill="#1f2937" text-anchor="middle" font-weight="normal">Download</text>
+<rect x="308" y="465" width="240" height="70" rx="14" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+<text x="428.0" y="508" font-size="22" fill="#1f2937" text-anchor="middle" font-weight="normal">Ad right beside</text>
+<rect x="68" y="555" width="480" height="50" rx="14" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+<text x="308.0" y="588" font-size="22" fill="#1f2937" text-anchor="middle" font-weight="normal">Pop-up on load</text>
+<rect x="652" y="165" width="480" height="60" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="892.0" y="203" font-size="22" fill="#1f2937" text-anchor="middle" font-weight="normal">Clear menu</text>
+<rect x="652" y="245" width="480" height="110" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="892.0" y="308" font-size="22" fill="#1f2937" text-anchor="middle" font-weight="normal">Article text first</text>
+<rect x="652" y="375" width="480" height="70" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="892.0" y="418" font-size="22" fill="#1f2937" text-anchor="middle" font-weight="normal">Advertisements (set apart)</text>
+<rect x="652" y="465" width="480" height="70" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="892.0" y="508" font-size="22" fill="#1f2937" text-anchor="middle" font-weight="normal">Real download button</text>
+<rect x="652" y="555" width="480" height="50" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="892.0" y="588" font-size="22" fill="#1f2937" text-anchor="middle" font-weight="normal">Footer: About, Privacy</text>
+</svg>

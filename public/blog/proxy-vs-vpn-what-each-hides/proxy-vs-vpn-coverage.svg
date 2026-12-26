@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+<title id="t">What a proxy covers compared with a VPN</title>
+<desc id="d">Two rows. Top row, proxy: only the browser's traffic goes through the proxy server to websites, while other apps such as email and updates use your normal connection, and the traffic is not encrypted by the proxy. Bottom row, VPN: every app on the device goes through an encrypted tunnel to the VPN server and then to websites.</desc>
+<rect width="1200" height="675" fill="#ffffff"/>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1B7433"/></marker><marker id="am" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker></defs>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="600" y="92" font-size="32" font-weight="700" text-anchor="middle" fill="#1f2937">Proxy vs VPN: what goes through the tunnel</text>
+<text x="60" y="160" font-size="28" font-weight="700" text-anchor="start" fill="#1B7433">Proxy</text>
+<rect x="60" y="180" width="240" height="80" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="180" y="230" font-size="26" font-weight="700" text-anchor="middle" fill="#1f2937">Browser</text>
+<rect x="60" y="275" width="240" height="80" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="180" y="325" font-size="26" text-anchor="middle" fill="#6b7280">Other apps</text>
+<rect x="480" y="180" width="240" height="80" rx="14" fill="#ffffff" stroke="#1B7433" stroke-width="2"/>
+<text x="600" y="230" font-size="26" font-weight="700" text-anchor="middle" fill="#1f2937">Proxy server</text>
+<rect x="900" y="215" width="240" height="100" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="1020" y="272" font-size="26" font-weight="700" text-anchor="middle" fill="#1f2937">Websites</text>
+<line x1="300" y1="220" x2="475" y2="220" stroke="#1B7433" stroke-width="4" marker-end="url(#ag)"/>
+<line x1="720" y1="230" x2="895" y2="250" stroke="#1B7433" stroke-width="4" marker-end="url(#ag)"/>
+<path d="M300,315 L895,290" fill="none" stroke="#6b7280" stroke-width="3" stroke-dasharray="8 8" marker-end="url(#am)"/>
+<text x="560" y="350" font-size="24" text-anchor="middle" fill="#6b7280">Direct, normal connection</text>
+<line x1="60" y1="385" x2="1140" y2="385" stroke="#d1d5db" stroke-width="2"/>
+<text x="60" y="435" font-size="28" font-weight="700" text-anchor="start" fill="#1B7433">VPN</text>
+<rect x="60" y="455" width="240" height="140" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="180" y="515" font-size="26" font-weight="700" text-anchor="middle" fill="#1f2937">Whole device</text>
+<text x="180" y="552" font-size="24" text-anchor="middle" fill="#6b7280">all apps</text>
+<rect x="480" y="475" width="240" height="100" rx="14" fill="#ffffff" stroke="#1B7433" stroke-width="2"/>
+<text x="600" y="533" font-size="26" font-weight="700" text-anchor="middle" fill="#1f2937">VPN server</text>
+<rect x="900" y="475" width="240" height="100" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="1020" y="533" font-size="26" font-weight="700" text-anchor="middle" fill="#1f2937">Websites</text>
+<rect x="300" y="505" width="180" height="40" rx="20" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/>
+<line x1="310" y1="525" x2="470" y2="525" stroke="#1B7433" stroke-width="4" marker-end="url(#ag)"/>
+<line x1="720" y1="525" x2="895" y2="525" stroke="#1B7433" stroke-width="4" marker-end="url(#ag)"/>
+<text x="390" y="490" font-size="22" font-weight="700" text-anchor="middle" fill="#1B7433">Encrypted</text>
+</g>
+</svg>

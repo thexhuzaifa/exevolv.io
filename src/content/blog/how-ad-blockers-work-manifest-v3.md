@@ -19,6 +19,8 @@ The downside was that the extension could also see and modify all of that traffi
 
 Manifest V3 replaced blocking `webRequest` for most extensions with an API called **declarativeNetRequest** (often shortened to DNR). Instead of inspecting each request in its own code, the extension gives Chrome a list of rules in advance, and Chrome applies them itself.
 
+![Comparison: in Manifest V2 each request is handed to the extension's code to allow or block; in Manifest V3 the extension gives declarativeNetRequest rules in advance and Chrome matches each request itself](/blog/how-ad-blockers-work-manifest-v3/mv2-vs-mv3-blocking.svg "Manifest V3 moves the blocking decision from the extension to Chrome")
+
 A simplified rule looks like this:
 
 ```
@@ -73,3 +75,9 @@ It is worth being honest about the other side. Many free websites, tools and tut
 - Manifest V3 moved network filtering to declarativeNetRequest: the extension provides rules and Chrome enforces them.
 - This improves privacy and performance but makes very fast or very complex filtering harder.
 - Keep your blocker updated, check its permissions, and allow sites you want to support.
+
+## Sources
+
+- [chrome.declarativeNetRequest](https://developer.chrome.com/docs/extensions/reference/api/declarativeNetRequest) (Chrome for Developers)
+- [Replace blocking web request listeners](https://developer.chrome.com/docs/extensions/develop/migrate/blocking-web-requests) (Chrome for Developers)
+- [Extensions / Manifest V3](https://developer.chrome.com/docs/extensions/develop/migrate/what-is-mv3) (Chrome for Developers)

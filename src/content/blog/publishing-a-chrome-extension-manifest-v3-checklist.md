@@ -1,6 +1,8 @@
-Getting an extension working on your machine is the fun part. Getting it through the Chrome Web Store review, and keeping it there, is where many first-time developers lose days. Reviews have become stricter, Manifest V3 is now required for new items, and most rejections come from a short list of avoidable problems.
+Getting an extension working on your machine is the fun part. Getting it through the Chrome Web Store review, and keeping it there, is where many first-time developers lose days. Reviews have become stricter, Manifest V3 is now the only manifest version the store accepts (Manifest V2 items have been removed from it), and most rejections come from a short list of avoidable problems.
 
 This checklist is written for developers preparing a Manifest V3 extension for the store. Policies change, so always confirm details against the current Chrome Web Store Developer Program Policies before you submit.
+
+![Eight numbered steps in two rows: single purpose, few permissions, no remote code, service worker state, privacy tab, listing assets, reviewer test and submit](/blog/publishing-a-chrome-extension-manifest-v3-checklist/mv3-publishing-checklist-flow.svg "The order to work through before you press Submit")
 
 ## 1. Define a single, clear purpose
 
@@ -31,7 +33,7 @@ Manifest V3 forbids executing code that is not included in the extension package
 - `eval()` or `new Function()` on downloaded strings,
 - downloading scripts and injecting them into pages.
 
-Fetching **data** (JSON configuration, filter lists, API responses) is fine. Bundle all libraries into the package with your build tool. In the dashboard you must declare whether you use remote code; for a compliant MV3 extension the answer is no.
+Fetching **data** (JSON configuration, filter lists, API responses) is fine. Bundle all libraries into the package with your build tool. If the dashboard asks whether you use remote code, the answer for a compliant MV3 extension is no.
 
 ## 4. Design around the service worker
 
@@ -48,7 +50,7 @@ The dashboard asks you to:
 
 - describe your single purpose,
 - justify each permission,
-- declare remote code use,
+- answer whether you use remote code, if asked,
 - disclose which categories of user data you collect (such as personally identifiable information, authentication information, web history, user activity or website content),
 - certify that your data use complies with the store's Limited Use requirements.
 
@@ -58,9 +60,9 @@ If you collect or transmit any user data, you also need a **privacy policy** lin
 
 Check the current asset requirements in the dashboard before designing. Typically you will need:
 
-- a **128×128 icon** (with a little padding so it looks good at small sizes),
-- at least one **screenshot**, commonly 1280×800 or 640×400,
-- a **small promo tile** (440×280) for some placements,
+- a **128×128 icon** (Google suggests 96×96 artwork with 16 px of transparent padding on each side),
+- at least one **screenshot** (up to five), at 1280×800 or 640×400,
+- a **small promo tile** (440×280); it is optional, but items without one are shown after items that have one,
 - a clear **description** that explains what the extension does, how to use it and what data it touches.
 
 Avoid keyword stuffing, misleading claims, fake reviews or references to other brands' trademarks in ways that imply endorsement. These violate store policy and can lead to suspension.
@@ -80,7 +82,7 @@ Before submitting:
 - **Bump the version** in `manifest.json` for every upload.
 - **Adding permissions in an update** can disable the extension for existing users until they accept the new warning, so add them only when necessary.
 - **Keep a changelog.** It helps users and reviewers understand what changed.
-- **Review times vary**, from hours to several days, and items with broad permissions often take longer. Do not schedule a launch announcement for the same afternoon.
+- **Review times vary.** Google says most reviews finish within a few days but some take up to a few weeks, and items with broad host permissions, powerful permissions or large amounts of code often take longer. Do not schedule a launch announcement for the same afternoon.
 
 ## Quick reference
 
@@ -94,3 +96,10 @@ Before submitting:
 | Listing | Vague description, keyword lists | Clear explanation of features and data |
 
 Publishing carefully up front saves you from the slow loop of rejection emails and resubmissions, and it builds the kind of trust that keeps users installing your extension.
+
+## Sources
+
+- [Manifest V2 support timeline](https://developer.chrome.com/docs/extensions/develop/migrate/mv2-deprecation-timeline) (Chrome for Developers)
+- [Fill out the privacy fields](https://developer.chrome.com/docs/webstore/cws-dashboard-privacy) (Chrome for Developers)
+- [Supplying images](https://developer.chrome.com/docs/webstore/images) (Chrome for Developers)
+- [Chrome Web Store review process](https://developer.chrome.com/docs/webstore/review-process) (Chrome for Developers)

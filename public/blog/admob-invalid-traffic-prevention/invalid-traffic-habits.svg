@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d" font-family="system-ui, Arial, sans-serif">
+<title id="t">Risky habits versus safe habits for AdMob invalid traffic</title>
+<desc id="d">Two columns. Risky: clicking your own live ads, banners next to buttons, interstitials right after a tap, and buying cheap traffic. Safe: test ads and test devices, space between ads and controls, interstitials at natural breaks, and monitoring reports by app, ad unit and country.</desc>
+<rect width="1200" height="675" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text x="600" y="85" font-size="32" fill="#1f2937" text-anchor="middle" font-weight="bold">Invalid traffic: what to avoid and what to do instead</text>
+<text x="300" y="150" font-size="28" fill="#b91c1c" text-anchor="middle" font-weight="bold">Risky</text>
+<text x="900" y="150" font-size="28" fill="#1B7433" text-anchor="middle" font-weight="bold">Safer</text>
+<rect x="60" y="185" width="480" height="86" rx="14" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+<text x="300.0" y="236" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="normal">Tapping your own live ads</text>
+<rect x="660" y="185" width="480" height="86" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="900.0" y="236" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="normal">Test ads and test devices</text>
+<line x1="548" y1="228" x2="652" y2="228" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+<rect x="60" y="295" width="480" height="86" rx="14" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+<text x="300.0" y="346" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="normal">Banner beside a button</text>
+<rect x="660" y="295" width="480" height="86" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="900.0" y="346" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="normal">Clear space around controls</text>
+<line x1="548" y1="338" x2="652" y2="338" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+<rect x="60" y="405" width="480" height="86" rx="14" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+<text x="300.0" y="456" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="normal">Interstitial right after a tap</text>
+<rect x="660" y="405" width="480" height="86" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="900.0" y="456" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="normal">Interstitials at natural breaks</text>
+<line x1="548" y1="448" x2="652" y2="448" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+<rect x="60" y="515" width="480" height="86" rx="14" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+<text x="300.0" y="566" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="normal">Buying cheap traffic</text>
+<rect x="660" y="515" width="480" height="86" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="900.0" y="566" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="normal">Reports by app, unit, country</text>
+<line x1="548" y1="558" x2="652" y2="558" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+<text x="600" y="650" font-size="22" fill="#6b7280" text-anchor="middle" font-weight="normal">Accidental clicks count as invalid traffic too</text>
+</svg>

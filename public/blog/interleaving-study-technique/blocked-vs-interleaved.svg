@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+  <title id="t">Blocked versus interleaved practice</title>
+  <desc id="d">Top row, blocked practice: problems grouped as A A A A, B B B B, C C C, where the method is known in advance. Bottom row, interleaved practice: the same problems shuffled, with a choose-the-method step before each one. Blocked feels easier during practice; interleaved often gives better later test results.</desc>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <g font-family="system-ui, Arial, sans-serif">
+    <text x="600" y="80" text-anchor="middle" font-size="38" font-weight="700" fill="#1f2937">Same problems, different order</text>
+    <text x="60" y="160" font-size="26" font-weight="700" fill="#6b7280">Blocked</text>
+    <text x="1140" y="160" text-anchor="end" font-size="22" fill="#6b7280">Method known in advance</text>
+    <g font-size="26" font-weight="700" text-anchor="middle">
+      <rect x="60" y="185" width="76" height="76" rx="12" fill="#d1d5db"/><text x="98" y="233" fill="#1f2937">A</text>
+      <rect x="150" y="185" width="76" height="76" rx="12" fill="#d1d5db"/><text x="188" y="233" fill="#1f2937">A</text>
+      <rect x="240" y="185" width="76" height="76" rx="12" fill="#d1d5db"/><text x="278" y="233" fill="#1f2937">A</text>
+      <rect x="330" y="185" width="76" height="76" rx="12" fill="#d1d5db"/><text x="368" y="233" fill="#1f2937">A</text>
+      <rect x="440" y="185" width="76" height="76" rx="12" fill="#d1d5db"/><text x="478" y="233" fill="#1f2937">B</text>
+      <rect x="530" y="185" width="76" height="76" rx="12" fill="#d1d5db"/><text x="568" y="233" fill="#1f2937">B</text>
+      <rect x="620" y="185" width="76" height="76" rx="12" fill="#d1d5db"/><text x="658" y="233" fill="#1f2937">B</text>
+      <rect x="710" y="185" width="76" height="76" rx="12" fill="#d1d5db"/><text x="748" y="233" fill="#1f2937">B</text>
+      <rect x="820" y="185" width="76" height="76" rx="12" fill="#d1d5db"/><text x="858" y="233" fill="#1f2937">C</text>
+      <rect x="910" y="185" width="76" height="76" rx="12" fill="#d1d5db"/><text x="948" y="233" fill="#1f2937">C</text>
+      <rect x="1000" y="185" width="76" height="76" rx="12" fill="#d1d5db"/><text x="1038" y="233" fill="#1f2937">C</text>
+    </g>
+    <text x="60" y="320" font-size="24" fill="#1f2937">Feels smooth; practice scores look high</text>
+    <line x1="60" y1="360" x2="1140" y2="360" stroke="#d1d5db" stroke-width="2"/>
+    <text x="60" y="420" font-size="26" font-weight="700" fill="#1B7433">Interleaved</text>
+    <text x="1140" y="420" text-anchor="end" font-size="22" fill="#6b7280">Choose the method first</text>
+    <g font-size="26" font-weight="700" text-anchor="middle">
+      <rect x="60" y="445" width="76" height="76" rx="12" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/><text x="98" y="493" fill="#1B7433">A</text>
+      <rect x="150" y="445" width="76" height="76" rx="12" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/><text x="188" y="493" fill="#1B7433">C</text>
+      <rect x="240" y="445" width="76" height="76" rx="12" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/><text x="278" y="493" fill="#1B7433">B</text>
+      <rect x="330" y="445" width="76" height="76" rx="12" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/><text x="368" y="493" fill="#1B7433">A</text>
+      <rect x="440" y="445" width="76" height="76" rx="12" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/><text x="478" y="493" fill="#1B7433">B</text>
+      <rect x="530" y="445" width="76" height="76" rx="12" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/><text x="568" y="493" fill="#1B7433">C</text>
+      <rect x="620" y="445" width="76" height="76" rx="12" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/><text x="658" y="493" fill="#1B7433">C</text>
+      <rect x="710" y="445" width="76" height="76" rx="12" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/><text x="748" y="493" fill="#1B7433">A</text>
+      <rect x="820" y="445" width="76" height="76" rx="12" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/><text x="858" y="493" fill="#1B7433">B</text>
+      <rect x="910" y="445" width="76" height="76" rx="12" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/><text x="948" y="493" fill="#1B7433">A</text>
+      <rect x="1000" y="445" width="76" height="76" rx="12" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/><text x="1038" y="493" fill="#1B7433">C</text>
+    </g>
+    <text x="60" y="580" font-size="24" fill="#1f2937">Feels harder; later test results are often better</text>
+    <text x="60" y="625" font-size="22" fill="#6b7280">Learn each method first, then mix topics that are easy to confuse</text>
+  </g>
+</svg>

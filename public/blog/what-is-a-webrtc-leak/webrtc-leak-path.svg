@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+<title id="t">How a WebRTC leak bypasses a browser proxy</title>
+<desc id="d">Diagram of two routes out of your browser. Normal page traffic goes from the browser through the proxy server to the website, so the website sees the proxy's IP. A WebRTC STUN request can go straight from the browser to a STUN server, which replies with your real public IP, and a script on the page can read it. Setting the WebRTC policy to disable non-proxied UDP blocks that direct route.</desc>
+<rect width="1200" height="675" fill="#ffffff"/>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1B7433"/></marker><marker id="am" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker></defs>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="600" y="92" font-size="32" font-weight="700" text-anchor="middle" fill="#1f2937">Why a browser proxy can still leak your IP</text>
+<rect x="60" y="250" width="250" height="140" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="185" y="310" font-size="26" font-weight="700" text-anchor="middle" fill="#1f2937">Your browser</text>
+<text x="185" y="346" font-size="24" text-anchor="middle" fill="#6b7280">real IP</text>
+<rect x="475" y="150" width="250" height="110" rx="14" fill="#ffffff" stroke="#1B7433" stroke-width="2"/>
+<text x="600" y="198" font-size="26" font-weight="700" text-anchor="middle" fill="#1f2937">Proxy server</text>
+<text x="600" y="232" font-size="24" text-anchor="middle" fill="#6b7280">proxy IP</text>
+<rect x="890" y="150" width="250" height="110" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="1015" y="198" font-size="26" font-weight="700" text-anchor="middle" fill="#1f2937">Website</text>
+<text x="1015" y="232" font-size="24" text-anchor="middle" fill="#6b7280">sees proxy IP</text>
+<path d="M310,290 L470,215" fill="none" stroke="#1B7433" stroke-width="4" marker-end="url(#ag)"/>
+<line x1="725" y1="205" x2="885" y2="205" stroke="#1B7433" stroke-width="4" marker-end="url(#ag)"/>
+<text x="390" y="150" font-size="24" font-weight="700" text-anchor="middle" fill="#1B7433">Page traffic</text>
+<rect x="475" y="400" width="250" height="110" rx="14" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+<text x="600" y="448" font-size="26" font-weight="700" text-anchor="middle" fill="#1f2937">STUN server</text>
+<text x="600" y="482" font-size="24" text-anchor="middle" fill="#b91c1c">sees real IP</text>
+<path d="M310,350 L470,445" fill="none" stroke="#b91c1c" stroke-width="4" stroke-dasharray="10 8" marker-end="url(#ar)"/>
+<text x="80" y="432" font-size="24" font-weight="700" text-anchor="start" fill="#b91c1c">WebRTC request</text>
+<path d="M725,455 C 860,455 1015,400 1015,265" fill="none" stroke="#b91c1c" stroke-width="3" stroke-dasharray="10 8" marker-end="url(#ar)"/>
+<text x="800" y="520" font-size="24" text-anchor="start" fill="#b91c1c">Page script reads it</text>
+<rect x="60" y="560" width="1080" height="62" rx="12" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="600" y="600" font-size="24" font-weight="700" text-anchor="middle" fill="#1B7433">Fix: WebRTC policy “disable non-proxied UDP” blocks the red route</text>
+</g>
+</svg>

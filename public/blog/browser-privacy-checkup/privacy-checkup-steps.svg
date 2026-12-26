@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+<title id="t">The six steps of a 15-minute Chrome privacy checkup</title>
+<desc id="d">Six numbered steps in order with rough times: 1, run Safety Check, 2 minutes. 2, check passwords, 3 minutes. 3, review site permissions, 3 minutes. 4, clean up extensions, 3 minutes. 5, cookies, Safe Browsing and secure connections, 3 minutes. 6, decide what you sync, 1 minute. All in Chrome Settings.</desc>
+<rect width="1200" height="675" fill="#ffffff"/>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1B7433"/></marker><marker id="am" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker></defs>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="600" y="92" font-size="32" font-weight="700" text-anchor="middle" fill="#1f2937">A 15-minute Chrome privacy checkup</text>
+<rect x="60" y="150" width="340" height="190" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<circle cx="110" cy="205" r="28" fill="#1B7433" stroke="none" stroke-width="2"/>
+<text x="110" y="214" font-size="26" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<text x="155" y="214" font-size="24" text-anchor="start" fill="#6b7280">2 min</text>
+<text x="230" y="290" font-size="26" font-weight="700" text-anchor="middle" fill="#1f2937">Safety Check</text>
+<rect x="430" y="150" width="340" height="190" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<circle cx="480" cy="205" r="28" fill="#1B7433" stroke="none" stroke-width="2"/>
+<text x="480" y="214" font-size="26" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+<text x="525" y="214" font-size="24" text-anchor="start" fill="#6b7280">3 min</text>
+<text x="600" y="290" font-size="26" font-weight="700" text-anchor="middle" fill="#1f2937">Passwords</text>
+<rect x="800" y="150" width="340" height="190" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<circle cx="850" cy="205" r="28" fill="#1B7433" stroke="none" stroke-width="2"/>
+<text x="850" y="214" font-size="26" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<text x="895" y="214" font-size="24" text-anchor="start" fill="#6b7280">3 min</text>
+<text x="970" y="290" font-size="26" font-weight="700" text-anchor="middle" fill="#1f2937">Site permissions</text>
+<rect x="60" y="380" width="340" height="190" rx="14" fill="#ffffff" stroke="#1B7433" stroke-width="2"/>
+<circle cx="110" cy="435" r="28" fill="#1B7433" stroke="none" stroke-width="2"/>
+<text x="110" y="444" font-size="26" font-weight="700" text-anchor="middle" fill="#ffffff">4</text>
+<text x="155" y="444" font-size="24" text-anchor="start" fill="#6b7280">3 min</text>
+<text x="230" y="520" font-size="26" font-weight="700" text-anchor="middle" fill="#1f2937">Extensions</text>
+<rect x="430" y="380" width="340" height="190" rx="14" fill="#ffffff" stroke="#1B7433" stroke-width="2"/>
+<circle cx="480" cy="435" r="28" fill="#1B7433" stroke="none" stroke-width="2"/>
+<text x="480" y="444" font-size="26" font-weight="700" text-anchor="middle" fill="#ffffff">5</text>
+<text x="525" y="444" font-size="24" text-anchor="start" fill="#6b7280">3 min</text>
+<text x="600" y="520" font-size="26" font-weight="700" text-anchor="middle" fill="#1f2937">Cookies and security</text>
+<rect x="800" y="380" width="340" height="190" rx="14" fill="#ffffff" stroke="#1B7433" stroke-width="2"/>
+<circle cx="850" cy="435" r="28" fill="#1B7433" stroke="none" stroke-width="2"/>
+<text x="850" y="444" font-size="26" font-weight="700" text-anchor="middle" fill="#ffffff">6</text>
+<text x="895" y="444" font-size="24" text-anchor="start" fill="#6b7280">1 min</text>
+<text x="970" y="520" font-size="26" font-weight="700" text-anchor="middle" fill="#1f2937">Sync</text>
+<text x="600" y="615" font-size="24" text-anchor="middle" fill="#6b7280">Repeat every few months. Menu names can vary by version.</text>
+</g>
+</svg>

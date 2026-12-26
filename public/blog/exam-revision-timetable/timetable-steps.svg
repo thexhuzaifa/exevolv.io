@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+  <title id="t">Five steps to a revision timetable</title>
+  <desc id="d">A flow of five boxes from left to right: list exams, rate topics, block fixed time, share out sessions, and review weekly. An arrow loops from the last step back to rating topics.</desc>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <g font-family="system-ui, Arial, sans-serif">
+    <text x="600" y="90" text-anchor="middle" font-size="38" font-weight="700" fill="#1f2937">Plan backwards from your exam dates</text>
+    <rect x="56" y="230" width="190" height="170" rx="16" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/>
+    <text x="151" y="285" text-anchor="middle" font-size="30" font-weight="700" fill="#1B7433">1</text>
+    <text x="151" y="330" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">List exams</text>
+    <text x="151" y="364" text-anchor="middle" font-size="22" fill="#6b7280">dates, topics</text>
+    <rect x="281" y="230" width="190" height="170" rx="16" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/>
+    <text x="376" y="285" text-anchor="middle" font-size="30" font-weight="700" fill="#1B7433">2</text>
+    <text x="376" y="330" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Rate topics</text>
+    <text x="376" y="364" text-anchor="middle" font-size="22" fill="#6b7280">by confidence</text>
+    <rect x="506" y="230" width="190" height="170" rx="16" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/>
+    <text x="601" y="285" text-anchor="middle" font-size="30" font-weight="700" fill="#1B7433">3</text>
+    <text x="601" y="330" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Block time</text>
+    <text x="601" y="364" text-anchor="middle" font-size="22" fill="#6b7280">rest + buffer</text>
+    <rect x="731" y="230" width="190" height="170" rx="16" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/>
+    <text x="826" y="285" text-anchor="middle" font-size="30" font-weight="700" fill="#1B7433">4</text>
+    <text x="826" y="330" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Share out</text>
+    <text x="826" y="364" text-anchor="middle" font-size="22" fill="#6b7280">weakest first</text>
+    <rect x="956" y="230" width="190" height="170" rx="16" fill="#1B7433"/>
+    <text x="1051" y="285" text-anchor="middle" font-size="30" font-weight="700" fill="#ffffff">5</text>
+    <text x="1051" y="330" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">Review</text>
+    <text x="1051" y="364" text-anchor="middle" font-size="22" fill="#ffffff">every week</text>
+    <polygon points="276,315 254,303 254,327" fill="#1B7433"/>
+    <polygon points="501,315 479,303 479,327" fill="#1B7433"/>
+    <polygon points="726,315 704,303 704,327" fill="#1B7433"/>
+    <polygon points="951,315 929,303 929,327" fill="#1B7433"/>
+    <path d="M 1051 410 L 1051 490 L 376 490 L 376 422" fill="none" stroke="#6b7280" stroke-width="3" stroke-dasharray="10 8"/>
+    <polygon points="376,406 364,428 388,428" fill="#6b7280"/>
+    <text x="713" y="535" text-anchor="middle" font-size="24" fill="#6b7280">Update ratings and move sessions each week</text>
+    <text x="600" y="615" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Every session gets a specific, active task</text>
+  </g>
+</svg>

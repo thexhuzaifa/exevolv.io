@@ -23,7 +23,9 @@ Google defines these terms specifically, and they are where most confusion lives
 
 Data that is only processed **on the device** and never leaves it does not count as collected. An offline PDF converter that never uploads files does not collect those files.
 
-Common exceptions to "sharing" include transfers to a **service provider** that processes data on your behalf, transfers the user explicitly initiates, and transfers required by law. Read the current definitions carefully, because they decide which boxes you tick.
+![Decision tree: if data does not leave the device it is not collected; if it does, it is collected; if collected data goes to a third party it is shared unless an exception applies](/blog/google-play-data-safety-form-guide/collected-vs-shared-decision-tree.svg "Work through each data type with these two questions")
+
+Common exceptions to "sharing" include transfers to a **service provider** that processes data on your behalf, transfers the user initiates or reasonably expects, transfers for legal obligations, and data that is fully anonymised. Read the current definitions carefully, because they decide which boxes you tick.
 
 ## Start with an inventory
 
@@ -63,7 +65,7 @@ For each type you select, Google asks whether it is collected, shared or both, w
 
 ## Account deletion requirements
 
-If your app lets users create an account, Google requires you to provide a way to delete that account and its associated data, both **inside the app** and through a **web link** that works without reinstalling the app. Add that URL in Play Console. A simple web page explaining how to request deletion, with a working contact method and a stated timeframe, is a common approach for small developers.
+If your app lets users create an account, Google requires you to provide a way to delete that account and its associated data, both **inside the app** (a full in-app flow, or a link from the app to your web page) and through a **web link** that works without reinstalling the app. Add that URL in the data deletion questions of the Data safety form. A simple web page explaining how to request deletion, with a working contact method and a stated timeframe, is a common approach for small developers.
 
 ## Keep three things in sync
 
@@ -93,3 +95,8 @@ When you add an SDK, a sign-in method or an analytics event, update all three in
 - My privacy policy names the app, matches the form and is linked in Play Console and the app.
 
 Taking an hour to get this right is far cheaper than a policy warning, a rejected update or a removed app.
+
+## Sources
+
+- [Provide information for Google Play's Data safety section](https://support.google.com/googleplay/android-developer/answer/10787469?hl=en) (Play Console Help)
+- [Understanding Google Play's app account deletion requirements](https://support.google.com/googleplay/android-developer/answer/13327111?hl=en-GB) (Play Console Help)

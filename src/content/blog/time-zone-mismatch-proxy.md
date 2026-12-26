@@ -26,6 +26,8 @@ Many websites, especially those dealing with payments, logins or advertising, co
 
 One mismatch on its own is common. Travellers have their laptop set to home time, and many people use English language settings everywhere. But several mismatches together raise risk scores. The result can be extra verification steps, CAPTCHAs, blocked sign-ups or a request to confirm your identity.
 
+![Side-by-side comparison behind a UK proxy: a mismatched setup with time zone Asia/Karachi and UTC+5, and a consistent setup with Europe/London, UTC+0 in winter and en-GB](/blog/time-zone-mismatch-proxy/time-zone-signal-check.svg "Several mismatches together stand out; consistent signals look normal")
+
 ## Legitimate reasons to keep signals consistent
 
 Consistency is not about deceiving anyone. Common, legitimate reasons include:
@@ -42,7 +44,7 @@ You have three main options.
 
 ### 1. Change your system time zone
 
-On Windows, open *Settings, Time & language, Date & time* and turn off "Set time zone automatically", then choose a zone. On macOS, open *System Settings, General, Date & Time*. This changes every app, which is clear and reliable but inconvenient if you switch often.
+On Windows, open *Settings, Time & language, Date & time* and turn off "Set time zone automatically", then choose a zone. On macOS, open *System Settings, General, Date & Time*, turn off "Set time zone automatically using your current location" and type a city. This changes every app, which is clear and reliable but inconvenient if you switch often.
 
 ### 2. Use a separate browser profile
 
@@ -71,3 +73,9 @@ Time zone is one of many details used to recognise browsers. Others include scre
 - Always respect the rules of the services you use.
 
 If you are also worried about your real IP leaking, read our guide to [WebRTC leaks](/blog/what-is-a-webrtc-leak) next.
+
+## Sources
+
+- [Intl.DateTimeFormat.prototype.resolvedOptions()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/resolvedOptions) (MDN Web Docs)
+- [Set time, date, and time zone settings in Windows](https://support.microsoft.com/en-us/windows/experience/personalization/set-time-date-and-time-zone-settings-in-windows) (Microsoft Support)
+- [Change Date & Time settings on Mac](https://support.apple.com/guide/mac-help/change-date-time-settings-mchlp1124/mac) (Apple Support)

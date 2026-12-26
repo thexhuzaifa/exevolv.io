@@ -2,6 +2,8 @@ Multiple-choice questions (MCQs) look easy: the answer is right there on the pag
 
 Technique will never replace knowing the material. But these ten habits help you earn every mark your knowledge deserves.
 
+![Five steps for each multiple-choice question: read the stem, answer first, spot key words, eliminate and choose, above a two-pass plan for the whole paper](/blog/multiple-choice-question-strategies/mcq-question-routine.svg "One routine per question, two passes per paper")
+
 ## 1. Read the stem before the options
 
 The "stem" is the question itself. Read it fully and try to answer it in your head **before** looking at the choices. If your answer appears among the options, that is a strong sign. Reading the options first lets the wrong ones shape your thinking.
@@ -69,3 +71,8 @@ These are strategies for exams you take yourself. Using outside help, including 
 ## Summary
 
 Read the stem first, watch the small words, eliminate, manage time in two passes, know the marking scheme, change answers for good reasons and check your sheet. Combine that with genuine study, and MCQs become some of the most reliable marks on the paper.
+
+## Sources
+
+- [Multiple Choice Exams](https://learningcenter.unc.edu/handouts/multiple-choice-exams/) (UNC Learning Center)
+- [Counterfactual thinking and the first instinct fallacy](https://pubmed.ncbi.nlm.nih.gov/15898871/) (Journal of Personality and Social Psychology, via PubMed)

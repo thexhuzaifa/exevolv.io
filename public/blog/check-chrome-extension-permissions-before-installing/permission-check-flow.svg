@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+<title id="t">Decision flow: should you install this Chrome extension?</title>
+<desc id="d">A flow for checking an extension before installing it. Step one: read the install dialog. Step two: ask whether every permission matches the extension's one job. If no, cancel and pick another extension. If yes, check the Privacy practices on the store listing, install it, then set site access to On select for tools you use occasionally.</desc>
+<rect width="1200" height="675" fill="#ffffff"/>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1B7433"/></marker><marker id="am" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker></defs>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="600" y="92" font-size="34" font-weight="700" text-anchor="middle" fill="#1f2937">Before you click Add to Chrome</text>
+<rect x="70" y="150" width="300" height="110" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="220" y="198" font-size="26" font-weight="700" text-anchor="middle" fill="#1f2937">1. Read the</text>
+<text x="220" y="232" font-size="26" font-weight="700" text-anchor="middle" fill="#1f2937">install dialog</text>
+<line x1="370" y1="205" x2="440" y2="205" stroke="#1B7433" stroke-width="3" marker-end="url(#ag)"/>
+<rect x="450" y="140" width="330" height="130" rx="14" fill="#ffffff" stroke="#1B7433" stroke-width="2"/>
+<text x="615" y="190" font-size="26" font-weight="700" text-anchor="middle" fill="#1f2937">Does every line</text>
+<text x="615" y="224" font-size="26" font-weight="700" text-anchor="middle" fill="#1f2937">match its one job?</text>
+<line x1="780" y1="205" x2="850" y2="205" stroke="#b91c1c" stroke-width="3" marker-end="url(#ar)"/>
+<text x="815" y="190" font-size="24" font-weight="700" text-anchor="middle" fill="#b91c1c">No</text>
+<rect x="860" y="150" width="290" height="110" rx="14" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+<text x="1005" y="198" font-size="26" font-weight="700" text-anchor="middle" fill="#b91c1c">Cancel and</text>
+<text x="1005" y="232" font-size="26" font-weight="700" text-anchor="middle" fill="#b91c1c">choose another</text>
+<path d="M615,270 L615,310 L240,310 L240,345" fill="none" stroke="#1B7433" stroke-width="3" marker-end="url(#ag)"/>
+<text x="640" y="300" font-size="24" font-weight="700" text-anchor="start" fill="#1B7433">Yes</text>
+<rect x="90" y="350" width="300" height="120" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="240" y="402" font-size="26" font-weight="700" text-anchor="middle" fill="#1f2937">2. Check Privacy</text>
+<text x="240" y="436" font-size="26" text-anchor="middle" fill="#1f2937">practices</text>
+<rect x="450" y="350" width="300" height="120" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="600" y="402" font-size="26" font-weight="700" text-anchor="middle" fill="#1f2937">3. Install</text>
+<text x="600" y="436" font-size="26" text-anchor="middle" fill="#1f2937">the extension</text>
+<rect x="810" y="350" width="300" height="120" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="960" y="402" font-size="26" font-weight="700" text-anchor="middle" fill="#1f2937">4. Site access:</text>
+<text x="960" y="436" font-size="26" text-anchor="middle" fill="#1f2937">On select</text>
+<line x1="390" y1="410" x2="445" y2="410" stroke="#1B7433" stroke-width="3" marker-end="url(#ag)"/>
+<line x1="750" y1="410" x2="805" y2="410" stroke="#1B7433" stroke-width="3" marker-end="url(#ag)"/>
+<text x="600" y="545" font-size="26" text-anchor="middle" fill="#6b7280">Two or more red flags together? Pick an alternative.</text>
+<text x="600" y="590" font-size="26" text-anchor="middle" fill="#6b7280">Recheck after updates that ask for new permissions.</text>
+</g>
+</svg>

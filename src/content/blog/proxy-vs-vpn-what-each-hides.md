@@ -7,6 +7,8 @@ This guide compares them in plain language, with examples of when each one is th
 - A **proxy** forwards traffic from one application (usually your browser) through another server, so websites see that server's IP address.
 - A **VPN** creates an encrypted tunnel for all traffic from your whole device, so websites see the VPN server's IP and your local network sees only encrypted data.
 
+![Diagram: with a proxy only the browser goes through the proxy server and other apps connect directly; with a VPN every app on the device goes through an encrypted tunnel to the VPN server](/blog/proxy-vs-vpn-what-each-hides/proxy-vs-vpn-coverage.svg "A proxy usually covers one app; a VPN covers the whole device")
+
 ## How a proxy works
 
 When you configure a proxy in your browser, each request goes to the proxy server first. The proxy then requests the page on your behalf and sends it back. The website sees the proxy's address, not yours.
@@ -16,7 +18,9 @@ Common types:
 - **HTTP/HTTPS proxies** handle web traffic. For HTTPS sites, the page content is still encrypted between your browser and the website, but the proxy can see which domains you connect to.
 - **SOCKS5 proxies** are more general and can carry other kinds of traffic, but they do not add encryption by themselves.
 
-A proxy only covers the apps you configure. If you set it in Chrome, your email client, games and system updates still use your normal connection.
+One exception to watch for: an *HTTPS proxy* (a proxy you connect to over TLS) encrypts the link between you and the proxy. That is different from visiting HTTPS sites through an ordinary proxy.
+
+A proxy only covers the apps you configure. If you set it only for Chrome, for example through a proxy extension, your email client, games and system updates still use your normal connection.
 
 ## How a VPN works
 
@@ -30,7 +34,7 @@ Because the tunnel covers the whole device, every app uses it, including backgro
 |---|---|---|
 | Changes the IP websites see | Yes | Yes |
 | Covers | Configured apps only (often just the browser) | The whole device |
-| Adds encryption | No (HTTPS sites stay encrypted on their own) | Yes, between you and the VPN server |
+| Adds encryption | Usually not (HTTPS sites stay encrypted on their own) | Usually, between you and the VPN server |
 | Hides activity from local Wi-Fi or ISP | Partly: domains can still be visible | Yes, they see only the VPN connection |
 | Speed | Often fast, depends on server | Small overhead from encryption |
 | Easy to switch locations per browser profile | Very easy | Usually one location per device |
@@ -73,3 +77,9 @@ Using a proxy or VPN is legal in most countries, but not everywhere, and many se
 - Need real **anonymity**? Neither is enough on its own; you would also need separate browsers, no logged-in accounts and careful habits.
 
 Understanding what each tool protects keeps you from relying on one for something it was never designed to do.
+
+## Sources
+
+- [Shopping for a VPN app? Read this.](https://www.consumer.ftc.gov/blog/2018/02/shopping-vpn-app-read?page=1) (US Federal Trade Commission)
+- [chrome.proxy API](https://developer.chrome.com/docs/extensions/reference/api/proxy) (Chrome for Developers)
+- [Proxy support in Chrome](https://chromium.googlesource.com/chromium/src/+/HEAD/net/docs/proxy.md) (Chromium)

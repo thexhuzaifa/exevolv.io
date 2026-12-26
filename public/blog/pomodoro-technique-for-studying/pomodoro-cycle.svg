@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+  <title id="t">One Pomodoro set for studying</title>
+  <desc id="d">Four green focus blocks of 25 minutes each, separated by three short 5-minute breaks, followed by a longer break of 15 to 30 minutes. Below, three steps: choose one task, work until the timer rings, rest away from screens.</desc>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <g font-family="system-ui, Arial, sans-serif">
+    <text x="600" y="90" text-anchor="middle" font-size="38" font-weight="700" fill="#1f2937">One Pomodoro set</text>
+    <text x="600" y="134" text-anchor="middle" font-size="24" fill="#6b7280">About 2 to 2.5 hours including breaks</text>
+    <rect x="64" y="200" width="162" height="150" rx="14" fill="#1B7433"/>
+    <text x="145" y="265" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">Focus</text>
+    <text x="145" y="302" text-anchor="middle" font-size="24" fill="#ffffff">25 min</text>
+    <rect x="234" y="200" width="72" height="150" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/>
+    <text x="270" y="268" text-anchor="middle" font-size="24" font-weight="700" fill="#1B7433">5</text>
+    <text x="270" y="300" text-anchor="middle" font-size="22" fill="#1B7433">min</text>
+    <rect x="314" y="200" width="162" height="150" rx="14" fill="#1B7433"/>
+    <text x="395" y="265" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">Focus</text>
+    <text x="395" y="302" text-anchor="middle" font-size="24" fill="#ffffff">25 min</text>
+    <rect x="484" y="200" width="72" height="150" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/>
+    <text x="520" y="268" text-anchor="middle" font-size="24" font-weight="700" fill="#1B7433">5</text>
+    <text x="520" y="300" text-anchor="middle" font-size="22" fill="#1B7433">min</text>
+    <rect x="564" y="200" width="162" height="150" rx="14" fill="#1B7433"/>
+    <text x="645" y="265" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">Focus</text>
+    <text x="645" y="302" text-anchor="middle" font-size="24" fill="#ffffff">25 min</text>
+    <rect x="734" y="200" width="72" height="150" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/>
+    <text x="770" y="268" text-anchor="middle" font-size="24" font-weight="700" fill="#1B7433">5</text>
+    <text x="770" y="300" text-anchor="middle" font-size="22" fill="#1B7433">min</text>
+    <rect x="814" y="200" width="162" height="150" rx="14" fill="#1B7433"/>
+    <text x="895" y="265" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">Focus</text>
+    <text x="895" y="302" text-anchor="middle" font-size="24" fill="#ffffff">25 min</text>
+    <rect x="984" y="200" width="152" height="150" rx="14" fill="#ffffff" stroke="#1B7433" stroke-width="3" stroke-dasharray="10 6"/>
+    <text x="1060" y="258" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Long</text>
+    <text x="1060" y="288" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">break</text>
+    <text x="1060" y="320" text-anchor="middle" font-size="22" fill="#6b7280">15–30 min</text>
+    <line x1="64" y1="420" x2="1136" y2="420" stroke="#d1d5db" stroke-width="2"/>
+    <circle cx="140" cy="500" r="28" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/>
+    <text x="140" y="509" text-anchor="middle" font-size="24" font-weight="700" fill="#1B7433">1</text>
+    <text x="185" y="509" font-size="24" fill="#1f2937">Choose one task</text>
+    <circle cx="500" cy="500" r="28" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/>
+    <text x="500" y="509" text-anchor="middle" font-size="24" font-weight="700" fill="#1B7433">2</text>
+    <text x="545" y="509" font-size="24" fill="#1f2937">Work until it rings</text>
+    <circle cx="840" cy="500" r="28" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/>
+    <text x="840" y="509" text-anchor="middle" font-size="24" font-weight="700" fill="#1B7433">3</text>
+    <text x="885" y="509" font-size="24" fill="#1f2937">Rest off-screen</text>
+    <text x="600" y="600" text-anchor="middle" font-size="24" fill="#6b7280">Block length is adjustable: keep a clear start, a clear stop and a real break</text>
+  </g>
+</svg>

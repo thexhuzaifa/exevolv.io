@@ -7,7 +7,7 @@ This guide sets out a routine for using AI as a tutor rather than a shortcut, an
 Before using any AI tool for coursework, check:
 
 - **Your institution's academic integrity policy.** Many schools and universities now publish specific guidance on AI.
-- **Each course's own rules.** One teacher may encourage AI for brainstorming while another forbids it entirely for a given assignment.
+- **Each course's own rules.** One teacher may encourage AI for brainstorming while another forbids it entirely for a given assignment. Some universities treat AI as not allowed unless the instructor says otherwise, and some ask you to cite any AI use.
 - **Exam conditions.** Using any outside help, AI included, during a graded test where it is not permitted is cheating, whatever tool you use. It also defeats the purpose of the test, which is to show what you can do.
 
 When in doubt, ask your teacher. "May I use AI to check my practice answers?" is a perfectly reasonable question.
@@ -19,6 +19,8 @@ Learning research consistently finds that the effort of retrieving and applying 
 The goal, then, is to use AI in a way that keeps you doing the hard part.
 
 ## A five-step routine that keeps you learning
+
+![Five boxes in a row: attempt, ask why, verify, redo alone and takeaway, with an arrow looping back from redo to attempt for when you get stuck](/blog/use-ai-to-study-without-cheating-yourself/ai-tutor-study-loop.svg "The AI checks and explains; you do the thinking")
 
 ### 1. Attempt the question first
 
@@ -80,3 +82,8 @@ Some study tools let you capture a question from your screen or camera and get a
 AI is a powerful tutor if you let it question your thinking instead of replacing it. Attempt first, ask for explanations, verify, redo without help, and follow your school's rules. You will finish with knowledge you can actually use in the exam room.
 
 For a deeper look at the study technique behind this routine, read our guide to [active recall and practice questions](/blog/active-recall-practice-questions).
+
+## Sources
+
+- [Generative AI and Academic Integrity: information for students](https://www.utm.utoronto.ca/academic-integrity/students/generative-ai) (University of Toronto Mississauga)
+- [Test-enhanced learning: taking memory tests improves long-term retention](https://pubmed.ncbi.nlm.nih.gov/16507066/) (Psychological Science, via PubMed)

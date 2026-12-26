@@ -14,9 +14,11 @@ A typical browser proxy (HTTP or SOCKS) tells Chrome to send normal web requests
 
 WebRTC traffic is different. It usually uses UDP and is negotiated separately from normal page loads. Unless the browser is told to keep WebRTC on the proxy, the STUN request can leave your computer directly. A script on the page can read the resulting candidates and send your real IP back to the site.
 
+![Diagram: page traffic goes from the browser through the proxy to the website, while a WebRTC request goes straight to a STUN server that sees your real IP, which a page script can read](/blog/what-is-a-webrtc-leak/webrtc-leak-path.svg "The red route is the WebRTC leak that a browser proxy can miss")
+
 A few points that often cause confusion:
 
-- **Local IP addresses are mostly hidden now.** Modern Chrome replaces private addresses such as `192.168.x.x` with random `.local` names (mDNS). The concern today is mainly your **public** IP.
+- **Local IP addresses are mostly hidden now.** Modern Chrome replaces private addresses such as `192.168.x.x` with random `.local` names (mDNS) on sites that you have not given camera or microphone access. The concern today is mainly your **public** IP.
 - **A full VPN is less likely to leak**, because it routes all traffic from your device, including UDP. Leaks can still happen with split tunnelling, a dropped VPN connection or IPv6 traffic that the VPN does not cover.
 - **Browser-only proxies are the most exposed**, because they change the browser's routing but not your whole network.
 
@@ -67,3 +69,10 @@ For most people, no. WebRTC is how Google Meet, many support chats and browser g
 - Recheck after updates, and remember that a full VPN changes the picture.
 
 Privacy tools are only as good as the weakest setting. Spending two minutes on a WebRTC test tells you whether your setup actually does what you think it does.
+
+## Sources
+
+- [chrome.privacy API](https://developer.chrome.com/docs/extensions/reference/api/privacy) (Chrome for Developers)
+- [Chrome 47 WebRTC: Media Recording, Secure Origins and Proxy Handling](https://developer.chrome.com/blog/chrome-47-webrtc) (Chrome for Developers)
+- [PSA: Private IP addresses exposed by WebRTC changing to mDNS hostnames](https://groups.google.com/a/chromium.org/g/blink-dev/c/z5hSy6Rf_aE/m/amoojRkSAgAJ) (Chromium blink-dev)
+- [privacy.network](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/privacy/network) (MDN Web Docs)

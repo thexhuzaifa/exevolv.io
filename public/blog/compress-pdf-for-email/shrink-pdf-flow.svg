@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+<title id="t">Shrinking a PDF: fixes to try in order</title>
+<desc id="d">Flow diagram listing five fixes in order: check the size limit, send a link instead, re-scan cropped and in black and white, use a compression tool, and split the file if needed. The final step is to zoom in and check the smallest text is still readable.</desc>
+<rect width="1200" height="675" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="600" y="92" font-size="34" fill="#1f2937" text-anchor="middle" font-weight="700">Shrinking a PDF: try these in order</text>
+<circle cx="112" cy="154" r="26" fill="#1B7433"/>
+<text x="112" y="163" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<rect x="160" y="124" width="992" height="60" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="656.0" y="161.2" font-size="24" fill="#1f2937" text-anchor="middle">Check the size limit you need to meet</text>
+<circle cx="112" cy="232" r="26" fill="#1B7433"/>
+<text x="112" y="241" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<rect x="160" y="202" width="992" height="60" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="656.0" y="239.2" font-size="24" fill="#1f2937" text-anchor="middle">Send a link instead, if allowed</text>
+<circle cx="112" cy="310" r="26" fill="#1B7433"/>
+<text x="112" y="319" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<rect x="160" y="280" width="992" height="60" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="656.0" y="317.2" font-size="24" fill="#1f2937" text-anchor="middle">Re-scan cropped and in black and white</text>
+<circle cx="112" cy="388" r="26" fill="#1B7433"/>
+<text x="112" y="397" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<rect x="160" y="358" width="992" height="60" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="656.0" y="395.2" font-size="24" fill="#1f2937" text-anchor="middle">Use a compression tool (offline for private files)</text>
+<circle cx="112" cy="466" r="26" fill="#1B7433"/>
+<text x="112" y="475" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<rect x="160" y="436" width="992" height="60" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="656.0" y="473.2" font-size="24" fill="#1f2937" text-anchor="middle">Split into parts, if still too big</text>
+<rect x="48" y="522" width="1104" height="90" rx="14" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="600.0" y="574.1999999999999" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="700">Finally: zoom in and check the smallest text is readable</text>
+</g>
+</svg>

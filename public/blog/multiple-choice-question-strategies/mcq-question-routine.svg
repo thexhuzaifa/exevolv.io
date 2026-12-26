@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+  <title id="t">A routine for every multiple-choice question</title>
+  <desc id="d">Five steps in a row: read the stem with the options covered, answer in your head before comparing, mark key words such as NOT, EXCEPT, always and never, eliminate clearly wrong options, then choose or mark the question for later. Below, two boxes describe the two-pass method: on the first pass answer what you know quickly and mark the rest; on the second pass return to marked questions and then check the answer sheet.</desc>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <g font-family="system-ui, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="82" font-size="34" font-weight="700" fill="#1f2937">A routine for every multiple-choice question</text>
+
+    <rect x="48" y="130" width="204" height="220" rx="16" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+    <circle cx="150" cy="180" r="26" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/>
+    <text x="150" y="189" font-size="26" font-weight="700" fill="#1B7433">1</text>
+    <text x="150" y="248" font-size="24" font-weight="700" fill="#1f2937">Read stem</text>
+    <text x="150" y="286" font-size="22" fill="#6b7280">Options</text>
+    <text x="150" y="318" font-size="22" fill="#6b7280">covered</text>
+
+    <rect x="273" y="130" width="204" height="220" rx="16" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+    <circle cx="375" cy="180" r="26" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/>
+    <text x="375" y="189" font-size="26" font-weight="700" fill="#1B7433">2</text>
+    <text x="375" y="248" font-size="24" font-weight="700" fill="#1f2937">Answer first</text>
+    <text x="375" y="286" font-size="22" fill="#6b7280">In your head,</text>
+    <text x="375" y="318" font-size="22" fill="#6b7280">then compare</text>
+
+    <rect x="498" y="130" width="204" height="220" rx="16" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+    <circle cx="600" cy="180" r="26" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/>
+    <text x="600" y="189" font-size="26" font-weight="700" fill="#1B7433">3</text>
+    <text x="600" y="248" font-size="24" font-weight="700" fill="#1f2937">Key words</text>
+    <text x="600" y="286" font-size="22" fill="#6b7280">NOT, EXCEPT,</text>
+    <text x="600" y="318" font-size="22" fill="#6b7280">always, never</text>
+
+    <rect x="723" y="130" width="204" height="220" rx="16" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+    <circle cx="825" cy="180" r="26" fill="#EEF7EF" stroke="#1B7433" stroke-width="3"/>
+    <text x="825" y="189" font-size="26" font-weight="700" fill="#1B7433">4</text>
+    <text x="825" y="248" font-size="24" font-weight="700" fill="#1f2937">Eliminate</text>
+    <text x="825" y="286" font-size="22" fill="#6b7280">Cross out</text>
+    <text x="825" y="318" font-size="22" fill="#6b7280">clear wrongs</text>
+
+    <rect x="948" y="130" width="204" height="220" rx="16" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+    <circle cx="1050" cy="180" r="26" fill="#ffffff" stroke="#1B7433" stroke-width="3"/>
+    <text x="1050" y="189" font-size="26" font-weight="700" fill="#1B7433">5</text>
+    <text x="1050" y="248" font-size="24" font-weight="700" fill="#1f2937">Choose</text>
+    <text x="1050" y="286" font-size="22" fill="#6b7280">Or mark it</text>
+    <text x="1050" y="318" font-size="22" fill="#6b7280">for later</text>
+
+    <g fill="#1B7433"><path d="M255,232 L270,240 L255,248 z"/><path d="M480,232 L495,240 L480,248 z"/><path d="M705,232 L720,240 L705,248 z"/><path d="M930,232 L945,240 L930,248 z"/></g>
+
+    <rect x="48" y="420" width="516" height="200" rx="16" fill="#EEF7EF"/>
+    <text x="306" y="480" font-size="26" font-weight="700" fill="#1B7433">First pass</text>
+    <text x="306" y="528" font-size="22" fill="#1f2937">Answer what you know quickly</text>
+    <text x="306" y="562" font-size="22" fill="#1f2937">and mark the rest</text>
+    <path d="M572,512 L620,520 L572,528 z" fill="#1B7433"/>
+    <rect x="636" y="420" width="516" height="200" rx="16" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+    <text x="894" y="480" font-size="26" font-weight="700" fill="#1f2937">Second pass</text>
+    <text x="894" y="528" font-size="22" fill="#1f2937">Return to marked questions,</text>
+    <text x="894" y="562" font-size="22" fill="#1f2937">then check the answer sheet</text>
+  </g>
+</svg>

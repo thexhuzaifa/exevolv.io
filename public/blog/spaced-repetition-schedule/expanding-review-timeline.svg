@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+  <title id="t">Expanding spaced repetition schedule</title>
+  <desc id="d">A timeline starting on the study day, with reviews after 1 day, about 3 days, about 1 week and then every 2 to 3 weeks. The gaps get wider. An arrow shows that a missed item goes back to a shorter gap.</desc>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <g font-family="system-ui, Arial, sans-serif">
+    <text x="600" y="90" text-anchor="middle" font-size="38" font-weight="700" fill="#1f2937">Reviews get further apart</text>
+    <text x="600" y="134" text-anchor="middle" font-size="24" fill="#6b7280">Each review is a short self-test, not a reread</text>
+    <line x1="110" y1="330" x2="1090" y2="330" stroke="#d1d5db" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="130" cy="330" r="34" fill="#1B7433"/>
+    <text x="130" y="339" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">0</text>
+    <text x="130" y="410" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Learn</text>
+    <circle cx="250" cy="330" r="34" fill="#EEF7EF" stroke="#1B7433" stroke-width="4"/>
+    <text x="250" y="339" text-anchor="middle" font-size="24" font-weight="700" fill="#1B7433">1</text>
+    <text x="250" y="410" text-anchor="middle" font-size="24" fill="#1f2937">1 day</text>
+    <circle cx="420" cy="330" r="34" fill="#EEF7EF" stroke="#1B7433" stroke-width="4"/>
+    <text x="420" y="339" text-anchor="middle" font-size="24" font-weight="700" fill="#1B7433">2</text>
+    <text x="420" y="410" text-anchor="middle" font-size="24" fill="#1f2937">3 days</text>
+    <circle cx="660" cy="330" r="34" fill="#EEF7EF" stroke="#1B7433" stroke-width="4"/>
+    <text x="660" y="339" text-anchor="middle" font-size="24" font-weight="700" fill="#1B7433">3</text>
+    <text x="660" y="410" text-anchor="middle" font-size="24" fill="#1f2937">1 week</text>
+    <circle cx="1000" cy="330" r="34" fill="#EEF7EF" stroke="#1B7433" stroke-width="4"/>
+    <text x="1000" y="339" text-anchor="middle" font-size="24" font-weight="700" fill="#1B7433">4+</text>
+    <text x="1000" y="410" text-anchor="middle" font-size="24" fill="#1f2937">every 2–3 weeks</text>
+    <path d="M 960 268 C 860 190, 560 190, 440 272" fill="none" stroke="#b91c1c" stroke-width="4" stroke-dasharray="10 8"/>
+    <polygon points="430,282 452,276 438,262" fill="#b91c1c"/>
+    <text x="700" y="178" text-anchor="middle" font-size="24" font-weight="700" fill="#b91c1c">Missed it? Go back to a shorter gap</text>
+    <rect x="160" y="500" width="880" height="110" rx="18" fill="#EEF7EF"/>
+    <text x="600" y="548" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2937">Easy recall? Push the next review further out.</text>
+    <text x="600" y="586" text-anchor="middle" font-size="24" fill="#6b7280">Due reviews come before new topics each day</text>
+  </g>
+</svg>

@@ -2,6 +2,8 @@ A client asks for "a PDF, please", and the file is a Word document on your phone
 
 This guide covers three reliable methods, how to keep the layout intact, and a short checklist before you share.
 
+![Three cards comparing the Microsoft Office apps, Google's Docs apps and an offline PDF app for turning an Office file into a PDF, with a reminder to check the result](/blog/convert-word-excel-powerpoint-to-pdf-on-android/choose-a-pdf-method.svg "Pick the method that fits the file, then always check the PDF")
+
 ## Why convert to PDF at all?
 
 - **The layout stays fixed.** A Word file can look different on every device depending on installed fonts and app versions. A PDF looks the same everywhere.
@@ -13,11 +15,11 @@ This guide covers three reliable methods, how to keep the layout intact, and a s
 If the file was made in Word, Excel or PowerPoint, Microsoft's own mobile apps usually give the most faithful result because they render the file the way it was designed.
 
 1. Open the file in the Microsoft Word, Excel or PowerPoint app (or the combined Microsoft 365 app).
-2. Tap the **menu** (three dots or the file menu).
-3. Choose **Save as** or **Export**, then pick **PDF**. In some versions you will find it under **Print**, where you can choose *Save as PDF*.
-4. Pick where to save it.
+2. Tap the **three-dot menu** and choose **File**.
+3. Tap **Print**, then under *Select a printer* choose **Save as PDF**. This is the route Microsoft documents for Android; some versions also offer **Save as** or **Export** with a PDF option.
+4. Tap the PDF icon, pick where to save it and tap **Save**.
 
-Some features of the Office mobile apps need you to sign in with a Microsoft account, and larger screens such as tablets may need a subscription for editing. Viewing and exporting are usually available on phones.
+Some features of the Office mobile apps need you to sign in with a Microsoft account. Microsoft says core editing is free on phones and tablets with screens of 10.1 inches or smaller; larger tablets and some extra features need a Microsoft 365 subscription.
 
 ## Method 2: Use Google Docs, Sheets or Slides
 
@@ -76,3 +78,9 @@ Free online converters are convenient, but your file travels to someone else's s
 - Google Docs, Sheets and Slides work well for simple documents.
 - Offline converter apps are best for private files.
 - Always open the result and check fonts, page count, tables and links before you send it.
+
+## Sources
+
+- [Save a PDF of your file on your mobile device](https://support.microsoft.com/en-gb/office/save-a-pdf-of-your-file-on-your-mobile-device-05e9cacd-bcb4-4679-a791-fb0331c92906) (Microsoft Support)
+- [Microsoft 365 mobile apps](https://support.microsoft.com/en-us/office/foundations-experiences/microsoft-365-mobile-apps) (Microsoft Support)
+- [Send attachments with your Gmail message](https://support.google.com/mail/answer/6584?hl=en&co=GENIE.Platform%3DDesktop) (Gmail Help)

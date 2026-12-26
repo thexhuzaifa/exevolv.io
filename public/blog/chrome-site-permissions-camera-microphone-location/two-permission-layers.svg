@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+<title id="t">Two permission layers for camera, microphone and location</title>
+<desc id="d">A website request must pass Chrome site permission and then the device permission for Chrome before it reaches the camera, microphone or location.</desc>
+<rect width="1200" height="675" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6b7280"/></marker></defs>
+<text x="600" y="92" font-family="system-ui, Arial, sans-serif" font-size="34" font-weight="bold" fill="#1f2937" text-anchor="middle">Two gates before a site reaches your camera</text>
+<text x="600" y="132" font-family="system-ui, Arial, sans-serif" font-size="24" font-weight="normal" fill="#6b7280" text-anchor="middle">Both must say yes</text>
+<rect x="60" y="230" width="240" height="200" rx="16" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="180.0" y="290" font-family="system-ui, Arial, sans-serif" font-size="26" font-weight="bold" fill="#1f2937" text-anchor="middle">Website</text>
+<text x="180.0" y="340" font-family="system-ui, Arial, sans-serif" font-size="23" font-weight="normal" fill="#6b7280" text-anchor="middle">asks for camera,</text>
+<text x="180.0" y="375" font-family="system-ui, Arial, sans-serif" font-size="23" font-weight="normal" fill="#6b7280" text-anchor="middle">mic or location</text>
+<line x1="306" y1="330" x2="338" y2="330" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+<rect x="348" y="230" width="240" height="200" rx="16" fill="#ffffff" stroke="#1B7433" stroke-width="3"/>
+<text x="468.0" y="290" font-family="system-ui, Arial, sans-serif" font-size="26" font-weight="bold" fill="#1f2937" text-anchor="middle">Gate 1: Chrome</text>
+<text x="468.0" y="340" font-family="system-ui, Arial, sans-serif" font-size="23" font-weight="normal" fill="#6b7280" text-anchor="middle">site settings</text>
+<text x="468.0" y="375" font-family="system-ui, Arial, sans-serif" font-size="23" font-weight="normal" fill="#6b7280" text-anchor="middle">Allow, block, ask</text>
+<line x1="594" y1="330" x2="626" y2="330" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+<rect x="636" y="230" width="240" height="200" rx="16" fill="#ffffff" stroke="#1B7433" stroke-width="3"/>
+<text x="756.0" y="290" font-family="system-ui, Arial, sans-serif" font-size="26" font-weight="bold" fill="#1f2937" text-anchor="middle">Gate 2: Device</text>
+<text x="756.0" y="340" font-family="system-ui, Arial, sans-serif" font-size="23" font-weight="normal" fill="#6b7280" text-anchor="middle">Computer or phone</text>
+<text x="756.0" y="375" font-family="system-ui, Arial, sans-serif" font-size="23" font-weight="normal" fill="#6b7280" text-anchor="middle">lets Chrome use it</text>
+<line x1="882" y1="330" x2="914" y2="330" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+<rect x="924" y="230" width="240" height="200" rx="16" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<text x="1044.0" y="290" font-family="system-ui, Arial, sans-serif" font-size="26" font-weight="bold" fill="#1f2937" text-anchor="middle">Camera, mic</text>
+<text x="1044.0" y="340" font-family="system-ui, Arial, sans-serif" font-size="23" font-weight="normal" fill="#6b7280" text-anchor="middle">or location</text>
+<text x="1044.0" y="375" font-family="system-ui, Arial, sans-serif" font-size="23" font-weight="normal" fill="#6b7280" text-anchor="middle">is used</text>
+<text x="600" y="510" font-family="system-ui, Arial, sans-serif" font-size="26" font-weight="normal" fill="#1f2937" text-anchor="middle">If either gate says no, the site cannot use it.</text>
+<text x="600" y="560" font-family="system-ui, Arial, sans-serif" font-size="24" font-weight="normal" fill="#6b7280" text-anchor="middle">Fix a blocked call by checking both gates.</text>
+</svg>

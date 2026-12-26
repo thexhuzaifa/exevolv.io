@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+<title id="t">Fixing a hijacked search engine in Chrome</title>
+<desc id="d">Five steps in order: check whether Chrome is managed, remove unknown extensions, uninstall unknown programs, set the search engine and startup pages again, and reset Chrome settings if the change returns.</desc>
+<rect width="1200" height="675" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6b7280"/></marker></defs>
+<text x="600" y="92" font-family="system-ui, Arial, sans-serif" font-size="34" font-weight="bold" fill="#1f2937" text-anchor="middle">Fix the cause first, then the settings</text>
+<rect x="160" y="150" width="880" height="80" rx="16" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<circle cx="212" cy="190" r="26" fill="#1B7433" stroke="none" stroke-width="2"/>
+<text x="212" y="199" font-family="system-ui, Arial, sans-serif" font-size="26" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<text x="262" y="185" font-family="system-ui, Arial, sans-serif" font-size="26" font-weight="bold" fill="#1f2937" text-anchor="start">Check if Chrome is managed</text>
+<text x="262" y="216" font-family="system-ui, Arial, sans-serif" font-size="22" font-weight="normal" fill="#6b7280" text-anchor="start">More menu, chrome://policy</text>
+<line x1="600" y1="232" x2="600" y2="244" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+<rect x="160" y="246" width="880" height="80" rx="16" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<circle cx="212" cy="286" r="26" fill="#1B7433" stroke="none" stroke-width="2"/>
+<text x="212" y="295" font-family="system-ui, Arial, sans-serif" font-size="26" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<text x="262" y="281" font-family="system-ui, Arial, sans-serif" font-size="26" font-weight="bold" fill="#1f2937" text-anchor="start">Remove unknown extensions</text>
+<text x="262" y="312" font-family="system-ui, Arial, sans-serif" font-size="22" font-weight="normal" fill="#6b7280" text-anchor="start">More &gt; Extensions &gt; Manage extensions</text>
+<line x1="600" y1="328" x2="600" y2="340" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+<rect x="160" y="342" width="880" height="80" rx="16" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<circle cx="212" cy="382" r="26" fill="#1B7433" stroke="none" stroke-width="2"/>
+<text x="212" y="391" font-family="system-ui, Arial, sans-serif" font-size="26" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<text x="262" y="377" font-family="system-ui, Arial, sans-serif" font-size="26" font-weight="bold" fill="#1f2937" text-anchor="start">Uninstall unknown programs</text>
+<text x="262" y="408" font-family="system-ui, Arial, sans-serif" font-size="22" font-weight="normal" fill="#6b7280" text-anchor="start">Windows Installed apps or Mac Applications</text>
+<line x1="600" y1="424" x2="600" y2="436" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+<rect x="160" y="438" width="880" height="80" rx="16" fill="#EEF7EF" stroke="#1B7433" stroke-width="2"/>
+<circle cx="212" cy="478" r="26" fill="#1B7433" stroke="none" stroke-width="2"/>
+<text x="212" y="487" font-family="system-ui, Arial, sans-serif" font-size="26" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<text x="262" y="473" font-family="system-ui, Arial, sans-serif" font-size="26" font-weight="bold" fill="#1f2937" text-anchor="start">Set search engine and startup again</text>
+<text x="262" y="504" font-family="system-ui, Arial, sans-serif" font-size="22" font-weight="normal" fill="#6b7280" text-anchor="start">Settings &gt; Search engine and On startup</text>
+<line x1="600" y1="520" x2="600" y2="532" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+<rect x="160" y="534" width="880" height="80" rx="16" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+<circle cx="212" cy="574" r="26" fill="#b91c1c" stroke="none" stroke-width="2"/>
+<text x="212" y="583" font-family="system-ui, Arial, sans-serif" font-size="26" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+<text x="262" y="569" font-family="system-ui, Arial, sans-serif" font-size="26" font-weight="bold" fill="#1f2937" text-anchor="start">Still coming back? Reset settings</text>
+<text x="262" y="600" font-family="system-ui, Arial, sans-serif" font-size="22" font-weight="normal" fill="#6b7280" text-anchor="start">Settings &gt; Reset settings</text>
+</svg>

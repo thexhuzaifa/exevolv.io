@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+  <title id="t">Four habits for a clean phone scan</title>
+  <desc id="d">Four cards show the setup for scanning with a phone: even light from the side with no shadow, a dark plain background that contrasts with white paper, the phone held parallel directly above the page, and the right filter, black and white for text and colour for ID cards. A band underneath says to check corners, page order and file size before sending.</desc>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <g font-family="system-ui, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="82" font-size="34" font-weight="700" fill="#1f2937">Four habits for a clean phone scan</text>
+
+    <rect x="48" y="130" width="258" height="380" rx="16" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+    <circle cx="177" cy="225" r="34" fill="#EEF7EF" stroke="#1B7433" stroke-width="4"/>
+    <g stroke="#1B7433" stroke-width="4" stroke-linecap="round">
+      <line x1="177" y1="160" x2="177" y2="175"/><line x1="177" y1="275" x2="177" y2="290"/>
+      <line x1="112" y1="225" x2="127" y2="225"/><line x1="227" y1="225" x2="242" y2="225"/>
+      <line x1="131" y1="179" x2="142" y2="190"/><line x1="212" y1="260" x2="223" y2="271"/>
+      <line x1="223" y1="179" x2="212" y2="190"/><line x1="142" y1="260" x2="131" y2="271"/>
+    </g>
+    <text x="177" y="360" font-size="24" font-weight="700" fill="#1f2937">Even light</text>
+    <text x="177" y="400" font-size="22" fill="#6b7280">Side light,</text>
+    <text x="177" y="434" font-size="22" fill="#6b7280">no shadow</text>
+
+    <rect x="330" y="130" width="258" height="380" rx="16" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+    <rect x="379" y="165" width="160" height="125" rx="8" fill="#1f2937"/>
+    <rect x="419" y="180" width="80" height="95" fill="#ffffff"/>
+    <g stroke="#d1d5db" stroke-width="3"><line x1="429" y1="198" x2="489" y2="198"/><line x1="429" y1="214" x2="489" y2="214"/><line x1="429" y1="230" x2="475" y2="230"/></g>
+    <text x="459" y="360" font-size="24" font-weight="700" fill="#1f2937">Dark background</text>
+    <text x="459" y="400" font-size="22" fill="#6b7280">Plain surface,</text>
+    <text x="459" y="434" font-size="22" fill="#6b7280">high contrast</text>
+
+    <rect x="612" y="130" width="258" height="380" rx="16" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+    <rect x="681" y="172" width="120" height="18" rx="6" fill="#1B7433"/>
+    <g stroke="#6b7280" stroke-width="3" stroke-dasharray="6 6"><line x1="700" y1="196" x2="700" y2="262"/><line x1="782" y1="196" x2="782" y2="262"/></g>
+    <rect x="671" y="270" width="140" height="10" fill="#d1d5db"/>
+    <text x="741" y="360" font-size="24" font-weight="700" fill="#1f2937">Phone parallel</text>
+    <text x="741" y="400" font-size="22" fill="#6b7280">Directly above,</text>
+    <text x="741" y="434" font-size="22" fill="#6b7280">elbows braced</text>
+
+    <rect x="894" y="130" width="258" height="380" rx="16" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+    <rect x="928" y="185" width="56" height="80" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="3"/>
+    <rect x="995" y="185" width="56" height="80" rx="6" fill="#d1d5db"/>
+    <rect x="1062" y="185" width="56" height="80" rx="6" fill="#1B7433"/>
+    <text x="1023" y="360" font-size="24" font-weight="700" fill="#1f2937">Right filter</text>
+    <text x="1023" y="400" font-size="22" fill="#6b7280">B&amp;W for text,</text>
+    <text x="1023" y="434" font-size="22" fill="#6b7280">colour for IDs</text>
+
+    <rect x="48" y="545" width="1104" height="82" rx="16" fill="#EEF7EF"/>
+    <text x="600" y="595" font-size="24" fill="#1f2937">Then check corners, page order and file size before you send</text>
+  </g>
+</svg>
