@@ -65,7 +65,7 @@ export default function HomePage() {
         </div>
 
         <div className="container-custom relative">
-          <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center pt-6 pb-14 md:pt-8 md:pb-20 lg:pt-10 lg:pb-24">
+          <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start lg:items-center pt-4 pb-14 md:pt-5 md:pb-16 lg:pt-6 lg:pb-20">
             <div className="lg:col-span-7 text-center lg:text-left">
               <div className="inline-flex items-center gap-2 px-4 py-2 bg-white/80 dark:bg-dark-900/80 backdrop-blur-sm rounded-full shadow-sm mb-6 border border-dark-100 dark:border-dark-800">
                 <span className="w-2 h-2 bg-primary rounded-full" />
