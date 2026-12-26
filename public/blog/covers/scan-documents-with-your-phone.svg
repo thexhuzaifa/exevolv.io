@@ -5,9 +5,9 @@
   <circle cx="1020" cy="560" r="150" fill="#E11D48" opacity="0.06"/>
   <rect x="80" y="80" width="211" height="46" rx="23" fill="#fff"/>
   <text x="104" y="111" font-family="system-ui, Arial, sans-serif" font-size="22" font-weight="600" fill="#7F1D2D">Android &amp; PDF</text>
-  <text x="80" y="247" font-family="Poppins, system-ui, Arial, sans-serif" font-size="58" font-weight="700" fill="#7F1D2D">How to Scan Documents With</text>
-  <text x="80" y="315" font-family="Poppins, system-ui, Arial, sans-serif" font-size="58" font-weight="700" fill="#7F1D2D">Your Phone So They Look</text>
-  <text x="80" y="383" font-family="Poppins, system-ui, Arial, sans-serif" font-size="58" font-weight="700" fill="#7F1D2D">Professional</text>
+  <text x="80" y="247" font-family="Poppins, system-ui, Arial, sans-serif" font-size="58" font-weight="700" fill="#7F1D2D">How to Scan Documents</text>
+  <text x="80" y="315" font-family="Poppins, system-ui, Arial, sans-serif" font-size="58" font-weight="700" fill="#7F1D2D">With Your Phone So</text>
+  <text x="80" y="383" font-family="Poppins, system-ui, Arial, sans-serif" font-size="58" font-weight="700" fill="#7F1D2D">They Look Professional</text>
   <text x="80" y="550" font-family="system-ui, Arial, sans-serif" font-size="26" font-weight="700" fill="#7F1D2D" opacity="0.75">exevolv.io</text>
   <path d="M920 140 H1080 L1150 210 V470 H920 Z" fill="#fff" stroke="#E11D48" stroke-width="10" stroke-linejoin="round"/>
   <path d="M1080 140 V210 H1150" fill="none" stroke="#E11D48" stroke-width="10" stroke-linejoin="round"/>

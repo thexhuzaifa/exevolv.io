@@ -74,11 +74,15 @@ function motif(kind, c) {
 
 function cover({ title, category }) {
   const c = themes[category] ?? fallback
-  let lines = wrap(title, 26)
+  let lines = wrap(title, 22)
   let size = 58
   if (lines.length > 3) {
-    lines = wrap(title, 32)
+    lines = wrap(title, 27)
     size = 48
+  }
+  if (lines.length > 4) {
+    lines = wrap(title, 32)
+    size = 40
   }
   const lineHeight = Math.round(size * 1.18)
   const startY = 315 - ((lines.length - 1) * lineHeight) / 2

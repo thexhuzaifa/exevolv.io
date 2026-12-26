@@ -5,8 +5,9 @@
   <circle cx="1020" cy="560" r="150" fill="#16A34A" opacity="0.06"/>
   <rect x="80" y="80" width="211" height="46" rx="23" fill="#fff"/>
   <text x="104" y="111" font-family="system-ui, Arial, sans-serif" font-size="22" font-weight="600" fill="#14532D">Study Smarter</text>
-  <text x="80" y="281" font-family="Poppins, system-ui, Arial, sans-serif" font-size="58" font-weight="700" fill="#14532D">Interleaving: Why Mixing</text>
-  <text x="80" y="349" font-family="Poppins, system-ui, Arial, sans-serif" font-size="58" font-weight="700" fill="#14532D">Topics Helps You Learn</text>
+  <text x="80" y="247" font-family="Poppins, system-ui, Arial, sans-serif" font-size="58" font-weight="700" fill="#14532D">Interleaving: Why</text>
+  <text x="80" y="315" font-family="Poppins, system-ui, Arial, sans-serif" font-size="58" font-weight="700" fill="#14532D">Mixing Topics Helps</text>
+  <text x="80" y="383" font-family="Poppins, system-ui, Arial, sans-serif" font-size="58" font-weight="700" fill="#14532D">You Learn</text>
   <text x="80" y="550" font-family="system-ui, Arial, sans-serif" font-size="26" font-weight="700" fill="#14532D" opacity="0.75">exevolv.io</text>
   <rect x="930" y="200" width="220" height="150" rx="18" fill="#16A34A" opacity="0.35" transform="rotate(-8 1040 275)"/>
   <rect x="910" y="230" width="220" height="150" rx="18" fill="#16A34A" opacity="0.6" transform="rotate(4 1020 305)"/>

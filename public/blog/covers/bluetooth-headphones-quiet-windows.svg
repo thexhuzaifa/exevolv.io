@@ -5,9 +5,9 @@
   <circle cx="1020" cy="560" r="150" fill="#D97706" opacity="0.06"/>
   <rect x="80" y="80" width="211" height="46" rx="23" fill="#fff"/>
   <text x="104" y="111" font-family="system-ui, Arial, sans-serif" font-size="22" font-weight="600" fill="#78350F">How-To Guides</text>
-  <text x="80" y="247" font-family="Poppins, system-ui, Arial, sans-serif" font-size="58" font-weight="700" fill="#78350F">Bluetooth Headphones Too</text>
-  <text x="80" y="315" font-family="Poppins, system-ui, Arial, sans-serif" font-size="58" font-weight="700" fill="#78350F">Quiet on Windows? Fixes to</text>
-  <text x="80" y="383" font-family="Poppins, system-ui, Arial, sans-serif" font-size="58" font-weight="700" fill="#78350F">Try</text>
+  <text x="80" y="247" font-family="Poppins, system-ui, Arial, sans-serif" font-size="58" font-weight="700" fill="#78350F">Bluetooth Headphones</text>
+  <text x="80" y="315" font-family="Poppins, system-ui, Arial, sans-serif" font-size="58" font-weight="700" fill="#78350F">Too Quiet on Windows?</text>
+  <text x="80" y="383" font-family="Poppins, system-ui, Arial, sans-serif" font-size="58" font-weight="700" fill="#78350F">Fixes to Try</text>
   <text x="80" y="550" font-family="system-ui, Arial, sans-serif" font-size="26" font-weight="700" fill="#78350F" opacity="0.75">exevolv.io</text>
   <circle cx="960" cy="220" r="34" fill="#D97706"/><circle cx="960" cy="320" r="34" fill="#D97706" opacity="0.7"/><circle cx="960" cy="420" r="34" fill="#D97706" opacity="0.45"/>
   <rect x="1015" y="208" width="140" height="24" rx="12" fill="#78350F" opacity="0.8"/><rect x="1015" y="308" width="120" height="24" rx="12" fill="#78350F" opacity="0.55"/><rect x="1015" y="408" width="100" height="24" rx="12" fill="#78350F" opacity="0.35"/>
