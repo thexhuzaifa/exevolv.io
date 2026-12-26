@@ -6,7 +6,7 @@ type ChangeFrequency = 'always' | 'hourly' | 'daily' | 'weekly' | 'monthly' | 'y
 
 const BASE_URL = 'https://exevolv.io'
 // Date of the last meaningful content update. Change it when pages are edited.
-const SITE_UPDATED = '2026-12-25'
+const SITE_UPDATED = '2026-12-26'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: { path: string; changeFrequency: ChangeFrequency; priority: number }[] = [
@@ -14,6 +14,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/blog', changeFrequency: 'weekly', priority: 0.9 },
     { path: '/products', changeFrequency: 'monthly', priority: 0.9 },
     { path: '/about', changeFrequency: 'monthly', priority: 0.7 },
+    { path: '/authors/muhammad-huzaifa', changeFrequency: 'monthly', priority: 0.6 },
+    { path: '/editorial-policy', changeFrequency: 'yearly', priority: 0.4 },
+    { path: '/site-map', changeFrequency: 'monthly', priority: 0.3 },
     { path: '/services', changeFrequency: 'monthly', priority: 0.6 },
     { path: '/docs', changeFrequency: 'monthly', priority: 0.6 },
     { path: '/faqs', changeFrequency: 'monthly', priority: 0.6 },

@@ -14,6 +14,7 @@ const footerLinks = {
   ],
   company: [
     { name: 'About Us', href: '/about' },
+    { name: 'Our Author', href: '/authors/muhammad-huzaifa' },
     { name: 'Services', href: '/services' },
     { name: 'Contact', href: '/contact' },
   ],
@@ -21,13 +22,14 @@ const footerLinks = {
     { name: 'Blog & Guides', href: '/blog' },
     { name: 'Documentation', href: '/docs' },
     { name: 'FAQs', href: '/faqs' },
-    { name: 'Support', href: '/contact' },
+    { name: 'Site Map', href: '/site-map' },
   ],
   legal: [
     { name: 'Privacy Policy', href: '/privacy-policy' },
     { name: 'Terms of Service', href: '/terms-of-service' },
     { name: 'Cookie Policy', href: '/cookie-policy' },
     { name: 'Refund Policy', href: '/refund-policy' },
+    { name: 'Editorial Policy', href: '/editorial-policy' },
     { name: 'Disclaimer', href: '/disclaimer' },
     { name: 'DMCA Policy', href: '/dmca' },
   ],

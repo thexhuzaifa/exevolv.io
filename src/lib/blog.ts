@@ -29,7 +29,7 @@ export const AUTHOR = {
   name: 'Muhammad Huzaifa',
   role: 'Founder & developer, exevolv.io',
   bio: 'Muhammad Huzaifa is an Android and Chrome extension developer from Faisalabad, Pakistan. He builds the exevolv.io apps and extensions and works with clients on Play Console policy, app monetization and Manifest V3 extensions.',
-  url: '/about',
+  url: '/authors/muhammad-huzaifa',
 }
 
 const DATE = '2026-12-25'
@@ -225,6 +225,32 @@ export const blogPosts: BlogPost[] = [
     metaTitle: 'Google Play Data Safety Form Explained for Developers',
     metaDescription: 'How to fill in Google Play’s Data safety form correctly: collected vs shared data, SDKs, encryption, deletion requests and privacy policy alignment.',
     tags: ['google play', 'data safety', 'android development', 'privacy policy'],
+  },
+  {
+    id: 15,
+    slug: 'spot-fake-copycat-chrome-extensions',
+    title: 'How to Spot a Fake or Copycat Chrome Extension',
+    excerpt: 'Lookalike extensions borrow the name and icon of popular tools to collect data or inject ads. Five quick checks on the store listing filter out nearly all of them.',
+    category: 'Browser Extensions',
+    author: AUTHOR.name,
+    date: '2026-12-26',
+    featured: false,
+    metaTitle: 'How to Spot a Fake or Copycat Chrome Extension',
+    metaDescription: 'Five checks that expose lookalike Chrome extensions: the developer line, users and reviews, permissions, privacy practices and signs of a fake already installed.',
+    tags: ['chrome extensions', 'browser security', 'chrome web store'],
+  },
+  {
+    id: 16,
+    slug: 'delete-account-and-data-from-android-app',
+    title: 'How to Delete Your Account and Data From an Android App',
+    excerpt: 'Uninstalling an app does not delete your account. Here is where to find the delete option, how to use the web deletion link on Google Play, and what to clean up afterwards.',
+    category: 'How-To Guides',
+    author: AUTHOR.name,
+    date: '2026-12-26',
+    featured: false,
+    metaTitle: 'How to Delete Your Account and Data From an Android App',
+    metaDescription: 'Uninstalling is not deleting. Find an app’s delete-account option, use the Google Play web deletion link, email the developer and cancel subscriptions.',
+    tags: ['android', 'privacy', 'google play', 'data deletion'],
   },
 ]
 

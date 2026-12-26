@@ -29,7 +29,7 @@ export function generateMetadata({ params }: BlogPostPageProps): Metadata {
     title: pageTitle(post.metaTitle),
     description: shortDescription(post.metaDescription),
     alternates: { canonical: `/blog/${post.slug}` },
-    authors: [{ name: post.author, url: 'https://exevolv.io/about' }],
+    authors: [{ name: post.author, url: 'https://exevolv.io/authors/muhammad-huzaifa' }],
     keywords: post.tags,
     openGraph: {
       title: post.metaTitle,
@@ -158,7 +158,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                   <p className="text-sm text-primary-700 dark:text-primary-300 mb-2">{AUTHOR.role}</p>
                   <p className="text-sm text-dark-600 dark:text-dark-400 leading-relaxed">{AUTHOR.bio}</p>
                   <Link href={AUTHOR.url} className="inline-flex items-center gap-1 text-primary-700 dark:text-primary-300 text-sm font-medium mt-3">
-                    More about exevolv.io <ArrowRight className="w-3.5 h-3.5" />
+                    More about the author <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
                 </div>
               </div>
@@ -220,7 +220,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
             '@type': 'BlogPosting',
             headline: post.title,
             description: post.metaDescription,
-            author: { '@type': 'Person', name: post.author, url: 'https://exevolv.io/about' },
+            author: { '@type': 'Person', name: post.author, url: 'https://exevolv.io/authors/muhammad-huzaifa' },
             publisher: {
               '@type': 'Organization',
               name: 'exevolv.io',
