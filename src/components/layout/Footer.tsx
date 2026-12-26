@@ -34,9 +34,9 @@ const footerLinks = {
 }
 
 const socialLinks = [
-  { name: 'GitHub', icon: Github, href: 'https://github.com/huzaifa78613' },
-  { name: 'LinkedIn', icon: Linkedin, href: 'https://www.linkedin.com/in/mhuxaifa/' },
-  { name: 'Email', icon: Mail, href: 'mailto:huzaifa@exevolv.io' },
+  { name: 'GitHub', icon: Github, href: 'https://github.com/thexhuzaifa' },
+  { name: 'LinkedIn', icon: Linkedin, href: 'https://www.linkedin.com/in/thexhuzaifa' },
+  { name: 'Email', icon: Mail, href: 'mailto:thexhuzaifa@gmail.com' },
 ]
 
 export default function Footer() {

@@ -125,8 +125,8 @@ export default function RootLayout({
                 url: 'https://exevolv.io/about'
               },
               sameAs: [
-                'https://github.com/huzaifa78613',
-                'https://www.linkedin.com/in/mhuxaifa/'
+                'https://github.com/thexhuzaifa',
+                'https://www.linkedin.com/in/thexhuzaifa'
               ],
               contactPoint: {
                 '@type': 'ContactPoint',
