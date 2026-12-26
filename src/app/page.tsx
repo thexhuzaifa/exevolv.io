@@ -20,6 +20,8 @@ import { getAllPosts } from '@/lib/blog'
 import CategoryBadge from '@/components/ui/CategoryBadge'
 
 const extensionCount = products.filter((p) => p.category !== 'android-app').length
+// Home shows six products (two even rows); products with a store listing come first.
+const homeProducts = [...products].sort((a, b) => Number(!a.storeUrl) - Number(!b.storeUrl)).slice(0, 6)
 const appCount = products.filter((p) => p.category === 'android-app').length
 
 const features = [
@@ -129,7 +131,7 @@ export default function HomePage() {
                         >
                           <img src={product.icon} alt="" width={36} height={36} className="w-9 h-9 rounded-lg object-contain flex-shrink-0" />
                           <span className="min-w-0">
-                            <span className="block text-sm font-semibold text-dark-900 dark:text-white truncate">{product.name}</span>
+                            <span className="block text-sm font-semibold text-dark-900 dark:text-white leading-snug">{product.name}</span>
                             <span className="block text-xs text-dark-500">{product.category === 'android-app' ? 'Android' : 'Chrome'}</span>
                           </span>
                         </Link>
@@ -174,7 +176,7 @@ export default function HomePage() {
 
           {/* Products Grid */}
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {products.map((product) => (
+            {homeProducts.map((product) => (
               <ProductCard key={product.id} product={product} />
             ))}
           </div>
@@ -182,7 +184,7 @@ export default function HomePage() {
           {/* View All CTA */}
           <div className="text-center mt-12">
             <Link href="/products" className="btn-outline inline-flex items-center gap-2">
-              View All Products
+              View all {products.length} products
               <ChevronRight className="w-4 h-4" />
             </Link>
           </div>
@@ -213,15 +215,13 @@ export default function HomePage() {
               </ul>
 
               <div className="flex items-center gap-4 p-4 rounded-2xl border border-dark-200 dark:border-dark-800 bg-dark-50 dark:bg-dark-900">
-                <div className="w-12 h-12 rounded-xl bg-white dark:bg-white flex items-center justify-center flex-shrink-0 border border-dark-200">
-                  <img src="/Assets/logo.png" alt="" width={36} height={36} className="w-9 h-9 object-contain" />
-                </div>
+                <img src="/Assets/MdHuzaifa.png" alt="" width={48} height={48} className="w-12 h-12 rounded-xl object-cover object-top flex-shrink-0 border border-dark-200 dark:border-dark-700" />
                 <div className="min-w-0">
                   <p className="font-semibold text-dark-900 dark:text-white">Built by Muhammad Huzaifa</p>
                   <p className="text-sm text-dark-600 dark:text-dark-400">Android and Chrome extension developer</p>
                 </div>
-                <Link href="/about" className="ml-auto text-sm font-semibold text-primary-700 dark:text-primary-300 hover:underline underline-offset-4 whitespace-nowrap">
-                  About us
+                <Link href="/authors/muhammad-huzaifa" className="ml-auto text-sm font-semibold text-primary-700 dark:text-primary-300 hover:underline underline-offset-4 whitespace-nowrap">
+                  Meet the developer
                 </Link>
               </div>
             </div>

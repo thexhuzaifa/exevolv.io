@@ -257,3 +257,6 @@ main {
 .dark .prose-a\:text-primary a { color: #7CC386; }
 .dark .text-dark-500 { color: #A3A3A3; }
 .dark .text-primary-700, .dark .text-primary-800 { color: #7CC386; }
+
+/* A page hero followed by its content: keep one gap between them, not two stacked paddings */
+section.gradient-bg + section:not(.border-y) { padding-top: clamp(1.5rem, 3vw, 2.5rem); }
