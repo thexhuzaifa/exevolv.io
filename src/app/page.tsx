@@ -16,7 +16,7 @@ import {
 import ProductCard from '@/components/ui/ProductCard'
 import StatCard from '@/components/ui/StatCard'
 import { products } from '@/lib/products'
-import { getAllPosts } from '@/lib/blog'
+import { getAllPosts, coverUrl } from '@/lib/blog'
 import CategoryBadge from '@/components/ui/CategoryBadge'
 
 const extensionCount = products.filter((p) => p.category !== 'android-app').length
@@ -275,6 +275,9 @@ export default function HomePage() {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {latestPosts.map((post) => (
               <article key={post.slug} className="card card-hover p-6 flex flex-col">
+                <Link href={`/blog/${post.slug}`} tabIndex={-1} aria-hidden="true" className="block mb-4">
+                  <img src={coverUrl(post.slug)} alt="" width={1200} height={630} loading="lazy" className="w-full h-auto rounded-xl border border-dark-200/70 dark:border-dark-800" />
+                </Link>
                 <CategoryBadge category={post.category} className="mb-3 self-start" />
                 <h3 className="text-lg font-bold text-dark-900 dark:text-white mb-2 leading-snug">
                   <Link href={`/blog/${post.slug}`} className="hover:text-primary transition-colors">

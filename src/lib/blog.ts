@@ -254,6 +254,9 @@ export const blogPosts: BlogPost[] = [
   },
 ]
 
+/** Original cover image for an article, written by scripts/make-covers.mjs */
+export const coverUrl = (slug: string) => `/blog/covers/${slug}.svg`
+
 const CONTENT_DIR = path.join(process.cwd(), 'src', 'content', 'blog')
 
 function readContent(slug: string): string {

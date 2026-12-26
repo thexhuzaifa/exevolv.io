@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build && node scripts/check-site.mjs",
+    "build": "node scripts/make-covers.mjs && next build && node scripts/check-site.mjs",
+    "covers": "node scripts/make-covers.mjs",
     "check": "node scripts/check-site.mjs",
     "start": "next start",
     "lint": "next lint"

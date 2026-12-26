@@ -40,7 +40,7 @@ export function markdownToHtml(markdown: string): string {
   let i = 0
 
   const isBlockStart = (line: string) =>
-    /^(#{2,4} |- |\d+\. |> |\||```|---$)/.test(line)
+    /^(#{2,4} |- |\d+\. |> |\||```|---$|!\[)/.test(line)
 
   while (i < lines.length) {
     const line = lines[i]
@@ -67,6 +67,22 @@ export function markdownToHtml(markdown: string): string {
       const level = heading[1].length
       const text = heading[2].trim()
       html.push(`<h${level} id="${slugifyHeading(text)}">${inline(text)}</h${level}>`)
+      i++
+      continue
+    }
+
+    // A figure on its own line: ![alt text](/blog/slug/diagram.svg "Caption")
+    const figure = line.trim().match(/^!\[([^\]]*)\]\(([^)\s]+)(?:\s+"([^"]*)")?\)$/)
+    if (figure) {
+      const [, alt, src, caption] = figure
+      const safeSrc = src.startsWith('/') || src.startsWith('https://') ? src : ''
+      if (safeSrc) {
+        html.push(
+          `<figure><img src="${escapeHtml(safeSrc)}" alt="${escapeHtml(alt).replace(/"/g, '&quot;')}" width="1200" height="675" loading="lazy" decoding="async" />` +
+            (caption ? `<figcaption>${inline(caption)}</figcaption>` : '') +
+            `</figure>`
+        )
+      }
       i++
       continue
     }

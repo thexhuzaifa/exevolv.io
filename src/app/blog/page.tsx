@@ -2,7 +2,7 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 import Breadcrumbs from '@/components/ui/Breadcrumbs'
 import { Calendar, ArrowRight, Clock } from 'lucide-react'
-import { getAllPosts, getCategories } from '@/lib/blog'
+import { getAllPosts, getCategories, coverUrl } from '@/lib/blog'
 import CategoryBadge, { CategoryIcon } from '@/components/ui/CategoryBadge'
 
 export const metadata: Metadata = {
@@ -65,6 +65,9 @@ export default function BlogPage() {
           <div className="grid md:grid-cols-2 gap-6">
             {featured.map((post) => (
               <article key={post.slug} className="card card-hover p-6 md:p-8 flex flex-col">
+                <Link href={`/blog/${post.slug}`} tabIndex={-1} aria-hidden="true" className="block mb-4">
+                  <img src={coverUrl(post.slug)} alt="" width={1200} height={630} loading="lazy" className="w-full h-auto rounded-xl border border-dark-200/70 dark:border-dark-800" />
+                </Link>
                 <div className="flex items-center gap-3 mb-4 text-sm text-dark-500">
                   <CategoryBadge category={post.category} />
                   <span className="flex items-center gap-1.5"><Clock className="w-4 h-4" />{post.readTime}</span>
@@ -100,6 +103,9 @@ export default function BlogPage() {
                 .filter((p) => p.category === category)
                 .map((post) => (
                   <article key={post.slug} className="card card-hover p-6 flex flex-col">
+                    <Link href={`/blog/${post.slug}`} tabIndex={-1} aria-hidden="true" className="block mb-4">
+                      <img src={coverUrl(post.slug)} alt="" width={1200} height={630} loading="lazy" className="w-full h-auto rounded-xl border border-dark-200/70 dark:border-dark-800" />
+                    </Link>
                     <h3 className="text-lg font-bold text-dark-900 dark:text-white mb-2 leading-snug">
                       <Link href={`/blog/${post.slug}`} className="hover:text-primary transition-colors">
                         {post.title}

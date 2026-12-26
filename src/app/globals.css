@@ -125,6 +125,9 @@
   .prose th { @apply bg-dark-50 text-left font-semibold p-3 border border-dark-200 text-dark-900; }
   .prose td { @apply p-3 border border-dark-200 align-top; }
   .prose img { @apply rounded-xl my-6; }
+  .prose figure { @apply my-8; }
+  .prose figure img { @apply w-full h-auto my-0 rounded-2xl border border-dark-200 bg-white; }
+  .prose figcaption { @apply mt-3 text-sm text-dark-600 text-center leading-snug; }
   .prose .callout { @apply border border-primary-200 bg-primary-50/60 rounded-xl p-4 my-6; }
 
   /* Article prose enhancements */
@@ -214,6 +217,8 @@
 .dark .prose th { @apply bg-dark-800 border-dark-700; }
 .dark .prose td { @apply border-dark-700; }
 .dark .prose hr { @apply border-dark-700; }
+.dark .prose figure img { @apply border-dark-700; }
+.dark .prose figcaption { @apply text-dark-400; }
 .dark .prose .callout { @apply bg-primary-900/20 border-primary-800; }
 
 /* Custom Scrollbar */

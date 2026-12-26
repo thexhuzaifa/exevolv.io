@@ -4,7 +4,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import Breadcrumbs from '@/components/ui/Breadcrumbs'
 import { Clock, ArrowLeft, ArrowRight, Calendar } from 'lucide-react'
-import { AUTHOR, blogPosts, getAllPosts, getBlogPostBySlug } from '@/lib/blog'
+import { AUTHOR, blogPosts, getAllPosts, getBlogPostBySlug, coverUrl } from '@/lib/blog'
 import { getProductBySlug } from '@/lib/products'
 import { markdownToHtml, extractHeadings } from '@/lib/markdown'
 import CategoryBadge from '@/components/ui/CategoryBadge'
@@ -111,6 +111,13 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
         <div className="container-custom">
           <div className="grid lg:grid-cols-12 gap-10">
             <article className="lg:col-span-8 min-w-0">
+              <img
+                src={coverUrl(post.slug)}
+                alt={`Cover image for ${post.title}`}
+                width={1200}
+                height={630}
+                className="w-full h-auto rounded-2xl border border-dark-200/70 dark:border-dark-800 mb-8"
+              />
               {headings.length > 2 && (
                 <nav aria-label="In this article" className="lg:hidden mb-8 p-5 rounded-xl bg-dark-50 dark:bg-dark-900 border border-dark-100 dark:border-dark-800">
                   <p className="text-xs font-semibold uppercase tracking-wider text-dark-500 mb-3">In this article</p>
@@ -220,6 +227,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
             '@type': 'BlogPosting',
             headline: post.title,
             description: post.metaDescription,
+            image: `https://exevolv.io${coverUrl(post.slug)}`,
             author: { '@type': 'Person', name: post.author, url: 'https://exevolv.io/authors/muhammad-huzaifa' },
             publisher: {
               '@type': 'Organization',
