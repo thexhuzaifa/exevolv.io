@@ -3,17 +3,16 @@ import {
   ArrowRight, 
   Shield, 
   Zap, 
-  Users, 
+  BookOpen,
   Star, 
   Globe,
   Lock,
-  Sparkles,
   Rocket,
   CheckCircle,
-  ChevronRight
+  ChevronRight,
+  Mail
 } from 'lucide-react'
 import ProductCard from '@/components/ui/ProductCard'
-import FeatureCard from '@/components/ui/FeatureCard'
 import StatCard from '@/components/ui/StatCard'
 import { products } from '@/lib/products'
 import { getAllPosts } from '@/lib/blog'
@@ -25,24 +24,38 @@ const appCount = products.filter((p) => p.category === 'android-app').length
 const features = [
   {
     icon: <Shield className="w-6 h-6" />,
-    title: 'Privacy Focused',
-    description: 'Each product collects only what its features need, and we never sell personal information.',
+    title: 'Privacy first',
+    description: 'Each product collects only what its features need. We never sell personal information, and each one has its own privacy policy.',
+    href: '/privacy-policy',
+    cta: 'Read our privacy policy',
   },
   {
     icon: <Zap className="w-6 h-6" />,
-    title: 'Lightning Fast',
-    description: 'Lightweight builds that stay out of your way and do not slow down your browser or phone.',
+    title: 'Light and fast',
+    description: 'Small builds that stay out of your way and do not slow down your browser or your phone.',
+    href: '/products',
+    cta: 'See all products',
   },
   {
     icon: <Lock className="w-6 h-6" />,
-    title: 'Secure by Design',
+    title: 'Secure by design',
     description: 'Minimal permissions, no remotely loaded code in our extensions, and HTTPS everywhere.',
+    href: '/docs',
+    cta: 'Read the docs',
   },
   {
-    icon: <Sparkles className="w-6 h-6" />,
-    title: 'User Friendly',
-    description: 'Clean, intuitive interfaces that anyone can use without a learning curve.',
+    icon: <Mail className="w-6 h-6" />,
+    title: 'Real support',
+    description: 'Questions go straight to the developer who built the product, not to a ticket bot.',
+    href: '/contact',
+    cta: 'Contact us',
   },
+]
+
+const promises = [
+  'Installed only from the official Chrome Web Store or Google Play',
+  'A guide, FAQ and privacy policy for every product',
+  'Free to download, and easy to remove whenever you like',
 ]
 
 export default function HomePage() {
@@ -51,7 +64,7 @@ export default function HomePage() {
   const stats = [
     { value: String(extensionCount), label: 'Chrome extensions', icon: <Globe className="w-6 h-6" /> },
     { value: String(appCount), label: 'Android apps', icon: <Rocket className="w-6 h-6" /> },
-    { value: String(posts.length), label: 'In-depth guides', icon: <Users className="w-6 h-6" /> },
+    { value: String(posts.length), label: 'In-depth guides', icon: <BookOpen className="w-6 h-6" /> },
     { value: 'Free', label: 'To download', icon: <Star className="w-6 h-6" /> },
   ]
 
@@ -59,11 +72,6 @@ export default function HomePage() {
     <>
       {/* Hero Section */}
       <section className="relative overflow-hidden gradient-bg">
-        <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <div className="absolute -top-40 -right-40 w-96 h-96 bg-primary/10 rounded-full blur-3xl" />
-          <div className="absolute -bottom-40 -left-40 w-96 h-96 bg-primary/10 rounded-full blur-3xl" />
-        </div>
-
         <div className="container-custom relative">
           <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start lg:items-center pt-4 pb-14 md:pt-5 md:pb-16 lg:pt-6 lg:pb-20">
             <div className="lg:col-span-7 text-center lg:text-left">
@@ -176,39 +184,66 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Features Section */}
-      <section className="section-padding bg-white dark:bg-dark-950">
+      {/* Why Choose Us */}
+      <section className="section-padding bg-white dark:bg-dark-950" aria-labelledby="why-heading">
         <div className="container-custom">
-          <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-            {/* Content */}
-            <div>
-              <span className="badge-primary mb-4">Why Choose Us</span>
-              <h2 className="text-3xl md:text-4xl font-bold text-dark-900 dark:text-white mb-6">
-                Quality Products You Can Trust
+          <div className="grid lg:grid-cols-12 gap-10 lg:gap-14">
+            <div className="lg:col-span-5 lg:sticky lg:top-28 self-start">
+              <span className="badge-primary mb-4">Why choose us</span>
+              <h2 id="why-heading" className="text-3xl md:text-4xl lg:text-[2.75rem] font-bold text-dark-900 dark:text-white mb-5 leading-tight">
+                Quality products you can trust
               </h2>
-              <p className="text-dark-600 dark:text-dark-400 mb-8">
+              <p className="text-lg text-dark-600 dark:text-dark-400 mb-8">
                 Every product is built and maintained by the same developer, with the smallest set of
                 permissions it needs and a clear privacy policy you can read before installing.
               </p>
-              
-              <div className="grid sm:grid-cols-2 gap-6">
-                {features.map((feature) => (
-                  <FeatureCard key={feature.title} {...feature} />
+
+              <ul className="space-y-3 mb-8">
+                {promises.map((item) => (
+                  <li key={item} className="flex items-start gap-3 text-dark-800 dark:text-dark-200">
+                    <CheckCircle className="w-5 h-5 mt-0.5 text-primary-700 dark:text-primary-300 flex-shrink-0" aria-hidden="true" />
+                    <span>{item}</span>
+                  </li>
                 ))}
+              </ul>
+
+              <div className="flex items-center gap-4 p-4 rounded-2xl border border-dark-200 dark:border-dark-800 bg-dark-50 dark:bg-dark-900">
+                <div className="w-12 h-12 rounded-xl bg-white dark:bg-white flex items-center justify-center flex-shrink-0 border border-dark-200">
+                  <img src="/Assets/logo.png" alt="" width={36} height={36} className="w-9 h-9 object-contain" />
+                </div>
+                <div className="min-w-0">
+                  <p className="font-semibold text-dark-900 dark:text-white">Built by Muhammad Huzaifa</p>
+                  <p className="text-sm text-dark-600 dark:text-dark-400">Android and Chrome extension developer</p>
+                </div>
+                <Link href="/about" className="ml-auto text-sm font-semibold text-primary-700 dark:text-primary-300 hover:underline underline-offset-4 whitespace-nowrap">
+                  About us
+                </Link>
               </div>
             </div>
 
-            {/* Visual */}
-            <div className="relative">
-              <div className="aspect-square bg-gradient-to-br from-primary-100 to-primary-200 dark:from-primary-900/20 dark:to-primary-800/20 rounded-3xl flex items-center justify-center overflow-hidden">
-                <img 
-                  src="/Assets/logo.png" 
-                  alt="exevolv.io Logo" 
-                  className="w-2/3 h-2/3 object-contain"
-                />
-              </div>
-              
-            </div>
+            <ol className="lg:col-span-7 grid sm:grid-cols-2 gap-5">
+              {features.map((feature, index) => (
+                <li key={feature.title} className="group relative flex flex-col p-6 md:p-7 rounded-2xl border border-dark-200 dark:border-dark-800 bg-white dark:bg-dark-900 hover:border-primary-300 dark:hover:border-primary-700 transition-colors">
+                  <div className="flex items-center justify-between mb-5">
+                    <span className="w-12 h-12 rounded-xl bg-primary-50 dark:bg-primary-900/30 text-primary-700 dark:text-primary-300 flex items-center justify-center" aria-hidden="true">
+                      {feature.icon}
+                    </span>
+                    <span className="font-display text-3xl font-bold text-dark-200 dark:text-dark-700 tabular-nums" aria-hidden="true">
+                      {String(index + 1).padStart(2, '0')}
+                    </span>
+                  </div>
+                  <h3 className="text-xl font-bold text-dark-900 dark:text-white mb-2">{feature.title}</h3>
+                  <p className="text-dark-600 dark:text-dark-400 mb-5">{feature.description}</p>
+                  <Link
+                    href={feature.href}
+                    className="mt-auto inline-flex items-center gap-1 text-sm font-semibold text-primary-700 dark:text-primary-300 hover:gap-2 transition-all"
+                  >
+                    {feature.cta}
+                    <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                  </Link>
+                </li>
+              ))}
+            </ol>
           </div>
         </div>
       </section>

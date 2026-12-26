@@ -11,22 +11,24 @@ const config: Config = {
     extend: {
       colors: {
         primary: {
-          50: '#E8F5E9',
-          100: '#C8E6C9',
-          200: '#A5D6A7',
-          300: '#81C784',
-          400: '#66BB6A',
-          500: '#4CAF50',
-          600: '#43A047',
-          700: '#388E3C',
-          800: '#2E7D32',
-          900: '#1B5E20',
-          DEFAULT: '#00C853',
+          // Brand green, tuned so every step from 700 up passes 4.5:1 on white,
+          // and 300 passes 4.5:1 on the dark background. Text uses 700+ (light) or 300 (dark).
+          50: '#EEF7EF',
+          100: '#D3EBD6',
+          200: '#A9D8AF',
+          300: '#7CC386',
+          400: '#4FAE5D',
+          500: '#2F9A41',
+          600: '#23873A',
+          700: '#1B7433',
+          800: '#165F2B',
+          900: '#0F4720',
+          DEFAULT: '#1B7F3B',
         },
         accent: {
-          light: '#81C784',
-          DEFAULT: '#4CAF50',
-          dark: '#388E3C',
+          light: '#7CC386',
+          DEFAULT: '#2F9A41',
+          dark: '#1B7433',
         },
         dark: {
           50: '#FAFAFA',
@@ -34,13 +36,17 @@ const config: Config = {
           200: '#EEEEEE',
           300: '#E0E0E0',
           400: '#BDBDBD',
-          500: '#9E9E9E',
+          500: '#6B6B6B',
           600: '#757575',
           700: '#616161',
           800: '#424242',
           900: '#212121',
           950: '#121212',
         }
+      },
+      fontSize: {
+        // Smallest text on the site is 13px, never 12px
+        xs: ['0.8125rem', { lineHeight: '1.25rem' }],
       },
       fontFamily: {
         sans: ['var(--font-inter)', 'Inter', 'system-ui', 'sans-serif'],
