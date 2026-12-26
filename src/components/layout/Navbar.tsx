@@ -89,7 +89,7 @@ export default function Navbar() {
               alt="exevolv.io logo" 
               width={160}
               height={40}
-              className="h-10 w-auto object-contain transition-transform group-hover:scale-105" 
+              className="h-10 w-auto object-contain transition-transform group-hover:scale-105 dark:bg-white dark:rounded-lg dark:px-2 dark:py-1" 
             />
           </Link>
 
